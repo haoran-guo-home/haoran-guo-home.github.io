@@ -132,8 +132,8 @@ authors:
   - Haoran Guo
   - Sentao Miao
   - Wei Qi
-  - Jian Cui
-  - Zhenning Dong
+  - Jian Cui (Amap)
+  - Zhenning Dong (Amap)
 year: 2025
 category: working-paper
 status: Major Revision at Management Science
