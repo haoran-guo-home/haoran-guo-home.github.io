@@ -19,7 +19,7 @@ const pageTitle = title ? `${title} | ${siteConfig.name}` : siteConfig.name;
 const baseUrl = import.meta.env.BASE_URL;
 const withBase = (path: string) => `${baseUrl}${path.replace(/^\//, "")}`;
 const canonicalUrl = new URL(pathname.replace(/^\//, ""), siteConfig.siteUrl).toString();
-const faviconVersion = "20260412";
+const faviconVersion = "20261107";
 const faviconSvgPath = `${withBase("/favicon.svg")}?v=${faviconVersion}`;
 const faviconPngPath = `${withBase("/favicon.png")}?v=${faviconVersion}`;
 const faviconUrl = new URL(faviconPngPath, siteConfig.siteUrl).toString();

@@ -408,8 +408,8 @@ main.container {
 }
 
 .publication-media-label {
-  color: inherit;
-  font-weight: 400;
+  color: #161c22;
+  font-weight: 600;
 }
 
 /* 媒体报道：按媒体名称在同一段中展示，窄屏自然换行 */
