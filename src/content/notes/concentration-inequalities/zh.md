@@ -29,7 +29,7 @@ $$
 
 **证明**　对每个样本点都有 $a\,\mathbf 1_{\{X\ge a\}}\le X$：当 $X<a$ 时左边为 $0$；当 $X\ge a$ 时左边为 $a\le X$。两边取期望，得 $a\,\mathbb P(X\ge a)\le\mathbb E[X]$。$\square$
 
-![](a2_markov.png)
+![](a2_markov.svg)
 
 Markov 不等式虽然普适，但太松了：阈值 $a$ 翻十倍，概率上界才慢吞吞地降到十分之一（$1/a$ 阶衰减），而且它连随机变量聚不聚集都分辨不出来——一个恒等于 $10$ 的常数，和一个一半概率为 $0$、一半概率为 $20$ 的剧烈摇摆变量，在 Markov 眼里毫无区别。
 
@@ -150,7 +150,7 @@ $$
 
 由带拉格朗日余项的 Taylor 展开，存在介于 $0$ 与 $u$ 之间的 $v$，使 $L(u)=L(0)+L'(0)u+\frac12L''(v)u^2\le\frac{u^2}{8}$。代回 $u=\lambda(b-a)$ 即得结论。$\square$
 
-![](a2_secant.png)
+![](a2_secant.svg)
 
 **定理（Hoeffding 不等式）**　设 $X_1,\dots,X_n$ 相互独立，$a_i\le X_i\le b_i$，$S_n=\sum_{i=1}^n(X_i-\mathbb E[X_i])$。则对任意 $t>0$，
 

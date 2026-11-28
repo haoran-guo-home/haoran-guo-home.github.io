@@ -766,6 +766,18 @@ html[data-note-lang="zh"] [data-lang="en"] {
   text-underline-offset: 3px;
 }
 
+/* 插图：按原始比例显示（SVG 中图内文字约与正文同大），居中，不放大 */
+.note-body img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 1.75rem auto;
+}
+
+.note-body p:has(> img:only-child) {
+  margin: 0;
+}
+
 /* 定理 / 定义 / 例子：用引用块书写，左侧细线，与 Abstract 展开块一致 */
 .note-body blockquote {
   margin: 1.5rem 0;
