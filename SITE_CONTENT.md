@@ -33,7 +33,7 @@ location: Beijing, China
 email: ghr24@mails.tsinghua.edu.cn
 description: Academic homepage for research on smart-city operations, data-driven optimization, and analytics for social good.
 siteUrl: https://haoran-guo-home.github.io
-updatedAt: November 25, 2026
+updatedAt: November 2026
 avatarUrl: /profile-photo.png
 ```
 
@@ -78,7 +78,7 @@ My research interests include smart-city operations, data-driven optimization, a
 
 ### 4. Footer
 
-Footer 右侧显示：`Updated: November 25, 2026`；有已发布笔记时，前面再显示一个 `Notes` 链接。
+Footer 右侧显示：`Updated: November 2026`；有已发布笔记时，前面再显示一个 `Notes` 链接。
 
 ### 5. Research 区块展示规则
 
