@@ -1,0 +1,77 @@
+---
+import "katex/dist/katex.min.css";
+import { render } from "astro:content";
+import LangToggle from "../../components/LangToggle.astro";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { formatDate, formatDateZh, getNotes, type Note } from "../../lib/notes";
+
+export async function getStaticPaths() {
+  const notes = await getNotes();
+  return notes.map((note) => {
+    const series = notes.filter((other) => other.primary.data.series === note.primary.data.series);
+    const index = series.findIndex((other) => other.slug === note.slug);
+    return {
+      params: { slug: note.slug },
+      props: { note, prev: series[index - 1], next: series[index + 1] },
+    };
+  });
+}
+
+interface Props {
+  note: Note;
+  prev?: Note;
+  next?: Note;
+}
+
+const { note, prev, next } = Astro.props;
+const withBase = (path: string) => `${import.meta.env.BASE_URL}${path.replace(/^\//, "")}`;
+const versions = (["en", "zh"] as const)
+  .filter((lang) => note[lang])
+  .map((lang) => ({ lang, entry: note[lang]! }));
+const rendered = await Promise.all(versions.map(async (v) => ({ ...v, Content: (await render(v.entry)).Content })));
+const bilingual = versions.length === 2;
+const titleOf = (n: Note, lang: "en" | "zh") => (n[lang] ?? n.primary).data.title;
+---
+
+<BaseLayout title={titleOf(note, "en")} description={note.primary.data.summary}>
+  <div class="notes-shell">
+    <nav class="notes-topbar">
+      <a href={withBase("/notes/")} class="notes-crumb">← Notes</a>
+      {bilingual && <LangToggle />}
+    </nav>
+
+    {rendered.map(({ lang, entry, Content }) => (
+      <article class="note" data-lang={bilingual ? lang : undefined} lang={lang === "zh" ? "zh-CN" : "en"}>
+        <header class="note-header">
+          <p class="note-series">
+            {entry.data.series} · {lang === "zh" ? `第 ${entry.data.order} 篇` : `No. ${entry.data.order}`}
+          </p>
+          <h1 class="note-title">{entry.data.title}</h1>
+          <p class="note-date">{lang === "zh" ? formatDateZh(entry.data.date) : formatDate(entry.data.date)}</p>
+        </header>
+        <div class="note-body">
+          <Content />
+        </div>
+      </article>
+    ))}
+
+    {(prev || next) && (
+      <nav class="note-pager">
+        {prev ? (
+          <a href={withBase(`/notes/${prev.slug}/`)} class="note-pager-link">
+            <span class="note-pager-label"><span data-lang="en">Previous</span><span data-lang="zh">上一篇</span></span>
+            <span data-lang="en">{titleOf(prev, "en")}</span>
+            <span data-lang="zh">{titleOf(prev, "zh")}</span>
+          </a>
+        ) : <span />}
+        {next && (
+          <a href={withBase(`/notes/${next.slug}/`)} class="note-pager-link note-pager-next">
+            <span class="note-pager-label"><span data-lang="en">Next</span><span data-lang="zh">下一篇</span></span>
+            <span data-lang="en">{titleOf(next, "en")}</span>
+            <span data-lang="zh">{titleOf(next, "zh")}</span>
+          </a>
+        )}
+      </nav>
+    )}
+  </div>
+</BaseLayout>

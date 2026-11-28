@@ -236,3 +236,9 @@ buttonHref: /
 - 如果新增论文，建议在这里先补一个新条目，再让 Codex agent 新建对应的 `src/content/publications/<slug>.md`。
 - 如果改了 `siteUrl`、CV 文件名、头像文件名、论文附件链接，也要同步检查 `public/` 里的对应资源是否存在。
 - 如果你希望 footer 的更新时间一起变化，需要同步更新 `updatedAt`。
+
+## Notes 板块
+
+- 每篇笔记放在 `src/content/notes/<slug>/`，英文写 `en.md`，中文写 `zh.md`，文章页默认显示英文，可切换中文。
+- 新笔记写好后把 `draft` 改为 `false`（或删掉这一行）即可上线；目前三篇模板笔记均为 `draft: true`。
+- 详细字段说明见 `DIRECTORY_GUIDE.md` 的 Notes 一节。

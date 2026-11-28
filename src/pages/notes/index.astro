@@ -1,0 +1,63 @@
+---
+import LangToggle from "../../components/LangToggle.astro";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { formatDate, formatDateZh, getNotes, groupBySeries } from "../../lib/notes";
+
+const withBase = (path: string) => `${import.meta.env.BASE_URL}${path.replace(/^\//, "")}`;
+const groups = groupBySeries(await getNotes());
+---
+
+<BaseLayout title="Notes" description="Notes on concepts in operations research and machine learning.">
+  <div class="notes-shell">
+    <nav class="notes-topbar">
+      <a href={withBase("/")} class="notes-crumb">Haoran Guo</a>
+      <LangToggle />
+    </nav>
+
+    <header class="notes-header">
+      <h1 class="notes-index-title">Notes</h1>
+      <p class="notes-intro">
+        <span data-lang="en">Short notes on concepts I want to understand well, one idea per note.</span>
+        <span data-lang="zh">一些想真正弄懂的知识点，每篇讲清楚一件事。</span>
+      </p>
+    </header>
+
+    {groups.length === 0 ? (
+      <p class="notes-empty">No notes yet.</p>
+    ) : (
+      groups.map((group) => {
+        const first = group[0];
+        return (
+          <section class="notes-series">
+            <h2 class="research-group-heading">
+              <span data-lang="en">{(first.en ?? first.zh)!.data.series}</span>
+              <span data-lang="zh">{(first.zh ?? first.en)!.data.series}</span>
+            </h2>
+            <ol class="notes-list">
+              {group.map((note) => (
+                <li class="notes-item">
+                  <a href={withBase(`/notes/${note.slug}/`)} class="notes-item-link">
+                    <span class="notes-item-title">
+                      <span data-lang="en">{(note.en ?? note.zh)!.data.title}</span>
+                      <span data-lang="zh">{(note.zh ?? note.en)!.data.title}</span>
+                    </span>
+                    <span class="notes-item-date">
+                      <span data-lang="en">{formatDate(note.primary.data.date)}</span>
+                      <span data-lang="zh">{formatDateZh(note.primary.data.date)}</span>
+                    </span>
+                  </a>
+                  {note.primary.data.summary && (
+                    <p class="notes-item-summary">
+                      <span data-lang="en">{(note.en ?? note.zh)!.data.summary}</span>
+                      <span data-lang="zh">{(note.zh ?? note.en)!.data.summary}</span>
+                    </p>
+                  )}
+                </li>
+              ))}
+            </ol>
+          </section>
+        );
+      })
+    )}
+  </div>
+</BaseLayout>

@@ -1,0 +1,43 @@
+---
+/** 中英切换：默认英文；记住访客的选择；支持 ?lang=zh 直接打开中文 */
+---
+
+<div class="lang-toggle" role="group" aria-label="Language">
+  <button type="button" data-set-lang="en" aria-pressed="true">EN</button>
+  <button type="button" data-set-lang="zh" aria-pressed="false">中文</button>
+</div>
+
+<script is:inline>
+  (() => {
+    const KEY = "notes-lang";
+    const apply = (lang) => {
+      document.documentElement.dataset.noteLang = lang;
+      document.documentElement.lang = lang === "zh" ? "zh-CN" : "en";
+      document.querySelectorAll("[data-set-lang]").forEach((button) => {
+        button.setAttribute("aria-pressed", String(button.dataset.setLang === lang));
+      });
+    };
+    let lang = "en";
+    const fromUrl = new URLSearchParams(location.search).get("lang");
+    if (fromUrl === "zh" || fromUrl === "en") lang = fromUrl;
+    else {
+      try {
+        if (localStorage.getItem(KEY) === "zh") lang = "zh";
+      } catch {}
+    }
+    apply(lang);
+    document.querySelectorAll("[data-set-lang]").forEach((button) => {
+      button.addEventListener("click", () => {
+        const next = button.dataset.setLang;
+        apply(next);
+        try {
+          localStorage.setItem(KEY, next);
+        } catch {}
+        const url = new URL(location.href);
+        if (next === "zh") url.searchParams.set("lang", "zh");
+        else url.searchParams.delete("lang");
+        history.replaceState(null, "", url);
+      });
+    });
+  })();
+</script>

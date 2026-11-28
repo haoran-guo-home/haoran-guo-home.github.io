@@ -48,6 +48,26 @@ const publications = defineCollection({
   }),
 });
 
+/**
+ * 知识点笔记：每篇笔记一个文件夹，`en.md` 为英文版，`zh.md` 为中文版（可只写其一）。
+ * 例：src/content/notes/martingale-basics/en.md
+ */
+const notes = defineCollection({
+  loader: glob({ pattern: "**/{en,zh}.md", base: "./src/content/notes" }),
+  schema: z.object({
+    title: z.string(),
+    /** 所属系列名称（中英文文件各写各自语言的名称） */
+    series: z.string(),
+    /** 系列内序号，用于排序和上一篇 / 下一篇 */
+    order: z.number().int(),
+    date: z.coerce.date(),
+    summary: z.string().optional(),
+    /** true 时不在线上显示 */
+    draft: z.boolean().optional().default(false),
+  }),
+});
+
 export const collections = {
   publications,
+  notes,
 };
