@@ -16,10 +16,6 @@ const groups = groupBySeries(await getNotes());
 
     <header class="notes-header">
       <h1 class="notes-index-title">Notes</h1>
-      <p class="notes-intro">
-        <span data-lang="en">Short notes on concepts I want to understand well, one idea per note.</span>
-        <span data-lang="zh">一些想真正弄懂的知识点，每篇讲清楚一件事。</span>
-      </p>
     </header>
 
     {groups.length === 0 ? (

@@ -78,11 +78,7 @@ My research interests include smart-city operations, data-driven optimization, a
 
 ### 4. Footer
 
-Footer 当前显示三项：
-
-1. `Haoran Guo`
-2. `Tsinghua University`
-3. `Updated: November 25, 2026`
+Footer 右侧显示：`Updated: November 25, 2026`；有已发布笔记时，前面再显示一个 `Notes` 链接。
 
 ### 5. Research 区块展示规则
 

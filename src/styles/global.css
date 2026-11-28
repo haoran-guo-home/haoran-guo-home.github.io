@@ -567,6 +567,10 @@ html[data-note-lang="zh"] [data-lang="en"] {
   display: none;
 }
 
+.footer-inner > p:only-child {
+  margin-left: auto;
+}
+
 .footer-link {
   color: inherit;
 }
