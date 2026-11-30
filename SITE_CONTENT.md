@@ -236,5 +236,5 @@ buttonHref: /
 ## Notes 板块
 
 - 每篇笔记放在 `src/content/notes/<slug>/`，英文写 `en.md`，中文写 `zh.md`，文章页默认显示英文，可切换中文。
-- 新笔记写好后把 `draft` 改为 `false`（或删掉这一行）即可上线；目前三篇模板笔记均为 `draft: true`。
+- 新笔记写好后把 `draft` 改为 `false`（或删掉这一行）即可上线。
 - 详细字段说明见 `DIRECTORY_GUIDE.md` 的 Notes 一节。
