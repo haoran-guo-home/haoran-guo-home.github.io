@@ -58,3 +58,47 @@ export function rehypeMathNoBreak() {
     });
   };
 }
+
+const textOf = (node) =>
+  node.type === "text" ? node.value : (node.children ?? []).map(textOf).join("");
+
+const isBlank = (node) => node.type === "text" && node.value.trim() === "";
+
+/**
+ * 3. rehypeNoteBlocks：笔记段落样式标记
+ *    - 以「**标签：**」开头的段落（全局图景、引入、动机、几何直觉等）加 note-callout，显示为浅底说明框；
+ *    - 只含一张图片的段落加 note-figure；紧跟其后、整段为斜体的段落加 note-caption。
+ */
+export function rehypeNoteBlocks() {
+  return (tree) => {
+    walk(tree, (node) => {
+      if (!node.children) return;
+      let prevFigure = false;
+      for (const child of node.children) {
+        if (isBlank(child)) continue;
+        if (child.type !== "element" || child.tagName !== "p") {
+          prevFigure = false;
+          continue;
+        }
+        const kids = child.children.filter((c) => !isBlank(c));
+        const addClass = (name) => {
+          const cls = child.properties.className ?? [];
+          child.properties.className = [...cls, name];
+        };
+        const first = kids[0];
+        if (first?.type === "element" && first.tagName === "strong" && /[:：]\s*$/.test(textOf(first))) {
+          addClass("note-callout");
+        }
+        if (kids.length === 1 && first?.type === "element" && first.tagName === "img") {
+          addClass("note-figure");
+          prevFigure = true;
+          continue;
+        }
+        if (prevFigure && kids.length === 1 && first?.type === "element" && first.tagName === "em") {
+          addClass("note-caption");
+        }
+        prevFigure = false;
+      }
+    });
+  };
+}

@@ -774,10 +774,6 @@ html[data-note-lang="zh"] [data-lang="en"] {
   margin: 1.75rem auto;
 }
 
-.note-body p:has(> img:only-child) {
-  margin: 0;
-}
-
 /* 定理 / 定义 / 例子：用引用块书写，左侧细线，与 Abstract 展开块一致 */
 .note-body blockquote {
   margin: 1.5rem 0;
@@ -870,4 +866,76 @@ html[data-note-lang="zh"] [data-lang="en"] {
   .note-pager-link {
     max-width: none;
   }
+}
+
+/* ---------- 笔记排版：衬线标题、说明框、图片框（参照知识点主线笔记的阅读样式） ---------- */
+.note {
+  --note-serif: "Times New Roman", "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC", "SimSun", serif;
+}
+
+.note-title {
+  font-family: var(--note-serif);
+  font-size: 1.75rem;
+  font-weight: 700;
+  letter-spacing: 0;
+  line-height: 1.35;
+}
+
+.note-body {
+  line-height: 1.85;
+}
+
+.note-body h2 {
+  margin: 2.25rem 0 0.75rem;
+  padding-bottom: 0.25rem;
+  border-bottom: 1px solid var(--border);
+  font-family: var(--note-serif);
+  font-size: 1.3125rem;
+  font-weight: 700;
+  letter-spacing: 0;
+  line-height: 1.4;
+}
+
+.note-body h3 {
+  font-family: var(--note-serif);
+  font-size: 1.125rem;
+  font-weight: 700;
+}
+
+/* 以「**标签：**」开头的段落：浅底说明框，标签用主色 */
+.note-body p.note-callout {
+  padding: 0.5rem 0.75rem;
+  border-radius: 6px;
+  background: var(--accent-soft);
+}
+
+.note-body p.note-callout > strong:first-child {
+  color: var(--accent);
+}
+
+/* 图片：白底细边框；图注居中、小字、灰色 */
+.note-body p.note-figure {
+  margin: 1.5rem 0 0.25rem;
+  text-align: center;
+}
+
+.note-body p.note-figure img {
+  display: inline-block;
+  margin: 0;
+  max-width: min(100%, 30rem);
+  padding: 8px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: #ffffff;
+}
+
+.note-body p.note-caption {
+  margin: 0.25rem 0 1.25rem;
+  color: var(--text-muted);
+  font-size: 0.875rem;
+  text-align: center;
+}
+
+.note-body p.note-caption em {
+  font-style: normal;
 }
