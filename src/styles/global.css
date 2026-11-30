@@ -887,7 +887,7 @@ html[data-note-lang="zh"] [data-lang="en"] {
 
 /* 英文行距收紧；中文保持 1.85 */
 .note[lang="en"] .note-body {
-  line-height: 1.65;
+  line-height: 1.6;
 }
 
 .note-body h2 {
