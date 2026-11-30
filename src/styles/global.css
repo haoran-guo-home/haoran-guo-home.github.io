@@ -813,6 +813,14 @@ html[data-note-lang="zh"] [data-lang="en"] {
   white-space: nowrap;
 }
 
+.note-body .katex.katex-scroll {
+  display: inline-block;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  vertical-align: middle;
+}
+
 .note-body .katex-display {
   margin: 1.25rem 0;
   overflow-x: auto;

@@ -76,4 +76,33 @@ const titleOf = (n: Note, lang: "en" | "zh") => (n[lang] ?? n.primary).data.titl
       </nav>
     )}
   </div>
+
+  <script is:inline>
+    /* 窄屏上过长的行内公式：改为可横向滑动，避免把整页撑宽 */
+    (() => {
+      const fit = () => {
+        const room = (el) => el.parentElement.closest("p, li, td, blockquote, .note-body")?.clientWidth ?? 0;
+        document.querySelectorAll(".note-body .math-nowrap").forEach((el) => {
+          el.style.whiteSpace = "";
+          const width = room(el);
+          if (width && el.getBoundingClientRect().width > width) el.style.whiteSpace = "normal";
+        });
+        document.querySelectorAll(".note-body .katex").forEach((el) => {
+          if (el.closest(".katex-display")) return;
+          el.classList.remove("katex-scroll");
+          const width = room(el);
+          if (width && el.getBoundingClientRect().width > width) el.classList.add("katex-scroll");
+        });
+      };
+      let timer;
+      const later = () => {
+        clearTimeout(timer);
+        timer = setTimeout(fit, 120);
+      };
+      window.addEventListener("load", fit);
+      window.addEventListener("resize", later);
+      document.querySelectorAll("[data-set-lang]").forEach((button) => button.addEventListener("click", later));
+      fit();
+    })();
+  </script>
 </BaseLayout>
