@@ -25,10 +25,12 @@ const groups = groupBySeries(await getNotes());
         const first = group[0];
         return (
           <section class="notes-series">
-            <h2 class="research-group-heading">
-              <span data-lang="en">{(first.en ?? first.zh)!.data.series}</span>
-              <span data-lang="zh">{(first.zh ?? first.en)!.data.series}</span>
-            </h2>
+            {first.primary.data.series && (
+              <h2 class="research-group-heading">
+                <span data-lang="en">{(first.en ?? first.zh)!.data.series}</span>
+                <span data-lang="zh">{(first.zh ?? first.en)!.data.series}</span>
+              </h2>
+            )}
             <ol class="notes-list">
               {group.map((note) => (
                 <li class="notes-item">

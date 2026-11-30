@@ -56,9 +56,9 @@ const notes = defineCollection({
   loader: glob({ pattern: "**/{en,zh}.md", base: "./src/content/notes" }),
   schema: z.object({
     title: z.string(),
-    /** 所属系列名称（中英文文件各写各自语言的名称） */
-    series: z.string(),
-    /** 系列内序号，用于排序和上一篇 / 下一篇 */
+    /** 所属系列名称（中英文文件各写各自语言的名称）；可不写 */
+    series: z.string().optional(),
+    /** 排序序号，用于排序和上一篇 / 下一篇 */
     order: z.number().int(),
     date: z.coerce.date(),
     summary: z.string().optional(),

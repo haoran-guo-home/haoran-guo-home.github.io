@@ -43,9 +43,11 @@ const titleOf = (n: Note, lang: "en" | "zh") => (n[lang] ?? n.primary).data.titl
     {rendered.map(({ lang, entry, Content }) => (
       <article class="note" data-lang={bilingual ? lang : undefined} lang={lang === "zh" ? "zh-CN" : "en"}>
         <header class="note-header">
-          <p class="note-series">
-            {entry.data.series} · {lang === "zh" ? `第 ${entry.data.order} 篇` : `No. ${entry.data.order}`}
-          </p>
+          {entry.data.series && (
+            <p class="note-series">
+              {entry.data.series} · {lang === "zh" ? `第 ${entry.data.order} 篇` : `No. ${entry.data.order}`}
+            </p>
+          )}
           <h1 class="note-title">{entry.data.title}</h1>
           <p class="note-date">{lang === "zh" ? formatDateZh(entry.data.date) : formatDate(entry.data.date)}</p>
         </header>

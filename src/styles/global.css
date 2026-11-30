@@ -813,6 +813,10 @@ html[data-note-lang="zh"] [data-lang="en"] {
   font-size: 1.05em;
 }
 
+.math-nowrap {
+  white-space: nowrap;
+}
+
 .note-body .katex-display {
   margin: 1.25rem 0;
   overflow-x: auto;

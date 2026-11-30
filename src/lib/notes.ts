@@ -28,7 +28,7 @@ export async function getNotes(): Promise<Note[]> {
     .map((note) => ({ ...note, primary: (note.en ?? note.zh)! }) as Note)
     .sort(
       (a, b) =>
-        a.primary.data.series.localeCompare(b.primary.data.series) ||
+        (a.primary.data.series ?? "").localeCompare(b.primary.data.series ?? "") ||
         a.primary.data.order - b.primary.data.order,
     );
 }
@@ -37,7 +37,7 @@ export async function getNotes(): Promise<Note[]> {
 export function groupBySeries(notes: Note[]) {
   const groups = new Map<string, Note[]>();
   for (const note of notes) {
-    const key = note.primary.data.series;
+    const key = note.primary.data.series ?? "";
     groups.set(key, [...(groups.get(key) ?? []), note]);
   }
   return [...groups.values()].sort(
