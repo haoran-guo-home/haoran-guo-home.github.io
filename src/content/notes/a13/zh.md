@@ -1,8 +1,8 @@
 ---
 title: "A13 波动的精确尺度（鞅中心极限定理）"
-series: "阶段五：界是否紧，波动的精确尺度是什么（A12–A13）"
-seriesOrder: 5
-order: 2
+series: "鞅的集中与极限"
+seriesOrder: 1
+order: 13
 date: 2026-11-30
 ---
 

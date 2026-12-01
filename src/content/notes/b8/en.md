@@ -1,8 +1,8 @@
 ---
 title: "B8 Decisions under Average Constraints (constrained MDPs)"
-series: "Stage 3: Adding Resource Constraints (B8–B10)"
-seriesOrder: 8
-order: 1
+series: "Stability and Control of Markov Systems"
+seriesOrder: 2
+order: 8
 date: 2026-11-30
 ---
 

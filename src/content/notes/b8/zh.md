@@ -1,8 +1,8 @@
 ---
 title: "B8 带平均约束的决策（约束 MDP）"
-series: "阶段三：加入资源约束（B8–B10）"
-seriesOrder: 8
-order: 1
+series: "马尔可夫系统的稳定性与控制"
+seriesOrder: 2
+order: 8
 date: 2026-11-30
 ---
 

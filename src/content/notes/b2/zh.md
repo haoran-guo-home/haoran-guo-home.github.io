@@ -1,7 +1,7 @@
 ---
 title: "B2 长期平均与平稳分布（马氏链遍历理论与更新理论）"
-series: "阶段一：没有决策时，过程的长期行为（B1–B4）"
-seriesOrder: 6
+series: "马尔可夫系统的稳定性与控制"
+seriesOrder: 2
 order: 2
 date: 2026-11-30
 ---

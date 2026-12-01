@@ -1,8 +1,8 @@
 ---
 title: "B5 有限期的序贯决策（有限期 DP）"
-series: "阶段二：加入决策（B5–B7）"
-seriesOrder: 7
-order: 1
+series: "马尔可夫系统的稳定性与控制"
+seriesOrder: 2
+order: 5
 date: 2026-11-30
 ---
 

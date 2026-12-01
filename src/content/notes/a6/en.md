@@ -1,8 +1,8 @@
 ---
 title: "A6 Fairness at Random Stopping Times (stopping times and the optional stopping theorem)"
-series: "Stage 2: What Structure Remains When Increments Depend on the Past (A4–A6)"
-seriesOrder: 2
-order: 3
+series: "Concentration and Limits of Martingales"
+seriesOrder: 1
+order: 6
 date: 2026-11-30
 ---
 

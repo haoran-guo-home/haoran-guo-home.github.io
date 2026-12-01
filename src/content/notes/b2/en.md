@@ -1,7 +1,7 @@
 ---
 title: "B2 Long-Run Averages and Stationary Distributions (ergodic theory of Markov chains and renewal theory)"
-series: "Stage 1: Long-Run Behavior without Decisions (B1–B4)"
-seriesOrder: 6
+series: "Stability and Control of Markov Systems"
+seriesOrder: 2
 order: 2
 date: 2026-11-30
 ---

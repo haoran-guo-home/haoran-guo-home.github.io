@@ -1,6 +1,6 @@
 ---
 title: "A2 Concentration of Bounded Variables (Hoeffding's lemma and sub-Gaussianity)"
-series: "Stage 1: How Far an Independent Sum Deviates from Its Mean (A1–A3)"
+series: "Concentration and Limits of Martingales"
 seriesOrder: 1
 order: 2
 date: 2026-11-30

@@ -1,7 +1,7 @@
 ---
 title: "B3 Drift Criteria for Stability (Foster–Lyapunov criteria)"
-series: "Stage 1: Long-Run Behavior without Decisions (B1–B4)"
-seriesOrder: 6
+series: "Stability and Control of Markov Systems"
+seriesOrder: 2
 order: 3
 date: 2026-11-30
 ---

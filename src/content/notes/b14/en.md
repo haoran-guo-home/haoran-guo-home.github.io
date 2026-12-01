@@ -1,8 +1,8 @@
 ---
 title: "B14 Fluctuations beyond the Deterministic Approximation (diffusion approximations)"
-series: "Stage 4: When Relaxations Are Tight in Large Systems (B11–B14)"
-seriesOrder: 9
-order: 4
+series: "Stability and Control of Markov Systems"
+seriesOrder: 2
+order: 14
 date: 2026-11-30
 ---
 

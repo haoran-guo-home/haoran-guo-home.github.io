@@ -1,8 +1,8 @@
 ---
 title: "B5 Finite-Horizon Sequential Decisions (finite-horizon DP)"
-series: "Stage 2: Adding Decisions (B5–B7)"
-seriesOrder: 7
-order: 1
+series: "Stability and Control of Markov Systems"
+seriesOrder: 2
+order: 5
 date: 2026-11-30
 ---
 

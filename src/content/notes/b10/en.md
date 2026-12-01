@@ -1,8 +1,8 @@
 ---
 title: "B10 Upper Bounds and Policies from Relaxations (Lagrangian and fluid relaxations)"
-series: "Stage 3: Adding Resource Constraints (B8–B10)"
-seriesOrder: 8
-order: 3
+series: "Stability and Control of Markov Systems"
+seriesOrder: 2
+order: 10
 date: 2026-11-30
 ---
 

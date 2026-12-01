@@ -1,8 +1,8 @@
 ---
 title: "A5 Decomposing Drift and Noise (martingales, supermartingales, and the Doob decomposition)"
-series: "Stage 2: What Structure Remains When Increments Depend on the Past (A4–A6)"
-seriesOrder: 2
-order: 2
+series: "Concentration and Limits of Martingales"
+seriesOrder: 1
+order: 5
 date: 2026-11-30
 ---
 

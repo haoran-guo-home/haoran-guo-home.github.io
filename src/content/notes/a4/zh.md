@@ -1,8 +1,8 @@
 ---
 title: "A4 给定历史的最优预测（条件期望与滤子）"
-series: "阶段二：增量依赖历史时还剩什么结构（A4–A6）"
-seriesOrder: 2
-order: 1
+series: "鞅的集中与极限"
+seriesOrder: 1
+order: 4
 date: 2026-11-30
 ---
 

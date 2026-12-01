@@ -1,8 +1,8 @@
 ---
 title: "B7 决策问题的线性规划表示（占用测度 LP）"
-series: "阶段二：加入决策（B5–B7）"
-seriesOrder: 7
-order: 3
+series: "马尔可夫系统的稳定性与控制"
+seriesOrder: 2
+order: 7
 date: 2026-11-30
 ---
 

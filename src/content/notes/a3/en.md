@@ -1,6 +1,6 @@
 ---
 title: "A3 Concentration under Small Variance (Bernstein and sub-exponentiality)"
-series: "Stage 1: How Far an Independent Sum Deviates from Its Mean (A1–A3)"
+series: "Concentration and Limits of Martingales"
 seriesOrder: 1
 order: 3
 date: 2026-11-30

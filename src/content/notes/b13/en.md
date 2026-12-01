@@ -1,8 +1,8 @@
 ---
 title: "B13 Gap to Optimality (order of the optimality gap)"
-series: "Stage 4: When Relaxations Are Tight in Large Systems (B11–B14)"
-seriesOrder: 9
-order: 3
+series: "Stability and Control of Markov Systems"
+seriesOrder: 2
+order: 13
 date: 2026-11-30
 ---
 

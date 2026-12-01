@@ -1,8 +1,8 @@
 ---
 title: "B13 与最优的差距（最优性间隙的阶）"
-series: "阶段四：大系统中松弛何时是紧的（B11–B14）"
-seriesOrder: 9
-order: 3
+series: "马尔可夫系统的稳定性与控制"
+seriesOrder: 2
+order: 13
 date: 2026-11-30
 ---
 

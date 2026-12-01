@@ -1,7 +1,7 @@
 ---
 title: "B1 Probability and Time of Return (random walks and hitting times)"
-series: "Stage 1: Long-Run Behavior without Decisions (B1–B4)"
-seriesOrder: 6
+series: "Stability and Control of Markov Systems"
+seriesOrder: 2
 order: 1
 date: 2026-11-30
 ---

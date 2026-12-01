@@ -1,8 +1,8 @@
 ---
 title: "A4 Best Prediction Given the Past (conditional expectation and filtrations)"
-series: "Stage 2: What Structure Remains When Increments Depend on the Past (A4–A6)"
-seriesOrder: 2
-order: 1
+series: "Concentration and Limits of Martingales"
+seriesOrder: 1
+order: 4
 date: 2026-11-30
 ---
 

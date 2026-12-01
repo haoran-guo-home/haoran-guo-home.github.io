@@ -1,8 +1,8 @@
 ---
 title: "A8 Convergence of Long-Run Averages (martingale convergence theorem and martingale strong law)"
-series: "Stage 3: From a Single Time to the Whole Path (A7–A8)"
-seriesOrder: 3
-order: 2
+series: "Concentration and Limits of Martingales"
+seriesOrder: 1
+order: 8
 date: 2026-11-30
 ---
 

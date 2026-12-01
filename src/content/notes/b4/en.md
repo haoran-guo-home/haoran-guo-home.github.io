@@ -1,7 +1,7 @@
 ---
 title: "B4 Deviation of Each State from the Long-Run Average (the Poisson equation)"
-series: "Stage 1: Long-Run Behavior without Decisions (B1–B4)"
-seriesOrder: 6
+series: "Stability and Control of Markov Systems"
+seriesOrder: 2
 order: 4
 date: 2026-11-30
 ---

@@ -1,8 +1,8 @@
 ---
 title: "B12 Asymptotic Optimality of Relaxation-Based Policies (fixed points and global attractors)"
-series: "Stage 4: When Relaxations Are Tight in Large Systems (B11–B14)"
-seriesOrder: 9
-order: 2
+series: "Stability and Control of Markov Systems"
+seriesOrder: 2
+order: 12
 date: 2026-11-30
 ---
 

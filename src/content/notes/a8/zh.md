@@ -1,8 +1,8 @@
 ---
 title: "A8 长期平均的收敛（鞅收敛定理与鞅强大数律）"
-series: "阶段三：从一个时刻到整条路径（A7–A8）"
-seriesOrder: 3
-order: 2
+series: "鞅的集中与极限"
+seriesOrder: 1
+order: 8
 date: 2026-11-30
 ---
 

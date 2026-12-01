@@ -1,8 +1,8 @@
 ---
 title: "A5 漂移与噪声的分解（鞅、上鞅与 Doob 分解）"
-series: "阶段二：增量依赖历史时还剩什么结构（A4–A6）"
-seriesOrder: 2
-order: 2
+series: "鞅的集中与极限"
+seriesOrder: 1
+order: 5
 date: 2026-11-30
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: "A7 整条路径的最大偏离（极大不等式）"
-series: "阶段三：从一个时刻到整条路径（A7–A8）"
-seriesOrder: 3
-order: 1
+series: "鞅的集中与极限"
+seriesOrder: 1
+order: 7
 date: 2026-11-30
 ---
 

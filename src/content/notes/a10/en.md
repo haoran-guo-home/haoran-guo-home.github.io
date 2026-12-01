@@ -1,8 +1,8 @@
 ---
 title: "A10 Concentration of General Functions (Doob martingales and McDiarmid)"
-series: "Stage 4: Concentration of Martingales (A9–A11)"
-seriesOrder: 4
-order: 2
+series: "Concentration and Limits of Martingales"
+seriesOrder: 1
+order: 10
 date: 2026-11-30
 ---
 

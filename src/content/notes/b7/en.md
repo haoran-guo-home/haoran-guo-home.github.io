@@ -1,8 +1,8 @@
 ---
 title: "B7 Linear Programming Formulations of Decision Problems (occupation measure LP)"
-series: "Stage 2: Adding Decisions (B5–B7)"
-seriesOrder: 7
-order: 3
+series: "Stability and Control of Markov Systems"
+seriesOrder: 2
+order: 7
 date: 2026-11-30
 ---
 

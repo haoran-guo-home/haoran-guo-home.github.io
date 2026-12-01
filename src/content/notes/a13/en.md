@@ -1,8 +1,8 @@
 ---
 title: "A13 Exact Scale of Fluctuations (martingale central limit theorems)"
-series: "Stage 5: Whether the Bounds Are Tight, and the Exact Scale of Fluctuations (A12–A13)"
-seriesOrder: 5
-order: 2
+series: "Concentration and Limits of Martingales"
+seriesOrder: 1
+order: 13
 date: 2026-11-30
 ---
 

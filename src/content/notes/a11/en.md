@@ -1,8 +1,8 @@
 ---
 title: "A11 Bounds Holding Uniformly over Time (time-uniform bounds)"
-series: "Stage 4: Concentration of Martingales (A9–A11)"
-seriesOrder: 4
-order: 3
+series: "Concentration and Limits of Martingales"
+seriesOrder: 1
+order: 11
 date: 2026-11-30
 ---
 

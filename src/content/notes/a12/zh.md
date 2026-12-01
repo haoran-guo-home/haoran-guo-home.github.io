@@ -1,8 +1,8 @@
 ---
 title: "A12 尾概率的精确指数（指数鞅、测度变换与大偏差）"
-series: "阶段五：界是否紧，波动的精确尺度是什么（A12–A13）"
-seriesOrder: 5
-order: 1
+series: "鞅的集中与极限"
+seriesOrder: 1
+order: 12
 date: 2026-11-30
 ---
 

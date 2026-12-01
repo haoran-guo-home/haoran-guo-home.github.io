@@ -1,8 +1,8 @@
 ---
 title: "A7 Maximal Deviation along the Whole Path (maximal inequalities)"
-series: "Stage 3: From a Single Time to the Whole Path (A7–A8)"
-seriesOrder: 3
-order: 1
+series: "Concentration and Limits of Martingales"
+seriesOrder: 1
+order: 7
 date: 2026-11-30
 ---
 

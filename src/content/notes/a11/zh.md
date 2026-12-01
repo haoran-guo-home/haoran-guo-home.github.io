@@ -1,8 +1,8 @@
 ---
 title: "A11 对所有时刻同时成立的界（时间一致界）"
-series: "阶段四：鞅的集中（A9–A11）"
-seriesOrder: 4
-order: 3
+series: "鞅的集中与极限"
+seriesOrder: 1
+order: 11
 date: 2026-11-30
 ---
 

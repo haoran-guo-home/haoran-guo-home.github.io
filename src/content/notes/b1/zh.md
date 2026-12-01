@@ -1,7 +1,7 @@
 ---
 title: "B1 回到起点的概率与时间（随机游走与首达时）"
-series: "阶段一：没有决策时，过程的长期行为（B1–B4）"
-seriesOrder: 6
+series: "马尔可夫系统的稳定性与控制"
+seriesOrder: 2
 order: 1
 date: 2026-11-30
 ---

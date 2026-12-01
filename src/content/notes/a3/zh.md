@@ -1,6 +1,6 @@
 ---
 title: "A3 方差较小时的集中（Bernstein 与次指数）"
-series: "阶段一：独立和偏离均值多远（A1–A3）"
+series: "鞅的集中与极限"
 seriesOrder: 1
 order: 3
 date: 2026-11-30

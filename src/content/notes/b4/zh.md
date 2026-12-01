@@ -1,7 +1,7 @@
 ---
 title: "B4 各状态与长期平均的偏差（Poisson 方程）"
-series: "阶段一：没有决策时，过程的长期行为（B1–B4）"
-seriesOrder: 6
+series: "马尔可夫系统的稳定性与控制"
+seriesOrder: 2
 order: 4
 date: 2026-11-30
 ---

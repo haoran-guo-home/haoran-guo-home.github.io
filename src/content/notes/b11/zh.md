@@ -1,8 +1,8 @@
 ---
 title: "B11 大系统的确定性近似（均值场极限，Kurtz 定理）"
-series: "阶段四：大系统中松弛何时是紧的（B11–B14）"
-seriesOrder: 9
-order: 1
+series: "马尔可夫系统的稳定性与控制"
+seriesOrder: 2
+order: 11
 date: 2026-11-30
 ---
 

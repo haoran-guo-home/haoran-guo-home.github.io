@@ -1,8 +1,8 @@
 ---
 title: "B9 共享资源的多个子系统（弱耦合 DP 与 restless bandit）"
-series: "阶段三：加入资源约束（B8–B10）"
-seriesOrder: 8
-order: 2
+series: "马尔可夫系统的稳定性与控制"
+seriesOrder: 2
+order: 9
 date: 2026-11-30
 ---
 

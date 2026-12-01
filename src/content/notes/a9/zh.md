@@ -1,8 +1,8 @@
 ---
 title: "A9 依赖增量之和的集中（Azuma–Hoeffding 与 Freedman 不等式）"
-series: "阶段四：鞅的集中（A9–A11）"
-seriesOrder: 4
-order: 1
+series: "鞅的集中与极限"
+seriesOrder: 1
+order: 9
 date: 2026-11-30
 ---
 

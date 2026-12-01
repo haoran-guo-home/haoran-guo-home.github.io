@@ -1,8 +1,8 @@
 ---
 title: "B6 Optimal Decisions under Long-Run Average Reward (average-reward MDPs)"
-series: "Stage 2: Adding Decisions (B5–B7)"
-seriesOrder: 7
-order: 2
+series: "Stability and Control of Markov Systems"
+seriesOrder: 2
+order: 6
 date: 2026-11-30
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: "B11 Deterministic Approximation of Large Systems (mean-field limits, Kurtz's theorem)"
-series: "Stage 4: When Relaxations Are Tight in Large Systems (B11–B14)"
-seriesOrder: 9
-order: 1
+series: "Stability and Control of Markov Systems"
+seriesOrder: 2
+order: 11
 date: 2026-11-30
 ---
 

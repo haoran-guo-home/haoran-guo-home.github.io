@@ -1,8 +1,8 @@
 ---
 title: "A10 一般函数的集中（Doob 鞅与 McDiarmid）"
-series: "阶段四：鞅的集中（A9–A11）"
-seriesOrder: 4
-order: 2
+series: "鞅的集中与极限"
+seriesOrder: 1
+order: 10
 date: 2026-11-30
 ---
 

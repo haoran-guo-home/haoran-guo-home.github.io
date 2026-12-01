@@ -1,8 +1,8 @@
 ---
 title: "B14 确定性近似之外的波动（扩散近似）"
-series: "阶段四：大系统中松弛何时是紧的（B11–B14）"
-seriesOrder: 9
-order: 4
+series: "马尔可夫系统的稳定性与控制"
+seriesOrder: 2
+order: 14
 date: 2026-11-30
 ---
 

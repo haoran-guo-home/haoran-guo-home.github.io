@@ -1,8 +1,8 @@
 ---
 title: "A6 随机时刻停止时的公平性（停时与可选停时定理）"
-series: "阶段二：增量依赖历史时还剩什么结构（A4–A6）"
-seriesOrder: 2
-order: 3
+series: "鞅的集中与极限"
+seriesOrder: 1
+order: 6
 date: 2026-11-30
 ---
 

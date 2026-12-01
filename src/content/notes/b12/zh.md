@@ -1,8 +1,8 @@
 ---
 title: "B12 松弛策略的渐近最优性（不动点与全局吸引子）"
-series: "阶段四：大系统中松弛何时是紧的（B11–B14）"
-seriesOrder: 9
-order: 2
+series: "马尔可夫系统的稳定性与控制"
+seriesOrder: 2
+order: 12
 date: 2026-11-30
 ---
 

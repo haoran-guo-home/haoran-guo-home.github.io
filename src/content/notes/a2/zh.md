@@ -1,6 +1,6 @@
 ---
 title: "A2 有界变量的集中（Hoeffding 引理与次高斯）"
-series: "阶段一：独立和偏离均值多远（A1–A3）"
+series: "鞅的集中与极限"
 seriesOrder: 1
 order: 2
 date: 2026-11-30

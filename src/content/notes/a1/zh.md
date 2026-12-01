@@ -1,6 +1,6 @@
 ---
 title: "A1 偏离均值的概率（Markov、Chebyshev 到 Chernoff）"
-series: "阶段一：独立和偏离均值多远（A1–A3）"
+series: "鞅的集中与极限"
 seriesOrder: 1
 order: 1
 date: 2026-11-30

@@ -1,8 +1,8 @@
 ---
 title: "B10 松弛问题的上界与策略（Lagrangian 松弛与流体松弛）"
-series: "阶段三：加入资源约束（B8–B10）"
-seriesOrder: 8
-order: 3
+series: "马尔可夫系统的稳定性与控制"
+seriesOrder: 2
+order: 10
 date: 2026-11-30
 ---
 

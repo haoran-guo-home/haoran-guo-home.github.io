@@ -1,8 +1,8 @@
 ---
 title: "A12 Exact Exponents of Tail Probabilities (exponential martingales, change of measure, and large deviations)"
-series: "Stage 5: Whether the Bounds Are Tight, and the Exact Scale of Fluctuations (A12–A13)"
-seriesOrder: 5
-order: 1
+series: "Concentration and Limits of Martingales"
+seriesOrder: 1
+order: 12
 date: 2026-11-30
 ---
 

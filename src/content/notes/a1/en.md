@@ -1,6 +1,6 @@
 ---
 title: "A1 Probability of Deviating from the Mean (from Markov and Chebyshev to Chernoff)"
-series: "Stage 1: How Far an Independent Sum Deviates from Its Mean (A1–A3)"
+series: "Concentration and Limits of Martingales"
 seriesOrder: 1
 order: 1
 date: 2026-11-30

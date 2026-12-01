@@ -1,8 +1,8 @@
 ---
 title: "B9 Many Subsystems Sharing Resources (weakly coupled DPs and restless bandits)"
-series: "Stage 3: Adding Resource Constraints (B8–B10)"
-seriesOrder: 8
-order: 2
+series: "Stability and Control of Markov Systems"
+seriesOrder: 2
+order: 9
 date: 2026-11-30
 ---
 
