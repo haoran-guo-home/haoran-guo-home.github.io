@@ -1,5 +1,5 @@
 ---
-title: "A9 Concentration of Sums of Dependent Increments (Azuma–Hoeffding and Freedman inequalities)"
+title: "Azuma–Hoeffding and Freedman Inequalities"
 series: "Concentration and Limits of Martingales"
 seriesOrder: 1
 order: 9

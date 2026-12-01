@@ -1,5 +1,5 @@
 ---
-title: "B2 Long-Run Averages and Stationary Distributions (ergodic theory of Markov chains and renewal theory)"
+title: "Ergodic Theory of Markov Chains and Renewal Theory"
 series: "Stability and Control of Markov Systems"
 seriesOrder: 2
 order: 2

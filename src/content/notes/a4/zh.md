@@ -1,5 +1,5 @@
 ---
-title: "A4 给定历史的最优预测（条件期望与滤子）"
+title: "条件期望与滤子"
 series: "鞅的集中与极限"
 seriesOrder: 1
 order: 4

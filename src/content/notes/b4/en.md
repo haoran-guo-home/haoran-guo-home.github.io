@@ -1,5 +1,5 @@
 ---
-title: "B4 Deviation of Each State from the Long-Run Average (the Poisson equation)"
+title: "The Poisson Equation"
 series: "Stability and Control of Markov Systems"
 seriesOrder: 2
 order: 4

@@ -1,5 +1,5 @@
 ---
-title: "A10 Concentration of General Functions (Doob martingales and McDiarmid)"
+title: "Doob Martingales and McDiarmid"
 series: "Concentration and Limits of Martingales"
 seriesOrder: 1
 order: 10

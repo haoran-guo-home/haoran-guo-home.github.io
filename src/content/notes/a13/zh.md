@@ -1,5 +1,5 @@
 ---
-title: "A13 波动的精确尺度（鞅中心极限定理）"
+title: "鞅中心极限定理"
 series: "鞅的集中与极限"
 seriesOrder: 1
 order: 13

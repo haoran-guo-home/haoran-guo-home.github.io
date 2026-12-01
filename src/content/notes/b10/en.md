@@ -1,5 +1,5 @@
 ---
-title: "B10 Upper Bounds and Policies from Relaxations (Lagrangian and fluid relaxations)"
+title: "Lagrangian and Fluid Relaxations"
 series: "Stability and Control of Markov Systems"
 seriesOrder: 2
 order: 10

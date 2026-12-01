@@ -1,5 +1,5 @@
 ---
-title: "B7 Linear Programming Formulations of Decision Problems (occupation measure LP)"
+title: "Occupation Measure LP"
 series: "Stability and Control of Markov Systems"
 seriesOrder: 2
 order: 7

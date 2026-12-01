@@ -1,5 +1,5 @@
 ---
-title: "B6 长期平均报酬下的最优决策（平均报酬 MDP）"
+title: "平均报酬 MDP"
 series: "马尔可夫系统的稳定性与控制"
 seriesOrder: 2
 order: 6

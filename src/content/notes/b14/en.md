@@ -1,5 +1,5 @@
 ---
-title: "B14 Fluctuations beyond the Deterministic Approximation (diffusion approximations)"
+title: "Diffusion Approximations"
 series: "Stability and Control of Markov Systems"
 seriesOrder: 2
 order: 14

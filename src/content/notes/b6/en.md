@@ -1,5 +1,5 @@
 ---
-title: "B6 Optimal Decisions under Long-Run Average Reward (average-reward MDPs)"
+title: "Average-Reward MDPs"
 series: "Stability and Control of Markov Systems"
 seriesOrder: 2
 order: 6

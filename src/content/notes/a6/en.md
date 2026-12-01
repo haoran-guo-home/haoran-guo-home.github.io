@@ -1,5 +1,5 @@
 ---
-title: "A6 Fairness at Random Stopping Times (stopping times and the optional stopping theorem)"
+title: "Stopping Times and the Optional Stopping Theorem"
 series: "Concentration and Limits of Martingales"
 seriesOrder: 1
 order: 6

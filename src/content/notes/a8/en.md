@@ -1,5 +1,5 @@
 ---
-title: "A8 Convergence of Long-Run Averages (martingale convergence theorem and martingale strong law)"
+title: "Martingale Convergence Theorem and Martingale Strong Law"
 series: "Concentration and Limits of Martingales"
 seriesOrder: 1
 order: 8

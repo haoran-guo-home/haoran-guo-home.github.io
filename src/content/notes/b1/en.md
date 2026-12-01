@@ -1,5 +1,5 @@
 ---
-title: "B1 Probability and Time of Return (random walks and hitting times)"
+title: "Random Walks and Hitting Times"
 series: "Stability and Control of Markov Systems"
 seriesOrder: 2
 order: 1

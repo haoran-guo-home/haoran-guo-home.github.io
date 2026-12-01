@@ -1,5 +1,5 @@
 ---
-title: "B8 Decisions under Average Constraints (constrained MDPs)"
+title: "Constrained MDPs"
 series: "Stability and Control of Markov Systems"
 seriesOrder: 2
 order: 8

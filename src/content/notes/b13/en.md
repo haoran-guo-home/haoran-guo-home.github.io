@@ -1,5 +1,5 @@
 ---
-title: "B13 Gap to Optimality (order of the optimality gap)"
+title: "Order of the Optimality Gap"
 series: "Stability and Control of Markov Systems"
 seriesOrder: 2
 order: 13

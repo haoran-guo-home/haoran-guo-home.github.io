@@ -1,5 +1,5 @@
 ---
-title: "A3 方差较小时的集中（Bernstein 与次指数）"
+title: "Bernstein 与次指数"
 series: "鞅的集中与极限"
 seriesOrder: 1
 order: 3

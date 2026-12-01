@@ -1,5 +1,5 @@
 ---
-title: "B7 决策问题的线性规划表示（占用测度 LP）"
+title: "占用测度 LP"
 series: "马尔可夫系统的稳定性与控制"
 seriesOrder: 2
 order: 7

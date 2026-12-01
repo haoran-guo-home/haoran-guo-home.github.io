@@ -1,5 +1,5 @@
 ---
-title: "A10 一般函数的集中（Doob 鞅与 McDiarmid）"
+title: "Doob 鞅与 McDiarmid"
 series: "鞅的集中与极限"
 seriesOrder: 1
 order: 10

@@ -1,5 +1,5 @@
 ---
-title: "A3 Concentration under Small Variance (Bernstein and sub-exponentiality)"
+title: "Bernstein and Sub-Exponentiality"
 series: "Concentration and Limits of Martingales"
 seriesOrder: 1
 order: 3

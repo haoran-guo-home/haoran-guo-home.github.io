@@ -1,5 +1,5 @@
 ---
-title: "A7 整条路径的最大偏离（极大不等式）"
+title: "极大不等式"
 series: "鞅的集中与极限"
 seriesOrder: 1
 order: 7

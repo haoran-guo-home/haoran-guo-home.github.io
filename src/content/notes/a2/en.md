@@ -1,5 +1,5 @@
 ---
-title: "A2 Concentration of Bounded Variables (Hoeffding's lemma and sub-Gaussianity)"
+title: "Hoeffding's Lemma and Sub-Gaussianity"
 series: "Concentration and Limits of Martingales"
 seriesOrder: 1
 order: 2

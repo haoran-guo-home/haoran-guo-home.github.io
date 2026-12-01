@@ -1,5 +1,5 @@
 ---
-title: "A11 Bounds Holding Uniformly over Time (time-uniform bounds)"
+title: "Time-Uniform Bounds"
 series: "Concentration and Limits of Martingales"
 seriesOrder: 1
 order: 11

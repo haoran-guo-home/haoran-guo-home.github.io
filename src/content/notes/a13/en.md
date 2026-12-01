@@ -1,5 +1,5 @@
 ---
-title: "A13 Exact Scale of Fluctuations (martingale central limit theorems)"
+title: "Martingale Central Limit Theorems"
 series: "Concentration and Limits of Martingales"
 seriesOrder: 1
 order: 13

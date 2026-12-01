@@ -1,5 +1,5 @@
 ---
-title: "A1 Probability of Deviating from the Mean (from Markov and Chebyshev to Chernoff)"
+title: "From Markov and Chebyshev to Chernoff"
 series: "Concentration and Limits of Martingales"
 seriesOrder: 1
 order: 1

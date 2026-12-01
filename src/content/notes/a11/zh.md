@@ -1,5 +1,5 @@
 ---
-title: "A11 对所有时刻同时成立的界（时间一致界）"
+title: "时间一致界"
 series: "鞅的集中与极限"
 seriesOrder: 1
 order: 11

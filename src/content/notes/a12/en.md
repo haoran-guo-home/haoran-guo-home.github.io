@@ -1,5 +1,5 @@
 ---
-title: "A12 Exact Exponents of Tail Probabilities (exponential martingales, change of measure, and large deviations)"
+title: "Exponential Martingales, Change of Measure, and Large Deviations"
 series: "Concentration and Limits of Martingales"
 seriesOrder: 1
 order: 12

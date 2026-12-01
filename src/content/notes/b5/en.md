@@ -1,5 +1,5 @@
 ---
-title: "B5 Finite-Horizon Sequential Decisions (finite-horizon DP)"
+title: "Finite-Horizon DP"
 series: "Stability and Control of Markov Systems"
 seriesOrder: 2
 order: 5

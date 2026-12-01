@@ -1,5 +1,5 @@
 ---
-title: "B11 大系统的确定性近似（均值场极限，Kurtz 定理）"
+title: "均值场极限，Kurtz 定理"
 series: "马尔可夫系统的稳定性与控制"
 seriesOrder: 2
 order: 11

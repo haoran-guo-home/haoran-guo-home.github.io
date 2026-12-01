@@ -1,5 +1,5 @@
 ---
-title: "B3 Drift Criteria for Stability (Foster–Lyapunov criteria)"
+title: "Foster–Lyapunov Criteria"
 series: "Stability and Control of Markov Systems"
 seriesOrder: 2
 order: 3

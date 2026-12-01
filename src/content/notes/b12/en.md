@@ -1,5 +1,5 @@
 ---
-title: "B12 Asymptotic Optimality of Relaxation-Based Policies (fixed points and global attractors)"
+title: "Fixed Points and Global Attractors"
 series: "Stability and Control of Markov Systems"
 seriesOrder: 2
 order: 12

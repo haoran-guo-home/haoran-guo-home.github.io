@@ -1,5 +1,5 @@
 ---
-title: "B11 Deterministic Approximation of Large Systems (mean-field limits, Kurtz's theorem)"
+title: "Mean-Field Limits, Kurtz's Theorem"
 series: "Stability and Control of Markov Systems"
 seriesOrder: 2
 order: 11

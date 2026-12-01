@@ -1,5 +1,5 @@
 ---
-title: "B9 Many Subsystems Sharing Resources (weakly coupled DPs and restless bandits)"
+title: "Weakly Coupled DPs and Restless Bandits"
 series: "Stability and Control of Markov Systems"
 seriesOrder: 2
 order: 9

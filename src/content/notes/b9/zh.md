@@ -1,5 +1,5 @@
 ---
-title: "B9 共享资源的多个子系统（弱耦合 DP 与 restless bandit）"
+title: "弱耦合 DP 与 restless bandit"
 series: "马尔可夫系统的稳定性与控制"
 seriesOrder: 2
 order: 9

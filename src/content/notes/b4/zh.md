@@ -1,5 +1,5 @@
 ---
-title: "B4 各状态与长期平均的偏差（Poisson 方程）"
+title: "Poisson 方程"
 series: "马尔可夫系统的稳定性与控制"
 seriesOrder: 2
 order: 4

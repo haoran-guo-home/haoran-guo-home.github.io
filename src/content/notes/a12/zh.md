@@ -1,5 +1,5 @@
 ---
-title: "A12 尾概率的精确指数（指数鞅、测度变换与大偏差）"
+title: "指数鞅、测度变换与大偏差"
 series: "鞅的集中与极限"
 seriesOrder: 1
 order: 12

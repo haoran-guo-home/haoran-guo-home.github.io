@@ -1,5 +1,5 @@
 ---
-title: "B1 回到起点的概率与时间（随机游走与首达时）"
+title: "随机游走与首达时"
 series: "马尔可夫系统的稳定性与控制"
 seriesOrder: 2
 order: 1

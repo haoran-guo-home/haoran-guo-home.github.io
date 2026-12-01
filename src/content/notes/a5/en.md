@@ -1,5 +1,5 @@
 ---
-title: "A5 Decomposing Drift and Noise (martingales, supermartingales, and the Doob decomposition)"
+title: "Martingales, Supermartingales, and the Doob Decomposition"
 series: "Concentration and Limits of Martingales"
 seriesOrder: 1
 order: 5

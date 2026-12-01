@@ -1,5 +1,5 @@
 ---
-title: "A1 偏离均值的概率（Markov、Chebyshev 到 Chernoff）"
+title: "Markov、Chebyshev 到 Chernoff"
 series: "鞅的集中与极限"
 seriesOrder: 1
 order: 1
