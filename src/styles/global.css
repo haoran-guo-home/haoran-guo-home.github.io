@@ -952,3 +952,55 @@ html[data-note-lang="zh"] [data-lang="en"] {
 .note-body p.note-caption em {
   font-style: normal;
 }
+
+/* 目录页：按阶段折叠 */
+.notes-fold {
+  border-top: 1px solid var(--border-soft);
+}
+
+.notes-fold:last-of-type {
+  border-bottom: 1px solid var(--border-soft);
+}
+
+.notes-fold-title {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+  padding: 0.85rem 0;
+  color: #161c22;
+  font-weight: 500;
+  cursor: pointer;
+  list-style: none;
+}
+
+.notes-fold-title::-webkit-details-marker {
+  display: none;
+}
+
+.notes-fold-title::before {
+  content: "";
+  flex-shrink: 0;
+  width: 0.45rem;
+  height: 0.45rem;
+  border-right: 1.5px solid var(--text-soft);
+  border-bottom: 1.5px solid var(--text-soft);
+  transform: translateY(-0.1rem) rotate(-45deg);
+  transition: transform 0.15s ease;
+}
+
+.notes-fold[open] > .notes-fold-title::before {
+  transform: translateY(-0.2rem) rotate(45deg);
+}
+
+.notes-fold-title:hover {
+  color: var(--accent);
+}
+
+.notes-fold > .notes-list {
+  padding: 0 0 1.1rem 1.05rem;
+  gap: 0.6rem;
+}
+
+.notes-fold .notes-item-title {
+  font-weight: 400;
+}

@@ -45,7 +45,7 @@ const titleOf = (n: Note, lang: "en" | "zh") => (n[lang] ?? n.primary).data.titl
         <header class="note-header">
           {entry.data.series && (
             <p class="note-series">
-              {entry.data.series} · {lang === "zh" ? `第 ${entry.data.order} 篇` : `No. ${entry.data.order}`}
+              {entry.data.series}
             </p>
           )}
           <h1 class="note-title">{entry.data.title}</h1>

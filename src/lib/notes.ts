@@ -28,23 +28,20 @@ export async function getNotes(): Promise<Note[]> {
     .map((note) => ({ ...note, primary: (note.en ?? note.zh)! }) as Note)
     .sort(
       (a, b) =>
+        (a.primary.data.seriesOrder ?? 0) - (b.primary.data.seriesOrder ?? 0) ||
         (a.primary.data.series ?? "").localeCompare(b.primary.data.series ?? "") ||
         a.primary.data.order - b.primary.data.order,
     );
 }
 
-/** 按系列分组，系列顺序按该系列最早一篇的日期 */
+/** 按系列分组，保持 getNotes 的顺序（seriesOrder → 系列名 → order） */
 export function groupBySeries(notes: Note[]) {
   const groups = new Map<string, Note[]>();
   for (const note of notes) {
     const key = note.primary.data.series ?? "";
     groups.set(key, [...(groups.get(key) ?? []), note]);
   }
-  return [...groups.values()].sort(
-    (a, b) =>
-      Math.min(...a.map((n) => n.primary.data.date.getTime())) -
-      Math.min(...b.map((n) => n.primary.data.date.getTime())),
-  );
+  return [...groups.values()];
 }
 
 export const formatDate = (date: Date) =>

@@ -58,6 +58,8 @@ const notes = defineCollection({
     title: z.string(),
     /** 所属系列名称（中英文文件各写各自语言的名称）；可不写 */
     series: z.string().optional(),
+    /** 系列之间的排序序号（小的在前）；可不写 */
+    seriesOrder: z.number().int().optional(),
     /** 排序序号，用于排序和上一篇 / 下一篇 */
     order: z.number().int(),
     date: z.coerce.date(),

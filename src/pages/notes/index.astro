@@ -23,37 +23,40 @@ const groups = groupBySeries(await getNotes());
     ) : (
       groups.map((group) => {
         const first = group[0];
-        return (
-          <section class="notes-series">
-            {first.primary.data.series && (
-              <h2 class="research-group-heading">
-                <span data-lang="en">{(first.en ?? first.zh)!.data.series}</span>
-                <span data-lang="zh">{(first.zh ?? first.en)!.data.series}</span>
-              </h2>
-            )}
-            <ol class="notes-list">
-              {group.map((note) => (
-                <li class="notes-item">
-                  <a href={withBase(`/notes/${note.slug}/`)} class="notes-item-link">
-                    <span class="notes-item-title">
-                      <span data-lang="en">{(note.en ?? note.zh)!.data.title}</span>
-                      <span data-lang="zh">{(note.zh ?? note.en)!.data.title}</span>
-                    </span>
-                    <span class="notes-item-date">
-                      <span data-lang="en">{formatDate(note.primary.data.date)}</span>
-                      <span data-lang="zh">{formatDateZh(note.primary.data.date)}</span>
-                    </span>
-                  </a>
-                  {note.primary.data.summary && (
-                    <p class="notes-item-summary">
-                      <span data-lang="en">{(note.en ?? note.zh)!.data.summary}</span>
-                      <span data-lang="zh">{(note.zh ?? note.en)!.data.summary}</span>
-                    </p>
-                  )}
-                </li>
-              ))}
-            </ol>
-          </section>
+        const list = (
+          <ol class="notes-list">
+            {group.map((note) => (
+              <li class="notes-item">
+                <a href={withBase(`/notes/${note.slug}/`)} class="notes-item-link">
+                  <span class="notes-item-title">
+                    <span data-lang="en">{(note.en ?? note.zh)!.data.title}</span>
+                    <span data-lang="zh">{(note.zh ?? note.en)!.data.title}</span>
+                  </span>
+                  <span class="notes-item-date">
+                    <span data-lang="en">{formatDate(note.primary.data.date)}</span>
+                    <span data-lang="zh">{formatDateZh(note.primary.data.date)}</span>
+                  </span>
+                </a>
+                {note.primary.data.summary && (
+                  <p class="notes-item-summary">
+                    <span data-lang="en">{(note.en ?? note.zh)!.data.summary}</span>
+                    <span data-lang="zh">{(note.zh ?? note.en)!.data.summary}</span>
+                  </p>
+                )}
+              </li>
+            ))}
+          </ol>
+        );
+        return first.primary.data.series ? (
+          <details class="notes-fold">
+            <summary class="notes-fold-title">
+              <span data-lang="en">{(first.en ?? first.zh)!.data.series}</span>
+              <span data-lang="zh">{(first.zh ?? first.en)!.data.series}</span>
+            </summary>
+            {list}
+          </details>
+        ) : (
+          <section class="notes-series">{list}</section>
         );
       })
     )}
