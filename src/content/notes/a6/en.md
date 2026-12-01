@@ -1,5 +1,5 @@
 ---
-title: "Stopping Times and the Optional Stopping Theorem"
+title: "A6 Stopping Times and the Optional Stopping Theorem"
 series: "Concentration and Limits of Martingales"
 seriesOrder: 1
 order: 6

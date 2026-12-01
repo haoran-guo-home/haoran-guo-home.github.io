@@ -1,5 +1,5 @@
 ---
-title: "Maximal Inequalities"
+title: "A7 Maximal Inequalities"
 series: "Concentration and Limits of Martingales"
 seriesOrder: 1
 order: 7

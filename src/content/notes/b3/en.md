@@ -1,5 +1,5 @@
 ---
-title: "Foster–Lyapunov Criteria"
+title: "B3 Foster–Lyapunov Criteria"
 series: "Stability and Control of Markov Systems"
 seriesOrder: 2
 order: 3

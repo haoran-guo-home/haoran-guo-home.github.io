@@ -1,5 +1,5 @@
 ---
-title: "鞅收敛定理与鞅强大数律"
+title: "A8 鞅收敛定理与鞅强大数律"
 series: "鞅的集中与极限"
 seriesOrder: 1
 order: 8

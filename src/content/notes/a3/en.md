@@ -1,5 +1,5 @@
 ---
-title: "Bernstein and Sub-Exponentiality"
+title: "A3 Bernstein and Sub-Exponentiality"
 series: "Concentration and Limits of Martingales"
 seriesOrder: 1
 order: 3

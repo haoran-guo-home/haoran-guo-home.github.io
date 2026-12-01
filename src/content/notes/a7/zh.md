@@ -1,5 +1,5 @@
 ---
-title: "极大不等式"
+title: "A7 极大不等式"
 series: "鞅的集中与极限"
 seriesOrder: 1
 order: 7

@@ -1,5 +1,5 @@
 ---
-title: "Constrained MDPs"
+title: "B8 Constrained MDPs"
 series: "Stability and Control of Markov Systems"
 seriesOrder: 2
 order: 8

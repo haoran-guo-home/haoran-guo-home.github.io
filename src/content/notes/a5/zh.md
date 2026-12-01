@@ -1,5 +1,5 @@
 ---
-title: "鞅、上鞅与 Doob 分解"
+title: "A5 鞅、上鞅与 Doob 分解"
 series: "鞅的集中与极限"
 seriesOrder: 1
 order: 5

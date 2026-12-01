@@ -1,5 +1,5 @@
 ---
-title: "Average-Reward MDPs"
+title: "B6 Average-Reward MDPs"
 series: "Stability and Control of Markov Systems"
 seriesOrder: 2
 order: 6

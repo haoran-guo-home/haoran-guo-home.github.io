@@ -1,5 +1,5 @@
 ---
-title: "Hoeffding's Lemma and Sub-Gaussianity"
+title: "A2 Hoeffding's Lemma and Sub-Gaussianity"
 series: "Concentration and Limits of Martingales"
 seriesOrder: 1
 order: 2

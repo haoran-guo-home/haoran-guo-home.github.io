@@ -1,5 +1,5 @@
 ---
-title: "Weakly Coupled DPs and Restless Bandits"
+title: "B9 Weakly Coupled DPs and Restless Bandits"
 series: "Stability and Control of Markov Systems"
 seriesOrder: 2
 order: 9

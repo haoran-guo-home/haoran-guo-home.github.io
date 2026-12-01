@@ -1,5 +1,5 @@
 ---
-title: "随机游走与首达时"
+title: "B1 随机游走与首达时"
 series: "马尔可夫系统的稳定性与控制"
 seriesOrder: 2
 order: 1

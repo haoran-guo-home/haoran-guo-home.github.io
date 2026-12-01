@@ -1,5 +1,5 @@
 ---
-title: "Random Walks and Hitting Times"
+title: "B1 Random Walks and Hitting Times"
 series: "Stability and Control of Markov Systems"
 seriesOrder: 2
 order: 1

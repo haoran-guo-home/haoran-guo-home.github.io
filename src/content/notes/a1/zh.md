@@ -1,5 +1,5 @@
 ---
-title: "Markov、Chebyshev 到 Chernoff"
+title: "A1 Markov、Chebyshev 到 Chernoff"
 series: "鞅的集中与极限"
 seriesOrder: 1
 order: 1

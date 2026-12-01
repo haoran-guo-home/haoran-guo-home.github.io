@@ -1,5 +1,5 @@
 ---
-title: "Occupation Measure LP"
+title: "B7 Occupation Measure LP"
 series: "Stability and Control of Markov Systems"
 seriesOrder: 2
 order: 7

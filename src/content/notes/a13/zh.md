@@ -1,5 +1,5 @@
 ---
-title: "鞅中心极限定理"
+title: "A13 鞅中心极限定理"
 series: "鞅的集中与极限"
 seriesOrder: 1
 order: 13

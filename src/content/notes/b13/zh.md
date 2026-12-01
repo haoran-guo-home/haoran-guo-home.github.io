@@ -1,5 +1,5 @@
 ---
-title: "最优性间隙的阶"
+title: "B13 最优性间隙的阶"
 series: "马尔可夫系统的稳定性与控制"
 seriesOrder: 2
 order: 13

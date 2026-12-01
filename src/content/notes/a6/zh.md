@@ -1,5 +1,5 @@
 ---
-title: "停时与可选停时定理"
+title: "A6 停时与可选停时定理"
 series: "鞅的集中与极限"
 seriesOrder: 1
 order: 6

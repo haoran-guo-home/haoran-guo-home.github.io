@@ -1,5 +1,5 @@
 ---
-title: "Martingale Convergence Theorem and Martingale Strong Law"
+title: "A8 Martingale Convergence Theorem and Martingale Strong Law"
 series: "Concentration and Limits of Martingales"
 seriesOrder: 1
 order: 8

@@ -1,5 +1,5 @@
 ---
-title: "Bernstein 与次指数"
+title: "A3 Bernstein 与次指数"
 series: "鞅的集中与极限"
 seriesOrder: 1
 order: 3

@@ -1,5 +1,5 @@
 ---
-title: "Hoeffding 引理与次高斯"
+title: "A2 Hoeffding 引理与次高斯"
 series: "鞅的集中与极限"
 seriesOrder: 1
 order: 2

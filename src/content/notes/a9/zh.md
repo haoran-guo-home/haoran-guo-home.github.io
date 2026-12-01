@@ -1,5 +1,5 @@
 ---
-title: "Azuma–Hoeffding 与 Freedman 不等式"
+title: "A9 Azuma–Hoeffding 与 Freedman 不等式"
 series: "鞅的集中与极限"
 seriesOrder: 1
 order: 9

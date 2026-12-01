@@ -1,5 +1,5 @@
 ---
-title: "Poisson 方程"
+title: "B4 Poisson 方程"
 series: "马尔可夫系统的稳定性与控制"
 seriesOrder: 2
 order: 4

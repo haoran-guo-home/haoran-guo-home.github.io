@@ -1,5 +1,5 @@
 ---
-title: "Lagrangian 松弛与流体松弛"
+title: "B10 Lagrangian 松弛与流体松弛"
 series: "马尔可夫系统的稳定性与控制"
 seriesOrder: 2
 order: 10

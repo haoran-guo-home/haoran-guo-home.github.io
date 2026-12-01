@@ -1,5 +1,5 @@
 ---
-title: "Diffusion Approximations"
+title: "B14 Diffusion Approximations"
 series: "Stability and Control of Markov Systems"
 seriesOrder: 2
 order: 14

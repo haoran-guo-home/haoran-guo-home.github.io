@@ -1,5 +1,5 @@
 ---
-title: "Fixed Points and Global Attractors"
+title: "B12 Fixed Points and Global Attractors"
 series: "Stability and Control of Markov Systems"
 seriesOrder: 2
 order: 12

@@ -1,5 +1,5 @@
 ---
-title: "Doob 鞅与 McDiarmid"
+title: "A10 Doob 鞅与 McDiarmid"
 series: "鞅的集中与极限"
 seriesOrder: 1
 order: 10

@@ -1,5 +1,5 @@
 ---
-title: "Foster–Lyapunov 判据"
+title: "B3 Foster–Lyapunov 判据"
 series: "马尔可夫系统的稳定性与控制"
 seriesOrder: 2
 order: 3

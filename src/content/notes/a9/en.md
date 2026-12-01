@@ -1,5 +1,5 @@
 ---
-title: "Azuma–Hoeffding and Freedman Inequalities"
+title: "A9 Azuma–Hoeffding and Freedman Inequalities"
 series: "Concentration and Limits of Martingales"
 seriesOrder: 1
 order: 9

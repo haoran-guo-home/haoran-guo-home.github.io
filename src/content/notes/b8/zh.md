@@ -1,5 +1,5 @@
 ---
-title: "约束 MDP"
+title: "B8 约束 MDP"
 series: "马尔可夫系统的稳定性与控制"
 seriesOrder: 2
 order: 8

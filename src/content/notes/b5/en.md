@@ -1,5 +1,5 @@
 ---
-title: "Finite-Horizon DP"
+title: "B5 Finite-Horizon DP"
 series: "Stability and Control of Markov Systems"
 seriesOrder: 2
 order: 5

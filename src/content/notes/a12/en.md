@@ -1,5 +1,5 @@
 ---
-title: "Exponential Martingales, Change of Measure, and Large Deviations"
+title: "A12 Exponential Martingales, Change of Measure, and Large Deviations"
 series: "Concentration and Limits of Martingales"
 seriesOrder: 1
 order: 12

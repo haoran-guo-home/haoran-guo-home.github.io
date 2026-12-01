@@ -1,5 +1,5 @@
 ---
-title: "The Poisson Equation"
+title: "B4 The Poisson Equation"
 series: "Stability and Control of Markov Systems"
 seriesOrder: 2
 order: 4

@@ -1,5 +1,5 @@
 ---
-title: "Mean-Field Limits, Kurtz's Theorem"
+title: "B11 Mean-Field Limits, Kurtz's Theorem"
 series: "Stability and Control of Markov Systems"
 seriesOrder: 2
 order: 11
