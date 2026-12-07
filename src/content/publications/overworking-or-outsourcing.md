@@ -17,6 +17,7 @@ bullets:
   - highlight: "Finalist,"
     text: "IISE DAIS Division Best Student Paper Competition, 2024"
 featured: true
+sortOrder: 2
 ---
 
 摘要摘自 SSRN 条目（版本截至用户提供的文本）。

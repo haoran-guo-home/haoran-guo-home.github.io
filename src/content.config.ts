@@ -44,6 +44,8 @@ const publications = defineCollection({
       .optional(),
     links: publicationLinksSchema.optional().default({}),
     featured: z.boolean().optional().default(false),
+    /** 手动排序：数字小的在前；不写的排在有数字的后面 */
+    sortOrder: z.number().int().optional(),
     hidden: z.boolean().optional().default(false),
   }),
 });

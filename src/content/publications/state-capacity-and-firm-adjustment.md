@@ -26,6 +26,7 @@ mediaLinks:
   - label: Mr. Mall (in Chinese)
     href: https://mp.weixin.qq.com/s/7Gi8ArSUbtNLDKal1-XxnQ
 featured: true
+sortOrder: 1
 ---
 
 摘要摘自 SSRN 条目（版本截至用户提供的文本）。

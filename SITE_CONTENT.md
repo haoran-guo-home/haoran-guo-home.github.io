@@ -33,7 +33,7 @@ location: Beijing, China
 email: ghr24@mails.tsinghua.edu.cn
 description: Academic homepage for research on smart-city operations, data-driven optimization, and analytics for social good.
 siteUrl: https://haoran-guo-home.github.io
-updatedAt: November 2026
+updatedAt: December 2026
 avatarUrl: /profile-photo.png
 ```
 
@@ -78,7 +78,7 @@ My research interests include smart-city operations, data-driven optimization, a
 
 ### 4. Footer
 
-Footer 右侧显示：`Updated: November 2026`；有已发布笔记时，前面再显示一个 `Notes` 链接。
+Footer 右侧显示：`Updated: December 2026`；有已发布笔记时，前面再显示一个 `Notes` 链接。
 
 ### 5. Research 区块展示规则
 
@@ -86,7 +86,8 @@ Footer 右侧显示：`Updated: November 2026`；有已发布笔记时，前面�
 - Research 条目来自 `src/content/publications/`
 - `hidden: true` 的条目暂不在网站显示；恢复展示时移除该设置或改为 `false`。
 - 当前排序规则如下：
-  - `featured: true` 的条目优先
+  - 先按 `sortOrder` 从小到大（手动指定；未写的排在后面）。当前：Walkable = 1，Overworking = 2，Charity Retail = 3
+  - 再 `featured: true` 的条目优先
   - 再按 `year` 从大到小
   - 再按类别顺序：`publication` → `working-paper` → `work-in-progress`
   - 最后按标题字母序
@@ -98,6 +99,25 @@ Footer 右侧显示：`Updated: November 2026`；有已发布笔记时，前面�
 ### 6. Research 条目
 
 以下按首页排序规则列出条目；标记 `hidden: true` 的条目保留在内容主稿中，暂不展示。
+
+#### 条目：Charity Retail Operations
+
+```yaml
+sourceFile: src/content/publications/charity-retail-operations.md
+title: Charity Retail Operations: Shelf Age, Labor, and the Kindness Paradox
+authors:
+  - Haoran Guo
+  - Dazhou Lei
+  - Shujie Jiang (Buy42)
+  - Wei Qi
+year: 2026
+category: working-paper
+status: Working Paper
+abstract: 论文原版摘要（见源文件）
+featured: true
+sortOrder: 3
+links: 暂无（SSRN 未挂出）
+```
 
 #### 条目 1
 

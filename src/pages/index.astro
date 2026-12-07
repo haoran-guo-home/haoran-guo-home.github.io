@@ -21,6 +21,7 @@ const groupOrder = ["working-paper", "publication", "work-in-progress"] as const
 
 const researchEntries = (await getCollection("publications", ({ data }) => !data.hidden)).sort(
   (left, right) =>
+    (left.data.sortOrder ?? 999) - (right.data.sortOrder ?? 999) ||
     Number(right.data.featured ?? false) - Number(left.data.featured ?? false) ||
     right.data.year - left.data.year ||
     categoryOrder[left.data.category] - categoryOrder[right.data.category] ||
