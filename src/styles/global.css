@@ -750,6 +750,12 @@ html[data-note-lang="zh"] [data-lang="en"] {
   font-weight: 600;
 }
 
+/* 紧跟在引导段落后的列表，贴近上一段 */
+.note-body p + ul,
+.note-body p + ol {
+  margin-top: -0.5rem;
+}
+
 .note-body li + li {
   margin-top: 0.25rem;
 }
@@ -822,7 +828,7 @@ html[data-note-lang="zh"] [data-lang="en"] {
 }
 
 .note-body .katex-display {
-  margin: 1.25rem 0;
+  margin: 0.75rem 0;
   overflow-x: auto;
   overflow-y: hidden;
   padding: 0.25rem 0;
