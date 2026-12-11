@@ -13,8 +13,8 @@ $$\sum_{k=1}^n\mathbb{E}\big[X_{n,k}^2\,\mathbb{1}\{|X_{n,k}|>\varepsilon\}\big]
 则 $\sum_{k=1}^n X_{n,k}\Rightarrow N(0,\sigma^2)$。若 $\max_k\mathbb{E}X_{n,k}^2\to 0$，则上述 Lindeberg 条件也是必要的。
 
 **定理 13.2（鞅中心极限定理；Brown；McLeish；Hall–Heyde）** 设对每个 $n$，$(\mathcal{F}_{n,k})_{0\le k\le n}$ 为滤子，$X_{n,k}$ 是 $\mathcal{F}_{n,k}$-可测的、平方可积，且 $\mathbb{E}[X_{n,k}\mid\mathcal{F}_{n,k-1}]=0$。若
-- (i) 条件方差收敛：$\sum_{k=1}^n\mathbb{E}\big[X_{n,k}^2\mid\mathcal{F}_{n,k-1}\big]\to\sigma^2$ 依概率成立；
-- (ii) 条件 Lindeberg 条件：对任意 $\varepsilon>0$，$\sum_{k=1}^n\mathbb{E}\big[X_{n,k}^2\,\mathbb{1}\{|X_{n,k}|>\varepsilon\}\mid\mathcal{F}_{n,k-1}\big]\to 0$ 依概率成立，
+- (i) 条件方差收敛：$$\sum_{k=1}^n\mathbb{E}\big[X_{n,k}^2\mid\mathcal{F}_{n,k-1}\big]\to\sigma^2$$ 依概率成立；
+- (ii) 条件 Lindeberg 条件：对任意 $\varepsilon>0$，$$\sum_{k=1}^n\mathbb{E}\big[X_{n,k}^2\,\mathbb{1}\{|X_{n,k}|>\varepsilon\}\mid\mathcal{F}_{n,k-1}\big]\to 0$$ 依概率成立，
 
 则 $\sum_{k=1}^n X_{n,k}\Rightarrow N(0,\sigma^2)$。
 
@@ -23,7 +23,7 @@ $$\Big(\frac{S_{\lfloor nt\rfloor}}{\sigma\sqrt{n}}\Big)_{t\in[0,1]}\Rightarrow 
 
 **定理 13.4（鞅泛函中心极限定理）** 设 $X_{n,k}$ 与 $\mathcal{F}_{n,k}$ 如定理 13.2，满足条件 Lindeberg 条件，且对任意 $t\in[0,1]$，
 $$\sum_{k=1}^{\lfloor nt\rfloor}\mathbb{E}\big[X_{n,k}^2\mid\mathcal{F}_{n,k-1}\big]\to\sigma^2 t\quad\text{依概率}.$$
-则在 $D[0,1]$ 中，$\big(\sum_{k=1}^{\lfloor nt\rfloor}X_{n,k}\big)_{t\in[0,1]}\Rightarrow(\sigma B_t)_{t\in[0,1]}$。
+则在 $D[0,1]$ 中，$$\big(\sum_{k=1}^{\lfloor nt\rfloor}X_{n,k}\big)_{t\in[0,1]}\Rightarrow(\sigma B_t)_{t\in[0,1]}$$。
 
 ## 延伸
 

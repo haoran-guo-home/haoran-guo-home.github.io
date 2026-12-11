@@ -35,4 +35,4 @@ $$\sum_y|P^n(x,y)-\pi(y)|\,V(y)\le R\,V(x)\,r^n.$$
 **定理 B3.8（平稳分布的指数尾界；Bertsimas–Gamarnik–Tsitsiklis）** 设马氏链正常返，平稳分布为 $\pi$，$V\ge 0$，存在常数 $B$、$\varepsilon>0$ 和 $c>0$，使 $V(x)>B$ 时 $\mathbb{E}_xV(X_1)-V(x)\le-\varepsilon$，且 $|V(X_1)-V(X_0)|\le c$ 几乎必然。则对任意整数 $m\ge 0$，
 $$\pi\big(\{x:\ V(x)>B+2cm\}\big)\le\Big(\frac{c}{c+\varepsilon}\Big)^{m+1}.$$
 
-**定理 B3.9（MaxWeight 稳定性；Tassiulas–Ephremides）** 设队列向量满足 $Q(n+1)=(Q(n)-s(n))^++A(n)$，到达 $A(n)$ 独立同分布、均值为 $\lambda$、二阶矩有限，服务向量 $s(n)$ 取自有限集 $\mathcal{S}$。记 $\Lambda=\{\lambda:\ \lambda\le s\ \text{对某个}\ s\in\mathrm{conv}(\mathcal{S})\}$。若 $\lambda$ 位于 $\Lambda$ 的内部，则 MaxWeight 策略 $s(n)\in\arg\max_{s\in\mathcal{S}}Q(n)^\top s$ 下的队长马氏链正常返；若 $\lambda\notin\Lambda$，则任何策略下都不正常返。
+**定理 B3.9（MaxWeight 稳定性；Tassiulas–Ephremides）** 设队列向量满足 $Q(n+1)=(Q(n)-s(n))^++A(n)$，到达 $A(n)$ 独立同分布、均值为 $\lambda$、二阶矩有限，服务向量 $s(n)$ 取自有限集 $\mathcal{S}$。记 $$\Lambda=\{\lambda:\ \lambda\le s\ \text{对某个}\ s\in\mathrm{conv}(\mathcal{S})\}$$。若 $\lambda$ 位于 $\Lambda$ 的内部，则 MaxWeight 策略 $s(n)\in\arg\max_{s\in\mathcal{S}}Q(n)^\top s$ 下的队长马氏链正常返；若 $\lambda\notin\Lambda$，则任何策略下都不正常返。

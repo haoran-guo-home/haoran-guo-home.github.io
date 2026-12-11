@@ -25,4 +25,4 @@ $$\frac{1}{\sqrt{n}}\sum_{k=0}^{n-1}\big(f(X_k)-\bar f\big)\Rightarrow N(0,\sigm
 
 **定理 B4.5（Gordin 方法）** 设 $(Z_k)_{k\in\mathbb{Z}}$ 为平稳遍历序列，$Z_k$ 是 $\mathcal{F}_k$-可测的，$\mathbb{E}Z_0=0$，$\mathbb{E}Z_0^2<\infty$，且
 $$\sum_{k\ge 0}\big(\mathbb{E}\big[\mathbb{E}[Z_k\mid\mathcal{F}_0]^2\big]\big)^{1/2}<\infty.$$
-则 $\sigma^2=\mathbb{E}Z_0^2+2\sum_{k\ge 1}\mathbb{E}[Z_0Z_k]$ 收敛，且 $\frac{1}{\sqrt{n}}\sum_{k=1}^n Z_k\Rightarrow N(0,\sigma^2)$。
+则 $$\sigma^2=\mathbb{E}Z_0^2+2\sum_{k\ge 1}\mathbb{E}[Z_0Z_k]$$ 收敛，且 $$\frac{1}{\sqrt{n}}\sum_{k=1}^n Z_k\Rightarrow N(0,\sigma^2)$$。

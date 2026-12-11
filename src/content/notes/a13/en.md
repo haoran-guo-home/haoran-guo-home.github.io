@@ -13,8 +13,8 @@ $$\sum_{k=1}^n\mathbb{E}\big[X_{n,k}^2\,\mathbb{1}\{|X_{n,k}|>\varepsilon\}\big]
 then $\sum_{k=1}^n X_{n,k}\Rightarrow N(0,\sigma^2)$. If $\max_k\mathbb{E}X_{n,k}^2\to 0$, the Lindeberg condition above is also necessary.
 
 **Theorem 13.2 (Martingale central limit theorem; Brown; McLeish; Hall–Heyde).** For each $n$, let $(\mathcal{F}_{n,k})_{0\le k\le n}$ be a filtration, and let $X_{n,k}$ be $\mathcal{F}_{n,k}$-measurable and square-integrable with $\mathbb{E}[X_{n,k}\mid\mathcal{F}_{n,k-1}]=0$. If
-- (i) conditional variances converge: $\sum_{k=1}^n\mathbb{E}\big[X_{n,k}^2\mid\mathcal{F}_{n,k-1}\big]\to\sigma^2$ in probability;
-- (ii) the conditional Lindeberg condition holds: for every $\varepsilon>0$, $\sum_{k=1}^n\mathbb{E}\big[X_{n,k}^2\,\mathbb{1}\{|X_{n,k}|>\varepsilon\}\mid\mathcal{F}_{n,k-1}\big]\to 0$ in probability,
+- (i) conditional variances converge: $$\sum_{k=1}^n\mathbb{E}\big[X_{n,k}^2\mid\mathcal{F}_{n,k-1}\big]\to\sigma^2$$ in probability;
+- (ii) the conditional Lindeberg condition holds: for every $\varepsilon>0$, $$\sum_{k=1}^n\mathbb{E}\big[X_{n,k}^2\,\mathbb{1}\{|X_{n,k}|>\varepsilon\}\mid\mathcal{F}_{n,k-1}\big]\to 0$$ in probability,
 
 then $\sum_{k=1}^n X_{n,k}\Rightarrow N(0,\sigma^2)$.
 
@@ -23,7 +23,7 @@ $$\Big(\frac{S_{\lfloor nt\rfloor}}{\sigma\sqrt{n}}\Big)_{t\in[0,1]}\Rightarrow 
 
 **Theorem 13.4 (Martingale functional central limit theorem).** Let $X_{n,k}$ and $\mathcal{F}_{n,k}$ be as in Theorem 13.2, satisfy the conditional Lindeberg condition, and suppose that for every $t\in[0,1]$,
 $$\sum_{k=1}^{\lfloor nt\rfloor}\mathbb{E}\big[X_{n,k}^2\mid\mathcal{F}_{n,k-1}\big]\to\sigma^2 t\quad\text{in probability}.$$
-Then in $D[0,1]$, $\big(\sum_{k=1}^{\lfloor nt\rfloor}X_{n,k}\big)_{t\in[0,1]}\Rightarrow(\sigma B_t)_{t\in[0,1]}$.
+Then in $D[0,1]$, $$\big(\sum_{k=1}^{\lfloor nt\rfloor}X_{n,k}\big)_{t\in[0,1]}\Rightarrow(\sigma B_t)_{t\in[0,1]}$$.
 
 ## Extensions
 

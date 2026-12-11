@@ -24,9 +24,9 @@ $$\mathbb{P}\big(f(X)-\mathbb{E}f(X)\ge t\big)\le \exp\left(-\frac{2t^2}{\sum_{k
 **Theorem 10.4 (Efron–Stein inequality).** Let the components of $X=(X_1,\dots,X_n)$ be independent and $f(X)$ square-integrable. Let $X_k'$ have the same distribution as $X_k$, with $X_1',\dots,X_n',X_1,\dots,X_n$ mutually independent, and let $X^{(k)}=(X_1,\dots,X_{k-1},X_k',X_{k+1},\dots,X_n)$. Then
 $$\mathrm{Var}\big(f(X)\big)\le \frac12\sum_{k=1}^n\mathbb{E}\Big[\big(f(X)-f(X^{(k)})\big)^2\Big].$$
 
-**Theorem 10.5 (Entropy method).** For a nonnegative random variable $Y$, let $\mathrm{Ent}(Y)=\mathbb{E}[Y\log Y]-\mathbb{E}Y\log\mathbb{E}Y$.
-- (i) Tensorization: let the components of $X=(X_1,\dots,X_n)$ be independent, $Y$ a nonnegative function of $X$, and $\mathrm{Ent}^{(k)}(Y)$ the entropy computed with respect to $X_k$ alone, with the other components held fixed. Then $\mathrm{Ent}(Y)\le \mathbb{E}\sum_{k=1}^n\mathrm{Ent}^{(k)}(Y)$.
-- (ii) Herbst's argument: if for every $\lambda>0$, $\mathrm{Ent}\big(e^{\lambda f(X)}\big)\le \frac{\lambda^2\sigma^2}{2}\,\mathbb{E}e^{\lambda f(X)}$, then for every $t>0$, $\mathbb{P}\big(f(X)-\mathbb{E}f(X)\ge t\big)\le e^{-t^2/(2\sigma^2)}$.
+**Theorem 10.5 (Entropy method).** For a nonnegative random variable $Y$, let $$\mathrm{Ent}(Y)=\mathbb{E}[Y\log Y]-\mathbb{E}Y\log\mathbb{E}Y$$.
+- (i) Tensorization: let the components of $X=(X_1,\dots,X_n)$ be independent, $Y$ a nonnegative function of $X$, and $\mathrm{Ent}^{(k)}(Y)$ the entropy computed with respect to $X_k$ alone, with the other components held fixed. Then $$\mathrm{Ent}(Y)\le \mathbb{E}\sum_{k=1}^n\mathrm{Ent}^{(k)}(Y)$$.
+- (ii) Herbst's argument: if for every $\lambda>0$, $$\mathrm{Ent}\big(e^{\lambda f(X)}\big)\le \frac{\lambda^2\sigma^2}{2}\,\mathbb{E}e^{\lambda f(X)}$$, then for every $t>0$, $$\mathbb{P}\big(f(X)-\mathbb{E}f(X)\ge t\big)\le e^{-t^2/(2\sigma^2)}$$.
 
 **Theorem 10.6 (Gaussian log-Sobolev inequality; Gross).** Let $G=(G_1,\dots,G_n)$, where $G_1,\dots,G_n$ are independent $N(0,1)$, and let $f:\mathbb{R}^n\to\mathbb{R}$ be continuously differentiable. Then
 $$\mathrm{Ent}\big(f(G)^2\big)\le 2\,\mathbb{E}\|\nabla f(G)\|^2.$$

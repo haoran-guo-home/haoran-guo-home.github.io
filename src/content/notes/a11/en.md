@@ -36,14 +36,14 @@ $$M_n\le C\sigma\sqrt{n\big(\log\log(en)+\log(2/\delta)\big)}.$$
 **Theorem 11.7 (de la Peña's self-normalized inequality).** Let $(M_n)_{n\ge 0}$ be a martingale with $M_0=0$ whose increments are conditionally symmetric about $0$, and let $[M]_n=\sum_{k=1}^n(M_k-M_{k-1})^2$. Then for every $x,y>0$,
 $$\mathbb{P}\big(\exists n:\ M_n\ge x,\ [M]_n\le y\big)\le e^{-x^2/(2y)}.$$
 
-**Theorem 11.8 (Self-normalized bound for linear bandits; Abbasi-Yadkori–Pál–Szepesvári).** Let $x_k\in\mathbb{R}^d$ be $\mathcal{F}_{k-1}$-measurable, $\varepsilon_k\in\mathbb{R}$ be $\mathcal{F}_k$-measurable, and $\mathbb{E}[e^{\lambda\varepsilon_k}\mid\mathcal{F}_{k-1}]\le e^{\lambda^2\sigma^2/2}$ for every $\lambda\in\mathbb{R}$. Let $\rho>0$, $\Sigma_n=\rho I+\sum_{k=1}^n x_kx_k^\top$, and $y_n=\sum_{k=1}^n\varepsilon_kx_k$. Then for every $\delta\in(0,1)$, with probability at least $1-\delta$, for all $n\ge 0$,
+**Theorem 11.8 (Self-normalized bound for linear bandits; Abbasi-Yadkori–Pál–Szepesvári).** Let $x_k\in\mathbb{R}^d$ be $\mathcal{F}_{k-1}$-measurable, $\varepsilon_k\in\mathbb{R}$ be $\mathcal{F}_k$-measurable, and $$\mathbb{E}[e^{\lambda\varepsilon_k}\mid\mathcal{F}_{k-1}]\le e^{\lambda^2\sigma^2/2}$$ for every $\lambda\in\mathbb{R}$. Let $\rho>0$, $\Sigma_n=\rho I+\sum_{k=1}^n x_kx_k^\top$, and $y_n=\sum_{k=1}^n\varepsilon_kx_k$. Then for every $\delta\in(0,1)$, with probability at least $1-\delta$, for all $n\ge 0$,
 $$y_n^\top\Sigma_n^{-1}y_n\le 2\sigma^2\log\frac{\det(\Sigma_n)^{1/2}}{\rho^{d/2}\,\delta}.$$
 
 **Definition 11.9 (e-process).** Let $\mathcal{P}$ be a family of probability measures (the null hypothesis). A nonnegative adapted process $(W_n)_{n\ge 0}$ is an e-process for $\mathcal{P}$ if $\mathbb{E}_P W_\tau\le 1$ for every $P\in\mathcal{P}$ and every almost surely finite stopping time $\tau$.
 
 **Theorem 11.10 (Testing by betting).** Let $X_n\in[0,1]$, and let the null hypothesis be $\mathbb{E}[X_n\mid\mathcal{F}_{n-1}]=\mu$ for every $n$. If $(\lambda_n)$ is predictable with $\lambda_n\in\big[-\frac{1}{1-\mu},\frac{1}{\mu}\big]$, then
 $$W_n=\prod_{k=1}^n\big(1+\lambda_k(X_k-\mu)\big)$$
-is a nonnegative martingale with initial value $1$ under the null; hence it is an e-process, and $\mathbb{P}\big(\exists n:\ W_n\ge 1/\delta\big)\le\delta$.
+is a nonnegative martingale with initial value $1$ under the null; hence it is an e-process, and $$\mathbb{P}\big(\exists n:\ W_n\ge 1/\delta\big)\le\delta$$.
 
 **Theorem 11.11 (Always-valid p-values for A/B testing; Johari–Koomen–Pekelis–Walsh).** Let $X_1,X_2,\dots$ be i.i.d. $N(\mu,\sigma^2)$ with $\sigma^2$ known, let the null hypothesis be $\mu=\mu_0$, and $S_n=\sum_{i=1}^n X_i$. For $\rho>0$, let
 $$W_n=\sqrt{\frac{\rho}{n\sigma^2+\rho}}\,\exp\left(\frac{(S_n-n\mu_0)^2}{2(n\sigma^2+\rho)}\right),\qquad p_n=\min\Big\{1,\ \frac{1}{\max_{0\le k\le n}W_k}\Big\}.$$

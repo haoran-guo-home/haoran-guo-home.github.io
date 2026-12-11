@@ -18,7 +18,7 @@ $$\mathrm{dist}\big(y,\{y':\ Ay'\le b\}\big)\le c_A\,\big|(Ay-b)^+\big|.$$
 
 ## Extensions
 
-**Theorem B13.4 (Freidlin–Wentzell theory).** Let $dX^\epsilon=F(X^\epsilon)\,dt+\sqrt{\epsilon}\,dB$ with $X^\epsilon(0)=x$, where $F$ is Lipschitz and $B$ is a standard Brownian motion. Then as $\epsilon\to 0$, $X^\epsilon$ satisfies a large deviation principle in $C[0,T]$ at speed $\epsilon$ with rate function
+**Theorem B13.4 (Freidlin–Wentzell theory).** Let $$dX^\epsilon=F(X^\epsilon)\,dt+\sqrt{\epsilon}\,dB$$ with $X^\epsilon(0)=x$, where $F$ is Lipschitz and $B$ is a standard Brownian motion. Then as $\epsilon\to 0$, $X^\epsilon$ satisfies a large deviation principle in $C[0,T]$ at speed $\epsilon$ with rate function
 $$I(\phi)=\frac12\int_0^T\big|\dot\phi(t)-F(\phi(t))\big|^2\,dt$$
 for absolutely continuous $\phi$ with $\phi(0)=x$, and $I(\phi)=\infty$ otherwise.
 

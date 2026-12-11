@@ -828,10 +828,19 @@ html[data-note-lang="zh"] [data-lang="en"] {
 }
 
 .note-body .katex-display {
-  margin: 0.375rem 0;
+  margin: 0.375rem 0 1rem;
   overflow-x: auto;
   overflow-y: hidden;
   padding: 0.125rem 0;
+}
+
+/* 公式后接着写的文字贴近公式；新的一段（如下一条定理）保留正常段距 */
+.note-body p.math-cont {
+  margin-top: -0.625rem;
+}
+
+.note-body li .katex-display {
+  margin-bottom: 0.375rem;
 }
 
 /* 引出公式的段落与公式之间不再叠加段落间距 */

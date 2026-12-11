@@ -31,7 +31,7 @@ $$dU(t)=DF(x(t))\,U(t)\,dt+G(x(t))^{1/2}\,dB(t)$$
 **定理 B14.9（重交通下的漂移法；Eryilmaz–Srikant）** 设离散时间单队列 $q_{n+1}=(q_n+A_n-U_n)^+$，到达 $A_n$ 与服务 $U_n$ 有界且独立同分布，$\epsilon=\mathbb{E}U_n-\mathbb{E}A_n>0$，方差分别趋于 $\sigma_A^2$ 与 $\sigma_U^2$。则稳态队长满足
 $$\lim_{\epsilon\downarrow 0}\epsilon\,\mathbb{E}q=\frac{\sigma_A^2+\sigma_U^2}{2}.$$
 
-**定理 B14.10（稳态扩散近似的 Stein 方法；Braverman–Dai–Feng）** 设 M/M/$N$ 排队处于 Halfin–Whitt 区域，$\tilde X^N$ 为中心化并除以 $\sqrt{N}$ 后的稳态顾客数，$Y$ 为对应扩散过程的平稳分布。则存在与 $N$ 无关的常数 $C$，使对任意 $1$-Lipschitz 函数 $\varphi$，$|\mathbb{E}\varphi(\tilde X^N)-\mathbb{E}\varphi(Y)|\le C/\sqrt{N}$。
+**定理 B14.10（稳态扩散近似的 Stein 方法；Braverman–Dai–Feng）** 设 M/M/$N$ 排队处于 Halfin–Whitt 区域，$\tilde X^N$ 为中心化并除以 $\sqrt{N}$ 后的稳态顾客数，$Y$ 为对应扩散过程的平稳分布。则存在与 $N$ 无关的常数 $C$，使对任意 $1$-Lipschitz 函数 $\varphi$，$$|\mathbb{E}\varphi(\tilde X^N)-\mathbb{E}\varphi(Y)|\le C/\sqrt{N}$$。
 
 **定理 B14.11（细化均值场；Gast–Van Houdt）** 在定理 B13.8 的条件下，存在只依赖于 $F$ 在 $x^*$ 处的一、二阶导数和 $G(x^*)$ 的向量 $\Delta$，使
 $$\mathbb{E}_{\Pi^N}X^N=x^*+\frac{\Delta}{N}+o\Big(\frac1N\Big).$$

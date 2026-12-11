@@ -32,7 +32,7 @@ $$g^{\mathrm{LP}}=\max\Big\{\langle r,\nu\rangle:\ \nu\in\mathcal{N},\ \sum_x\nu
 
 **定理 B10.9（信息松弛对偶；Brown–Smith–Sun）** 设有限期问题由独立的外生噪声 $\xi_1,\dots,\xi_T$ 驱动，最优值为 $V_0(x)$。若惩罚 $z_t$ 依赖于 $(X_t,A_t,X_{t+1})$，且 $\mathbb{E}[z_t\mid X_t,A_t]=0$，则
 $$V_0(x)\le \mathbb{E}_x\Big[\max_{a_0,\dots,a_{T-1}}\sum_{t=0}^{T-1}\big(r_t(X_t,a_t)-z_t\big)+r_T(X_T)\Big],$$
-其中内层最大化在 $\xi_1,\dots,\xi_T$ 已知的条件下进行。取 $z_t=V_{t+1}(X_{t+1})-\mathbb{E}[V_{t+1}(X_{t+1})\mid X_t,A_t]$ 时等号成立。
+其中内层最大化在 $\xi_1,\dots,\xi_T$ 已知的条件下进行。取 $$z_t=V_{t+1}(X_{t+1})-\mathbb{E}[V_{t+1}(X_{t+1})\mid X_t,A_t]$$ 时等号成立。
 
 **定理 B10.10（网络收益管理的确定性 LP 上界与 bid price；Gallego–van Ryzin；Talluri–van Ryzin）** 设资源容量向量为 $D$，产品 $j$ 的票价为 $r_j$、占用资源向量为 $d_j$、总需求为 $\Lambda_j$。则最优期望收益不超过
 $$\max_y\Big\{\sum_jr_jy_j:\ \sum_jd_jy_j\le D,\ 0\le y_j\le\mathbb{E}\Lambda_j\Big\}.$$

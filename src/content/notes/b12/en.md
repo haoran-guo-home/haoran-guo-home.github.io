@@ -20,13 +20,13 @@ date: 2026-11-30
 
 ## Extensions
 
-**Theorem B12.6 (Asymptotic pseudotrajectories; Benaïm–Hirsch).** Let $\Phi_s$ be the flow of $\dot x=F(x)$. A continuous function $z$ is an asymptotic pseudotrajectory if for every $T>0$, $\lim_{t\to\infty}\sup_{0\le s\le T}|z(t+s)-\Phi_s(z(t))|=0$. If $z$ is a bounded asymptotic pseudotrajectory and $\dot x=F(x)$ has a globally asymptotically stable equilibrium $x^*$, then $z(t)\to x^*$.
+**Theorem B12.6 (Asymptotic pseudotrajectories; Benaïm–Hirsch).** Let $\Phi_s$ be the flow of $\dot x=F(x)$. A continuous function $z$ is an asymptotic pseudotrajectory if for every $T>0$, $$\lim_{t\to\infty}\sup_{0\le s\le T}|z(t+s)-\Phi_s(z(t))|=0$$. If $z$ is a bounded asymptotic pseudotrajectory and $\dot x=F(x)$ has a globally asymptotically stable equilibrium $x^*$, then $z(t)\to x^*$.
 
 **Theorem B12.7 (Asymptotic optimality of LP-priority policies; Verloop).** In the setting of Theorem B12.5 (without requiring indexability), let $g^N$ be the long-run average reward per arm under an LP-priority policy. If the fluid ODE under this policy has a globally asymptotically stable equilibrium, then $g^N\to g^{\mathrm{LP}}$.
 
 **Theorem B12.8 (Removing the global attractor assumption; Hong–Xie–Chen–Wang).** In the setting of Theorem B12.7, if the single-arm Markov chain under the optimal policy of the fluid LP is unichain and aperiodic, then there is a policy with $g^{\mathrm{LP}}-g^N=O(1/\sqrt{N})$.
 
-**Theorem B12.9 (ODE method for stochastic approximation; Kushner–Yin; Borkar).** Let $\theta_{n+1}=\theta_n+\eta_n\big(F(\theta_n)+\varepsilon_{n+1}\big)$, where $F$ is Lipschitz, $\sum_n\eta_n=\infty$, $\sum_n\eta_n^2<\infty$, $(\varepsilon_n)$ is a martingale difference sequence with bounded conditional second moments, and $\sup_n|\theta_n|<\infty$ almost surely. If $\dot\theta=F(\theta)$ has a globally asymptotically stable equilibrium $\theta^*$, then $\theta_n\to\theta^*$ almost surely.
+**Theorem B12.9 (ODE method for stochastic approximation; Kushner–Yin; Borkar).** Let $$\theta_{n+1}=\theta_n+\eta_n\big(F(\theta_n)+\varepsilon_{n+1}\big)$$, where $F$ is Lipschitz, $\sum_n\eta_n=\infty$, $\sum_n\eta_n^2<\infty$, $(\varepsilon_n)$ is a martingale difference sequence with bounded conditional second moments, and $\sup_n|\theta_n|<\infty$ almost surely. If $\dot\theta=F(\theta)$ has a globally asymptotically stable equilibrium $\theta^*$, then $\theta_n\to\theta^*$ almost surely.
 
 **Theorem B12.10 (Convergence of average-reward TD learning; Tsitsiklis–Van Roy).** Let a finite Markov chain be irreducible and aperiodic with transition matrix $P$, stationary distribution $\pi$, and one-step reward $f$; let the feature matrix $\Phi$ have linearly independent columns whose span does not contain the constant vector. Then the parameters of linear average-reward TD(0), with step sizes satisfying $\sum_n\eta_n=\infty$ and $\sum_n\eta_n^2<\infty$, converge almost surely to the unique solution of
 $$\Phi\theta=\mathrm{Proj}_\pi\big(f-\pi(f)\mathbf{1}+P\Phi\theta\big),$$

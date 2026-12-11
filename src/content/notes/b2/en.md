@@ -8,7 +8,7 @@ date: 2026-11-30
 
 ## Core
 
-**Theorem B2.1 (Strong Markov property).** Let $(X_n)_{n\ge 0}$ be a Markov chain on a countable state space $\mathcal{X}$ with transition matrix $P$, i.e., $\mathbb{P}(X_{n+1}=y\mid X_0,\dots,X_n)=P(X_n,y)$; let $\mathcal{F}_n=\sigma(X_0,\dots,X_n)$, $\tau$ a stopping time, and $\mathcal{F}_\tau=\{G:\ G\cap\{\tau\le n\}\in\mathcal{F}_n,\ \forall n\}$. Then on $\{\tau<\infty,\ X_\tau=x\}$, $(X_{\tau+n})_{n\ge 0}$ is conditionally independent of $\mathcal{F}_\tau$ and has the same distribution as the chain started at $x$.
+**Theorem B2.1 (Strong Markov property).** Let $(X_n)_{n\ge 0}$ be a Markov chain on a countable state space $\mathcal{X}$ with transition matrix $P$, i.e., $\mathbb{P}(X_{n+1}=y\mid X_0,\dots,X_n)=P(X_n,y)$; let $\mathcal{F}_n=\sigma(X_0,\dots,X_n)$, $\tau$ a stopping time, and $$\mathcal{F}_\tau=\{G:\ G\cap\{\tau\le n\}\in\mathcal{F}_n,\ \forall n\}$$. Then on $\{\tau<\infty,\ X_\tau=x\}$, $(X_{\tau+n})_{n\ge 0}$ is conditionally independent of $\mathcal{F}_\tau$ and has the same distribution as the chain started at $x$.
 
 **Theorem B2.2 (Recurrence criterion).** Let $\mathbb{P}_x$ denote probability for the chain started at $x$, and $\tau_x=\inf\{n\ge 1:\ X_n=x\}$. Then $\mathbb{P}_x(\tau_x<\infty)=1$ ($x$ is recurrent) if and only if
 $$\sum_{n\ge 1}P^n(x,x)=\infty.$$
@@ -19,7 +19,7 @@ $$\pi(x)=\frac{1}{\mathbb{E}_x\tau_x}.$$
 **Theorem B2.4 (Ergodic theorem for Markov chains).** Let $P$ be irreducible and positive recurrent with stationary distribution $\pi$, let $\pi(f)=\sum_x\pi(x)f(x)$, and suppose $\pi(|f|)<\infty$. Then for every initial distribution,
 $$\frac1n\sum_{k=0}^{n-1}f(X_k)\to\pi(f)\quad\text{almost surely}.$$
 
-**Theorem B2.5 (Convergence theorem).** Let $P$ be irreducible, aperiodic, and positive recurrent with stationary distribution $\pi$. Let $\|P^n(x,\cdot)-\pi\|_{TV}=\sup_{A\subseteq\mathcal{X}}|P^n(x,A)-\pi(A)|$. Then for every $x$, $\|P^n(x,\cdot)-\pi\|_{TV}\to 0$.
+**Theorem B2.5 (Convergence theorem).** Let $P$ be irreducible, aperiodic, and positive recurrent with stationary distribution $\pi$. Let $$\|P^n(x,\cdot)-\pi\|_{TV}=\sup_{A\subseteq\mathcal{X}}|P^n(x,A)-\pi(A)|$$. Then for every $x$, $\|P^n(x,\cdot)-\pi\|_{TV}\to 0$.
 
 **Theorem B2.6 (Elementary renewal theorem).** Let $T_1,T_2,\dots$ be i.i.d. and positive, and $N(t)=\max\{n:\ T_1+\cdots+T_n\le t\}$. Then as $t\to\infty$,
 $$\frac{N(t)}{t}\to\frac{1}{\mathbb{E}T_1}\quad\text{almost surely},\qquad \frac{\mathbb{E}N(t)}{t}\to\frac{1}{\mathbb{E}T_1}.$$

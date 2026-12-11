@@ -10,7 +10,7 @@ date: 2026-11-30
 
 **定理 B7.1（占用测度刻画）** 设有限 MDP 是单链的。记 $\mathcal{N}$ 为满足以下条件的 $\nu\ge 0$ 的集合：
 $$\sum_{x,a}\nu(x,a)=1,\qquad \sum_a\nu(y,a)=\sum_{x,a}\nu(x,a)P(y\mid x,a),\quad y\in\mathcal{X}.$$
-- (i) 对任意平稳随机策略 $\pi$，其长期状态–动作频率 $\nu_\pi(x,a)=\lim_n\frac1n\sum_{t=0}^{n-1}\mathbb{P}^\pi(X_t=x,A_t=a)$ 属于 $\mathcal{N}$，且 $\pi$ 的平均报酬等于 $\sum_{x,a}r(x,a)\nu_\pi(x,a)$。
+- (i) 对任意平稳随机策略 $\pi$，其长期状态–动作频率 $$\nu_\pi(x,a)=\lim_n\frac1n\sum_{t=0}^{n-1}\mathbb{P}^\pi(X_t=x,A_t=a)$$ 属于 $\mathcal{N}$，且 $\pi$ 的平均报酬等于 $\sum_{x,a}r(x,a)\nu_\pi(x,a)$。
 - (ii) 反之，对任意 $\nu\in\mathcal{N}$，令 $\pi(a\mid x)=\nu(x,a)/\sum_{a'}\nu(x,a')$（分母为零时任取），则 $\nu_\pi=\nu$。
 
 **定理 B7.2（平稳策略的充分性；Derman）** 在有限 MDP 中，存在平稳确定性策略，它在所有（可依赖历史、可随机化的）策略中是平均报酬最优的。

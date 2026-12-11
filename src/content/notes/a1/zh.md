@@ -14,7 +14,7 @@ $$\mathbb{P}(X\ge t)\le \frac{\mathbb{E}X}{t}.$$
 **定理 1.2（Chebyshev 不等式）** 若 $\mathrm{Var}(X)<\infty$，则对任意 $t>0$，
 $$\mathbb{P}(|X-\mathbb{E}X|\ge t)\le \frac{\mathrm{Var}(X)}{t^2}.$$
 
-**定理 1.3（Cramér–Chernoff 方法）** 记对数矩母函数 $\psi_X(\lambda)=\log\mathbb{E}e^{\lambda X}$，Cramér 变换 $\psi_X^*(t)=\sup_{\lambda\ge 0}\{\lambda t-\psi_X(\lambda)\}$。则对任意 $t\in\mathbb{R}$，
+**定理 1.3（Cramér–Chernoff 方法）** 记对数矩母函数 $\psi_X(\lambda)=\log\mathbb{E}e^{\lambda X}$，Cramér 变换 $$\psi_X^*(t)=\sup_{\lambda\ge 0}\{\lambda t-\psi_X(\lambda)\}$$。则对任意 $t\in\mathbb{R}$，
 $$\mathbb{P}(X\ge t)\le e^{-\psi_X^*(t)}.$$
 若 $X_1,\dots,X_n$ 独立同分布，$S_n=\sum_{i=1}^n X_i$，则
 $$\mathbb{P}(S_n\ge nt)\le e^{-n\psi_{X_1}^*(t)}.$$

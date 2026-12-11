@@ -20,7 +20,7 @@ $$\mathbb{P}(S_n\ge t)\le \exp\left(-\frac{v}{b^2}\,h\Big(\frac{bt}{v}\Big)\righ
 - (iii) $\mathbb{E}e^{|X|/K}\le 2$;
 - (iv) for every $|\lambda|\le 1/K$, $\mathbb{E}e^{\lambda X}\le e^{K^2\lambda^2}$.
 
-Let $\|X\|_{\psi_1}=\inf\{K>0:\ \mathbb{E}e^{|X|/K}\le 2\}$.
+Let $$\|X\|_{\psi_1}=\inf\{K>0:\ \mathbb{E}e^{|X|/K}\le 2\}$$.
 
 **Theorem 3.4 (Bernstein's inequality for sub-exponential sums).** Let $X_1,\dots,X_n$ be independent with $\mathbb{E}X_i=0$ and $\|X_i\|_{\psi_1}<\infty$, and $S_n=\sum_{i=1}^n X_i$. Then there is an absolute constant $C$ such that for every $t\ge 0$,
 $$\mathbb{P}(|S_n|\ge t)\le 2\exp\left(-\frac1C\min\left\{\frac{t^2}{\sum_{i=1}^n\|X_i\|_{\psi_1}^2},\ \frac{t}{\max_i\|X_i\|_{\psi_1}}\right\}\right).$$

@@ -26,7 +26,7 @@ $$\mathbb{P}(|X|\ge t)\le 2e^{-t^2/(2\sigma^2)}.$$
 - (iii) $\mathbb{E}e^{X^2/K^2}\le 2$；
 - (iv) 对任意 $\lambda\in\mathbb{R}$，$\mathbb{E}e^{\lambda X}\le e^{K^2\lambda^2}$。
 
-记 $\|X\|_{\psi_2}=\inf\{K>0:\ \mathbb{E}e^{X^2/K^2}\le 2\}$。
+记 $$\|X\|_{\psi_2}=\inf\{K>0:\ \mathbb{E}e^{X^2/K^2}\le 2\}$$。
 
 **定理 2.5（独立次高斯之和）** 设 $X_1,\dots,X_n$ 独立，$X_i$ 为方差代理 $\sigma_i^2$ 的次高斯变量，$S_n=\sum_{i=1}^n X_i$。则 $S_n$ 为方差代理 $\sum_{i=1}^n\sigma_i^2$ 的次高斯变量，从而
 $$\mathbb{P}(|S_n|\ge t)\le 2\exp\left(-\frac{t^2}{2\sum_{i=1}^n\sigma_i^2}\right).$$

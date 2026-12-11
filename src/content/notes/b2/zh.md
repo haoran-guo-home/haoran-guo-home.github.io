@@ -8,7 +8,7 @@ date: 2026-11-30
 
 ## 核心
 
-**定理 B2.1（强马氏性）** 设 $(X_n)_{n\ge 0}$ 为可数状态空间 $\mathcal{X}$ 上转移矩阵为 $P$ 的马氏链，即 $\mathbb{P}(X_{n+1}=y\mid X_0,\dots,X_n)=P(X_n,y)$；$\mathcal{F}_n=\sigma(X_0,\dots,X_n)$，$\tau$ 为停时，$\mathcal{F}_\tau=\{G:\ G\cap\{\tau\le n\}\in\mathcal{F}_n,\ \forall n\}$。则在 $\{\tau<\infty,\ X_\tau=x\}$ 上，$(X_{\tau+n})_{n\ge 0}$ 与 $\mathcal{F}_\tau$ 条件独立，且与从 $x$ 出发的该马氏链同分布。
+**定理 B2.1（强马氏性）** 设 $(X_n)_{n\ge 0}$ 为可数状态空间 $\mathcal{X}$ 上转移矩阵为 $P$ 的马氏链，即 $\mathbb{P}(X_{n+1}=y\mid X_0,\dots,X_n)=P(X_n,y)$；$\mathcal{F}_n=\sigma(X_0,\dots,X_n)$，$\tau$ 为停时，$$\mathcal{F}_\tau=\{G:\ G\cap\{\tau\le n\}\in\mathcal{F}_n,\ \forall n\}$$。则在 $\{\tau<\infty,\ X_\tau=x\}$ 上，$(X_{\tau+n})_{n\ge 0}$ 与 $\mathcal{F}_\tau$ 条件独立，且与从 $x$ 出发的该马氏链同分布。
 
 **定理 B2.2（常返判据）** 记 $\mathbb{P}_x$ 为从 $x$ 出发的概率，$\tau_x=\inf\{n\ge 1:\ X_n=x\}$。则 $\mathbb{P}_x(\tau_x<\infty)=1$（$x$ 常返）当且仅当
 $$\sum_{n\ge 1}P^n(x,x)=\infty.$$
@@ -19,7 +19,7 @@ $$\pi(x)=\frac{1}{\mathbb{E}_x\tau_x}.$$
 **定理 B2.4（马氏链遍历定理）** 设 $P$ 不可约、正常返，平稳分布为 $\pi$，记 $\pi(f)=\sum_x\pi(x)f(x)$，并设 $\pi(|f|)<\infty$。则对任意初始分布，
 $$\frac1n\sum_{k=0}^{n-1}f(X_k)\to\pi(f)\quad\text{几乎必然}.$$
 
-**定理 B2.5（收敛定理）** 设 $P$ 不可约、非周期、正常返，平稳分布为 $\pi$。记 $\|P^n(x,\cdot)-\pi\|_{TV}=\sup_{A\subseteq\mathcal{X}}|P^n(x,A)-\pi(A)|$。则对任意 $x$，$\|P^n(x,\cdot)-\pi\|_{TV}\to 0$。
+**定理 B2.5（收敛定理）** 设 $P$ 不可约、非周期、正常返，平稳分布为 $\pi$。记 $$\|P^n(x,\cdot)-\pi\|_{TV}=\sup_{A\subseteq\mathcal{X}}|P^n(x,A)-\pi(A)|$$。则对任意 $x$，$\|P^n(x,\cdot)-\pi\|_{TV}\to 0$。
 
 **定理 B2.6（基本更新定理）** 设 $T_1,T_2,\dots$ 独立同分布且取正值，$N(t)=\max\{n:\ T_1+\cdots+T_n\le t\}$。则当 $t\to\infty$ 时，
 $$\frac{N(t)}{t}\to\frac{1}{\mathbb{E}T_1}\quad\text{几乎必然},\qquad \frac{\mathbb{E}N(t)}{t}\to\frac{1}{\mathbb{E}T_1}.$$

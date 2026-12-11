@@ -13,7 +13,7 @@ $$(b-a)\,\mathbb{E}U_n\le \mathbb{E}(X_n-a)^+-\mathbb{E}(X_0-a)^+.$$
 
 **Theorem 8.2 (Doob's martingale convergence theorem).** Let $(X_n)_{n\ge 0}$ be a martingale, supermartingale, or submartingale with $\sup_n\mathbb{E}|X_n|<\infty$. Then there is an integrable $X_\infty$ such that $X_n\to X_\infty$ almost surely.
 
-**Theorem 8.3 ($L^1$ convergence and closure of uniformly integrable martingales).** Let $(X_n)_{n\ge 0}$ be a martingale with respect to a filtration $(\mathcal{F}_n)_{n\ge 0}$, and suppose it is uniformly integrable, i.e., $\lim_{K\to\infty}\sup_n\mathbb{E}\big[|X_n|\,\mathbb{1}\{|X_n|>K\}\big]=0$. Then $X_n$ converges almost surely and in $L^1$ to some $X_\infty$, and $X_n=\mathbb{E}[X_\infty\mid\mathcal{F}_n]$. Conversely, for every integrable $X$, $\big(\mathbb{E}[X\mid\mathcal{F}_n]\big)$ is a uniformly integrable martingale.
+**Theorem 8.3 ($L^1$ convergence and closure of uniformly integrable martingales).** Let $(X_n)_{n\ge 0}$ be a martingale with respect to a filtration $(\mathcal{F}_n)_{n\ge 0}$, and suppose it is uniformly integrable, i.e., $$\lim_{K\to\infty}\sup_n\mathbb{E}\big[|X_n|\,\mathbb{1}\{|X_n|>K\}\big]=0$$. Then $X_n$ converges almost surely and in $L^1$ to some $X_\infty$, and $X_n=\mathbb{E}[X_\infty\mid\mathcal{F}_n]$. Conversely, for every integrable $X$, $\big(\mathbb{E}[X\mid\mathcal{F}_n]\big)$ is a uniformly integrable martingale.
 
 **Theorem 8.4 (Convergence of square-integrable martingales).** Let $(M_n)_{n\ge 0}$ be a martingale with respect to a filtration $(\mathcal{F}_n)_{n\ge 0}$, with $\mathbb{E}M_n^2<\infty$ for every $n$. Let
 $$\langle M\rangle_n=\sum_{k=1}^n\mathbb{E}\big[(M_k-M_{k-1})^2\mid\mathcal{F}_{k-1}\big],\qquad \langle M\rangle_\infty=\lim_{n\to\infty}\langle M\rangle_n.$$

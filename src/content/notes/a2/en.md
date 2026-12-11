@@ -26,7 +26,7 @@ $$\mathbb{P}(|X|\ge t)\le 2e^{-t^2/(2\sigma^2)}.$$
 - (iii) $\mathbb{E}e^{X^2/K^2}\le 2$;
 - (iv) for every $\lambda\in\mathbb{R}$, $\mathbb{E}e^{\lambda X}\le e^{K^2\lambda^2}$.
 
-Let $\|X\|_{\psi_2}=\inf\{K>0:\ \mathbb{E}e^{X^2/K^2}\le 2\}$.
+Let $$\|X\|_{\psi_2}=\inf\{K>0:\ \mathbb{E}e^{X^2/K^2}\le 2\}$$.
 
 **Theorem 2.5 (Sums of independent sub-Gaussian variables).** Let $X_1,\dots,X_n$ be independent, $X_i$ sub-Gaussian with variance proxy $\sigma_i^2$, and $S_n=\sum_{i=1}^n X_i$. Then $S_n$ is sub-Gaussian with variance proxy $\sum_{i=1}^n\sigma_i^2$, and hence
 $$\mathbb{P}(|S_n|\ge t)\le 2\exp\left(-\frac{t^2}{2\sum_{i=1}^n\sigma_i^2}\right).$$

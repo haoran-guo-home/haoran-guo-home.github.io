@@ -10,7 +10,7 @@ date: 2026-11-30
 
 **定理 B6.1（Banach 不动点定理与折扣最优方程）** 设状态集 $\mathcal{X}$ 与动作集 $\mathcal{A}(x)$ 有限，平稳报酬 $r(x,a)$，转移概率 $P(y\mid x,a)$，折扣因子 $\beta\in(0,1)$。
 - (i) Banach 不动点定理：完备度量空间上模为 $\beta<1$ 的压缩映射有唯一不动点，且从任意点出发的迭代以 $\beta^n$ 的速度收敛到它。
-- (ii) 算子 $(\mathcal{T}V)(x)=\max_{a}\big\{r(x,a)+\beta\sum_yP(y\mid x,a)V(y)\big\}$ 在上确界范数下是模为 $\beta$ 的压缩映射；其不动点 $V_\beta$ 是最优折扣值函数，选取最大化动作的平稳确定性策略是最优的。
+- (ii) 算子 $$(\mathcal{T}V)(x)=\max_{a}\big\{r(x,a)+\beta\sum_yP(y\mid x,a)V(y)\big\}$$ 在上确界范数下是模为 $\beta$ 的压缩映射；其不动点 $V_\beta$ 是最优折扣值函数，选取最大化动作的平稳确定性策略是最优的。
 
 **定理 B6.2（消失折扣法）** 在定理 B6.1 的有限 MDP 中，记最优平均报酬
 $$g^*(x)=\sup_\pi\liminf_{n\to\infty}\frac1n\mathbb{E}^\pi_x\sum_{t=0}^{n-1}r(X_t,A_t).$$
@@ -24,12 +24,12 @@ $$g+h(x)=\max_{a\in\mathcal{A}(x)}\Big\{r(x,a)+\sum_yP(y\mid x,a)h(y)\Big\},\qqu
 
 **定理 B6.5（策略迭代与相对值迭代的收敛）** 设有限 MDP 是单链的。
 - (i) 策略迭代：交替求解当前策略的 $(g,h)$ 并按 $\max_a\{r(x,a)+\sum_yP(y\mid x,a)h(y)\}$ 更新策略，在有限步内终止于平均报酬最优策略。
-- (ii) 相对值迭代：固定状态 $z$，令 $(\mathcal{T}h)(x)=\max_a\{r(x,a)+\sum_yP(y\mid x,a)h(y)\}$，$h_{n+1}=\mathcal{T}h_n-(\mathcal{T}h_n)(z)$。若所有平稳确定性策略诱导的马氏链都是非周期的，则 $h_n$ 收敛到最优方程的一个解 $h$，且 $(\mathcal{T}h_n)(z)\to g^*$。
+- (ii) 相对值迭代：固定状态 $z$，令 $$(\mathcal{T}h)(x)=\max_a\{r(x,a)+\sum_yP(y\mid x,a)h(y)\}$$，$h_{n+1}=\mathcal{T}h_n-(\mathcal{T}h_n)(z)$。若所有平稳确定性策略诱导的马氏链都是非周期的，则 $h_n$ 收敛到最优方程的一个解 $h$，且 $(\mathcal{T}h_n)(z)\to g^*$。
 
 ## 延伸
 
 **定理 B6.6（Blackwell 最优与 Laurent 展开）** 在定理 B6.1 的有限 MDP 中，记平稳策略 $\pi$ 的折扣值为 $V_\beta^\pi$，平均报酬为 $g^\pi$。
-- (i) 极限 $h^\pi=\lim_{\beta\uparrow 1}\big(V_\beta^\pi-\frac{g^\pi}{1-\beta}\big)$ 存在（称为 $\pi$ 的偏差）。
+- (i) 极限 $$h^\pi=\lim_{\beta\uparrow 1}\big(V_\beta^\pi-\frac{g^\pi}{1-\beta}\big)$$ 存在（称为 $\pi$ 的偏差）。
 - (ii) 存在平稳确定性策略 $\pi^*$ 和 $\beta_0<1$，使 $\pi^*$ 对所有 $\beta\in(\beta_0,1)$ 都是折扣最优的。
 
 **定理 B6.7（平均报酬最优不等式；Sennott）** 设状态集可数、动作集有限，$r\le 0$。设存在状态 $z$、常数 $N\ge 0$ 和函数 $M\ge 0$，使对任意 $\beta\in(0,1)$ 和 $x$，$V_\beta(x)>-\infty$，

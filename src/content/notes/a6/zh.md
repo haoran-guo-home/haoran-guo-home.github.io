@@ -30,7 +30,7 @@ $$\lim_{K\to\infty}\ \sup_n\ \mathbb{E}\big[|X_n|\,\mathbb{1}\{|X_n|>K\}\big]=0.
 **定理 6.6（Doob 可选抽样定理）** 设 $(X_n)$ 为鞅，$\tau_1\le\tau_2$ 为有界停时。则
 $$\mathbb{E}[X_{\tau_2}\mid\mathcal{F}_{\tau_1}]=X_{\tau_1}.$$
 
-**定理 6.7（Wald 基本恒等式）** 设 $X_1,X_2,\dots$，$S_n$，$\mathcal{F}_n$ 如定理 6.5，$\psi(\lambda)=\log\mathbb{E}e^{\lambda X_1}<\infty$。若停时 $\tau<\infty$ 几乎必然成立，且 $\big(e^{\lambda S_{n\wedge\tau}-(n\wedge\tau)\psi(\lambda)}\big)_{n\ge 0}$ 一致可积，则
+**定理 6.7（Wald 基本恒等式）** 设 $X_1,X_2,\dots$，$S_n$，$\mathcal{F}_n$ 如定理 6.5，$\psi(\lambda)=\log\mathbb{E}e^{\lambda X_1}<\infty$。若停时 $\tau<\infty$ 几乎必然成立，且 $$\big(e^{\lambda S_{n\wedge\tau}-(n\wedge\tau)\psi(\lambda)}\big)_{n\ge 0}$$ 一致可积，则
 $$\mathbb{E}\,e^{\lambda S_\tau-\tau\psi(\lambda)}=1.$$
 
 **定理 6.8（de la Vallée-Poussin 判据）** 随机变量序列 $(X_n)$ 一致可积，当且仅当存在非减函数 $g:[0,\infty)\to[0,\infty)$，使 $\lim_{x\to\infty}g(x)/x=\infty$ 且 $\sup_n\mathbb{E}\,g(|X_n|)<\infty$。

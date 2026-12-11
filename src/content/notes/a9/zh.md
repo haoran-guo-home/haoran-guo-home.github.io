@@ -13,12 +13,12 @@ $$\mathbb{E}\big[e^{\lambda X}\mid\mathcal{G}\big]\le e^{\lambda^2(b-a)^2/8}.$$
 
 **命题 9.2（指数上鞅构造）** 设 $(M_n)_{n\ge 0}$ 为关于滤子 $(\mathcal{F}_n)_{n\ge 0}$ 的鞅，$M_0=0$，$\lambda\in\mathbb{R}$。若对任意 $k\ge 1$，
 $$\log\mathbb{E}\big[e^{\lambda(M_k-M_{k-1})}\mid\mathcal{F}_{k-1}\big]\le \psi_k(\lambda),$$
-其中 $\psi_k(\lambda)$ 是 $\mathcal{F}_{k-1}$-可测的，则 $\big(\exp\big(\lambda M_n-\sum_{k=1}^n\psi_k(\lambda)\big)\big)_{n\ge 0}$ 是初值为 $1$ 的非负上鞅。
+其中 $\psi_k(\lambda)$ 是 $\mathcal{F}_{k-1}$-可测的，则 $$\big(\exp\big(\lambda M_n-\sum_{k=1}^n\psi_k(\lambda)\big)\big)_{n\ge 0}$$ 是初值为 $1$ 的非负上鞅。
 
 **定理 9.3（Azuma–Hoeffding 不等式）** 设 $(M_n)_{n\ge 0}$ 为鞅，$M_0=0$，且 $|M_k-M_{k-1}|\le c_k$，$c_k$ 为常数。则对任意 $t>0$，
 $$\mathbb{P}(M_n\ge t)\le \exp\left(-\frac{t^2}{2\sum_{k=1}^n c_k^2}\right),\qquad \mathbb{P}(|M_n|\ge t)\le 2\exp\left(-\frac{t^2}{2\sum_{k=1}^n c_k^2}\right).$$
 
-**定理 9.4（Freedman 不等式）** 设 $(M_n)_{n\ge 0}$ 为关于滤子 $(\mathcal{F}_n)_{n\ge 0}$ 的鞅，$M_0=0$，且 $M_k-M_{k-1}\le b$，$b>0$ 为常数。记 $\langle M\rangle_n=\sum_{k=1}^n\mathbb{E}\big[(M_k-M_{k-1})^2\mid\mathcal{F}_{k-1}\big]$。则对任意 $t>0$ 和 $v>0$，
+**定理 9.4（Freedman 不等式）** 设 $(M_n)_{n\ge 0}$ 为关于滤子 $(\mathcal{F}_n)_{n\ge 0}$ 的鞅，$M_0=0$，且 $M_k-M_{k-1}\le b$，$b>0$ 为常数。记 $$\langle M\rangle_n=\sum_{k=1}^n\mathbb{E}\big[(M_k-M_{k-1})^2\mid\mathcal{F}_{k-1}\big]$$。则对任意 $t>0$ 和 $v>0$，
 $$\mathbb{P}\big(\exists n:\ M_n\ge t,\ \langle M\rangle_n\le v\big)\le \exp\left(-\frac{t^2}{2(v+bt/3)}\right).$$
 
 **推论 9.5（鞅 Bernstein 不等式）** 在定理 9.4 的条件下，若 $\langle M\rangle_n\le v$ 几乎必然成立，$v$ 为常数，则对任意 $t>0$，

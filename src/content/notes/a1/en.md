@@ -14,7 +14,7 @@ $$\mathbb{P}(X\ge t)\le \frac{\mathbb{E}X}{t}.$$
 **Theorem 1.2 (Chebyshev's inequality).** If $\mathrm{Var}(X)<\infty$, then for every $t>0$,
 $$\mathbb{P}(|X-\mathbb{E}X|\ge t)\le \frac{\mathrm{Var}(X)}{t^2}.$$
 
-**Theorem 1.3 (Cramér–Chernoff method).** Let $\psi_X(\lambda)=\log\mathbb{E}e^{\lambda X}$ be the log-moment generating function and $\psi_X^*(t)=\sup_{\lambda\ge 0}\{\lambda t-\psi_X(\lambda)\}$ the Cramér transform. Then for every $t\in\mathbb{R}$,
+**Theorem 1.3 (Cramér–Chernoff method).** Let $\psi_X(\lambda)=\log\mathbb{E}e^{\lambda X}$ be the log-moment generating function and $$\psi_X^*(t)=\sup_{\lambda\ge 0}\{\lambda t-\psi_X(\lambda)\}$$ the Cramér transform. Then for every $t\in\mathbb{R}$,
 $$\mathbb{P}(X\ge t)\le e^{-\psi_X^*(t)}.$$
 If $X_1,\dots,X_n$ are i.i.d. and $S_n=\sum_{i=1}^n X_i$, then
 $$\mathbb{P}(S_n\ge nt)\le e^{-n\psi_{X_1}^*(t)}.$$

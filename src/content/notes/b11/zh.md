@@ -20,11 +20,11 @@ $$\mathbb{E}\sup_{0\le t\le T}|M^N(t)|^2\le \frac{4T}{N}\sup_x\sum_{\ell\in L}|\
 
 ## 延伸
 
-**定理 B11.5（鞅问题方法；Ethier–Kurtz）** 设马氏过程 $X^N$ 的生成元为 $\mathcal{A}_N$。称 $X$ 为算子 $\mathcal{A}$ 的鞅问题的解，若对函数类 $\mathcal{C}$ 中的任意 $\varphi$，$\varphi(X(t))-\int_0^t\mathcal{A}\varphi(X(s))\,ds$ 是鞅。若 $\{X^N\}$ 胎紧，对任意 $\varphi\in\mathcal{C}$，$\sup_x|\mathcal{A}_N\varphi(x)-\mathcal{A}\varphi(x)|\to 0$，$X^N(0)$ 依分布收敛，且 $\mathcal{A}$ 的鞅问题的解唯一，则 $X^N$ 依分布收敛到该解。
+**定理 B11.5（鞅问题方法；Ethier–Kurtz）** 设马氏过程 $X^N$ 的生成元为 $\mathcal{A}_N$。称 $X$ 为算子 $\mathcal{A}$ 的鞅问题的解，若对函数类 $\mathcal{C}$ 中的任意 $\varphi$，$$\varphi(X(t))-\int_0^t\mathcal{A}\varphi(X(s))\,ds$$ 是鞅。若 $\{X^N\}$ 胎紧，对任意 $\varphi\in\mathcal{C}$，$\sup_x|\mathcal{A}_N\varphi(x)-\mathcal{A}\varphi(x)|\to 0$，$X^N(0)$ 依分布收敛，且 $\mathcal{A}$ 的鞅问题的解唯一，则 $X^N$ 依分布收敛到该解。
 
 **定理 B11.6（离散时间均值场模型；Benaïm–Le Boudec）** 设 $X^N_k$ 为离散时间马氏链，$\epsilon_N\to 0$，且
 $$\mathbb{E}[X^N_{k+1}-X^N_k\mid X^N_k=x]=\epsilon_NF(x)+o(\epsilon_N),\qquad \mathbb{E}\big[|X^N_{k+1}-X^N_k|^2\mid X^N_k\big]=O(\epsilon_N^2),$$
-其中 $o(\cdot),O(\cdot)$ 关于 $x$ 一致，$F$ 是 Lipschitz 的。若 $X^N_0\to x_0$，则对任意 $T>0$，$\sup_{0\le t\le T}\big|X^N_{\lfloor t/\epsilon_N\rfloor}-x(t)\big|\to 0$ 依概率成立。
+其中 $o(\cdot),O(\cdot)$ 关于 $x$ 一致，$F$ 是 Lipschitz 的。若 $X^N_0\to x_0$，则对任意 $T>0$，$$\sup_{0\le t\le T}\big|X^N_{\lfloor t/\epsilon_N\rfloor}-x(t)\big|\to 0$$ 依概率成立。
 
 **定理 B11.7（混沌传播；Sznitman）** 设 $(Z^N_1,\dots,Z^N_N)$ 可交换，$\mu$ 为概率测度。则 $\frac1N\sum_{i=1}^N\delta_{Z^N_i}$ 依分布收敛到 $\mu$，当且仅当对任意固定的 $k$，$(Z^N_1,\dots,Z^N_k)$ 的分布弱收敛到 $\mu^{\otimes k}$。
 

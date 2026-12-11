@@ -11,7 +11,7 @@ date: 2026-11-30
 **定义 B8.1（约束 MDP 与占用测度）** 设有限 MDP 是单链的，报酬为 $r(x,a)$，转移概率为 $P(y\mid x,a)$，成本向量为 $d(x,a)\in\mathbb{R}^m$，上限为 $D\in\mathbb{R}^m$。约束 MDP 是在平均成本不超过 $D$ 的策略中最大化平均报酬。记 $\langle r,\nu\rangle=\sum_{x,a}r(x,a)\nu(x,a)$，占用测度集合
 $$\mathcal{N}=\Big\{\nu\ge 0:\ \sum_{x,a}\nu(x,a)=1,\ \sum_a\nu(y,a)=\sum_{x,a}\nu(x,a)P(y\mid x,a),\ \forall y\Big\}.$$
 
-**定理 B8.2（平稳随机策略最优；Altman）** 若约束 MDP 可行，$\nu^*$ 为线性规划 $\max\{\langle r,\nu\rangle:\ \nu\in\mathcal{N},\ \langle d,\nu\rangle\le D\}$ 的最优解，则平稳随机策略 $\pi^*(a\mid x)=\nu^*(x,a)/\sum_{a'}\nu^*(x,a')$ 是最优的。
+**定理 B8.2（平稳随机策略最优；Altman）** 若约束 MDP 可行，$\nu^*$ 为线性规划 $$\max\{\langle r,\nu\rangle:\ \nu\in\mathcal{N},\ \langle d,\nu\rangle\le D\}$$ 的最优解，则平稳随机策略 $\pi^*(a\mid x)=\nu^*(x,a)/\sum_{a'}\nu^*(x,a')$ 是最优的。
 
 **定理 B8.3（随机化状态个数的上界）** 若约束 MDP 可行，则存在一个最优平稳策略，它至多在 $m$ 个状态上随机化。
 

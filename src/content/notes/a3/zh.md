@@ -20,7 +20,7 @@ $$\mathbb{P}(S_n\ge t)\le \exp\left(-\frac{v}{b^2}\,h\Big(\frac{bt}{v}\Big)\righ
 - (iii) $\mathbb{E}e^{|X|/K}\le 2$；
 - (iv) 对任意 $|\lambda|\le 1/K$，$\mathbb{E}e^{\lambda X}\le e^{K^2\lambda^2}$。
 
-记 $\|X\|_{\psi_1}=\inf\{K>0:\ \mathbb{E}e^{|X|/K}\le 2\}$。
+记 $$\|X\|_{\psi_1}=\inf\{K>0:\ \mathbb{E}e^{|X|/K}\le 2\}$$。
 
 **定理 3.4（次指数和的 Bernstein 不等式）** 设 $X_1,\dots,X_n$ 独立，$\mathbb{E}X_i=0$，$\|X_i\|_{\psi_1}<\infty$，$S_n=\sum_{i=1}^n X_i$。则存在绝对常数 $C$，使对任意 $t\ge 0$，
 $$\mathbb{P}(|S_n|\ge t)\le 2\exp\left(-\frac1C\min\left\{\frac{t^2}{\sum_{i=1}^n\|X_i\|_{\psi_1}^2},\ \frac{t}{\max_i\|X_i\|_{\psi_1}}\right\}\right).$$

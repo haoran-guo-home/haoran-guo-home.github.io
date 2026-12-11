@@ -20,11 +20,11 @@ $$\mathbb{E}\sup_{0\le t\le T}|M^N(t)|^2\le \frac{4T}{N}\sup_x\sum_{\ell\in L}|\
 
 ## Extensions
 
-**Theorem B11.5 (Martingale problem approach; Ethier–Kurtz).** Let the Markov process $X^N$ have generator $\mathcal{A}_N$. A process $X$ solves the martingale problem for an operator $\mathcal{A}$ if $\varphi(X(t))-\int_0^t\mathcal{A}\varphi(X(s))\,ds$ is a martingale for every $\varphi$ in a function class $\mathcal{C}$. If $\{X^N\}$ is tight, $\sup_x|\mathcal{A}_N\varphi(x)-\mathcal{A}\varphi(x)|\to 0$ for every $\varphi\in\mathcal{C}$, $X^N(0)$ converges in distribution, and the martingale problem for $\mathcal{A}$ has a unique solution, then $X^N$ converges in distribution to that solution.
+**Theorem B11.5 (Martingale problem approach; Ethier–Kurtz).** Let the Markov process $X^N$ have generator $\mathcal{A}_N$. A process $X$ solves the martingale problem for an operator $\mathcal{A}$ if $$\varphi(X(t))-\int_0^t\mathcal{A}\varphi(X(s))\,ds$$ is a martingale for every $\varphi$ in a function class $\mathcal{C}$. If $\{X^N\}$ is tight, $\sup_x|\mathcal{A}_N\varphi(x)-\mathcal{A}\varphi(x)|\to 0$ for every $\varphi\in\mathcal{C}$, $X^N(0)$ converges in distribution, and the martingale problem for $\mathcal{A}$ has a unique solution, then $X^N$ converges in distribution to that solution.
 
 **Theorem B11.6 (Discrete-time mean-field models; Benaïm–Le Boudec).** Let $X^N_k$ be a discrete-time Markov chain, $\epsilon_N\to 0$, and
 $$\mathbb{E}[X^N_{k+1}-X^N_k\mid X^N_k=x]=\epsilon_NF(x)+o(\epsilon_N),\qquad \mathbb{E}\big[|X^N_{k+1}-X^N_k|^2\mid X^N_k\big]=O(\epsilon_N^2),$$
-uniformly in $x$, with $F$ Lipschitz. If $X^N_0\to x_0$, then for every $T>0$, $\sup_{0\le t\le T}\big|X^N_{\lfloor t/\epsilon_N\rfloor}-x(t)\big|\to 0$ in probability.
+uniformly in $x$, with $F$ Lipschitz. If $X^N_0\to x_0$, then for every $T>0$, $$\sup_{0\le t\le T}\big|X^N_{\lfloor t/\epsilon_N\rfloor}-x(t)\big|\to 0$$ in probability.
 
 **Theorem B11.7 (Propagation of chaos; Sznitman).** Let $(Z^N_1,\dots,Z^N_N)$ be exchangeable and $\mu$ a probability measure. Then $\frac1N\sum_{i=1}^N\delta_{Z^N_i}$ converges in distribution to $\mu$ if and only if, for every fixed $k$, the distribution of $(Z^N_1,\dots,Z^N_k)$ converges weakly to $\mu^{\otimes k}$.
 

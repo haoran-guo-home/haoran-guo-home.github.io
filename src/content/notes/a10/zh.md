@@ -24,9 +24,9 @@ $$\mathbb{P}\big(f(X)-\mathbb{E}f(X)\ge t\big)\le \exp\left(-\frac{2t^2}{\sum_{k
 **定理 10.4（Efron–Stein 不等式）** 设 $X=(X_1,\dots,X_n)$ 的分量独立，$f(X)$ 平方可积。设 $X_k'$ 与 $X_k$ 同分布，且 $X_1',\dots,X_n',X_1,\dots,X_n$ 相互独立，记 $X^{(k)}=(X_1,\dots,X_{k-1},X_k',X_{k+1},\dots,X_n)$。则
 $$\mathrm{Var}\big(f(X)\big)\le \frac12\sum_{k=1}^n\mathbb{E}\Big[\big(f(X)-f(X^{(k)})\big)^2\Big].$$
 
-**定理 10.5（熵方法）** 对非负随机变量 $Y$，记 $\mathrm{Ent}(Y)=\mathbb{E}[Y\log Y]-\mathbb{E}Y\log\mathbb{E}Y$。
-- (i) 张量化：设 $X=(X_1,\dots,X_n)$ 的分量独立，$Y$ 为 $X$ 的非负函数，$\mathrm{Ent}^{(k)}(Y)$ 为固定其余分量、只对 $X_k$ 计算的熵。则 $\mathrm{Ent}(Y)\le \mathbb{E}\sum_{k=1}^n\mathrm{Ent}^{(k)}(Y)$。
-- (ii) Herbst 论证：若对任意 $\lambda>0$，$\mathrm{Ent}\big(e^{\lambda f(X)}\big)\le \frac{\lambda^2\sigma^2}{2}\,\mathbb{E}e^{\lambda f(X)}$，则对任意 $t>0$，$\mathbb{P}\big(f(X)-\mathbb{E}f(X)\ge t\big)\le e^{-t^2/(2\sigma^2)}$。
+**定理 10.5（熵方法）** 对非负随机变量 $Y$，记 $$\mathrm{Ent}(Y)=\mathbb{E}[Y\log Y]-\mathbb{E}Y\log\mathbb{E}Y$$。
+- (i) 张量化：设 $X=(X_1,\dots,X_n)$ 的分量独立，$Y$ 为 $X$ 的非负函数，$\mathrm{Ent}^{(k)}(Y)$ 为固定其余分量、只对 $X_k$ 计算的熵。则 $$\mathrm{Ent}(Y)\le \mathbb{E}\sum_{k=1}^n\mathrm{Ent}^{(k)}(Y)$$。
+- (ii) Herbst 论证：若对任意 $\lambda>0$，$$\mathrm{Ent}\big(e^{\lambda f(X)}\big)\le \frac{\lambda^2\sigma^2}{2}\,\mathbb{E}e^{\lambda f(X)}$$，则对任意 $t>0$，$$\mathbb{P}\big(f(X)-\mathbb{E}f(X)\ge t\big)\le e^{-t^2/(2\sigma^2)}$$。
 
 **定理 10.6（高斯对数 Sobolev 不等式；Gross）** 设 $G=(G_1,\dots,G_n)$，$G_1,\dots,G_n$ 独立且服从 $N(0,1)$，$f:\mathbb{R}^n\to\mathbb{R}$ 连续可微。则
 $$\mathrm{Ent}\big(f(G)^2\big)\le 2\,\mathbb{E}\|\nabla f(G)\|^2.$$

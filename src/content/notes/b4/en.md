@@ -25,4 +25,4 @@ $$\frac{1}{\sqrt{n}}\sum_{k=0}^{n-1}\big(f(X_k)-\bar f\big)\Rightarrow N(0,\sigm
 
 **Theorem B4.5 (Gordin's method).** Let $(Z_k)_{k\in\mathbb{Z}}$ be a stationary ergodic sequence, with $Z_k$ $\mathcal{F}_k$-measurable, $\mathbb{E}Z_0=0$, $\mathbb{E}Z_0^2<\infty$, and
 $$\sum_{k\ge 0}\big(\mathbb{E}\big[\mathbb{E}[Z_k\mid\mathcal{F}_0]^2\big]\big)^{1/2}<\infty.$$
-Then $\sigma^2=\mathbb{E}Z_0^2+2\sum_{k\ge 1}\mathbb{E}[Z_0Z_k]$ converges, and $\frac{1}{\sqrt{n}}\sum_{k=1}^n Z_k\Rightarrow N(0,\sigma^2)$.
+Then $$\sigma^2=\mathbb{E}Z_0^2+2\sum_{k\ge 1}\mathbb{E}[Z_0Z_k]$$ converges, and $$\frac{1}{\sqrt{n}}\sum_{k=1}^n Z_k\Rightarrow N(0,\sigma^2)$$.

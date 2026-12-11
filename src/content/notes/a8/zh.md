@@ -13,7 +13,7 @@ $$(b-a)\,\mathbb{E}U_n\le \mathbb{E}(X_n-a)^+-\mathbb{E}(X_0-a)^+.$$
 
 **定理 8.2（Doob 鞅收敛定理）** 设 $(X_n)_{n\ge 0}$ 为鞅、上鞅或下鞅，且 $\sup_n\mathbb{E}|X_n|<\infty$。则存在可积的 $X_\infty$，使 $X_n\to X_\infty$ 几乎必然成立。
 
-**定理 8.3（一致可积鞅的 $L^1$ 收敛与闭包）** 设 $(X_n)_{n\ge 0}$ 为关于滤子 $(\mathcal{F}_n)_{n\ge 0}$ 的鞅，且一致可积，即 $\lim_{K\to\infty}\sup_n\mathbb{E}\big[|X_n|\,\mathbb{1}\{|X_n|>K\}\big]=0$。则 $X_n$ 几乎必然且在 $L^1$ 中收敛到某个 $X_\infty$，且 $X_n=\mathbb{E}[X_\infty\mid\mathcal{F}_n]$。反之，对任意可积的 $X$，$\big(\mathbb{E}[X\mid\mathcal{F}_n]\big)$ 是一致可积鞅。
+**定理 8.3（一致可积鞅的 $L^1$ 收敛与闭包）** 设 $(X_n)_{n\ge 0}$ 为关于滤子 $(\mathcal{F}_n)_{n\ge 0}$ 的鞅，且一致可积，即 $$\lim_{K\to\infty}\sup_n\mathbb{E}\big[|X_n|\,\mathbb{1}\{|X_n|>K\}\big]=0$$。则 $X_n$ 几乎必然且在 $L^1$ 中收敛到某个 $X_\infty$，且 $X_n=\mathbb{E}[X_\infty\mid\mathcal{F}_n]$。反之，对任意可积的 $X$，$\big(\mathbb{E}[X\mid\mathcal{F}_n]\big)$ 是一致可积鞅。
 
 **定理 8.4（平方可积鞅的收敛）** 设 $(M_n)_{n\ge 0}$ 为关于滤子 $(\mathcal{F}_n)_{n\ge 0}$ 的鞅，且每个 $\mathbb{E}M_n^2<\infty$。记
 $$\langle M\rangle_n=\sum_{k=1}^n\mathbb{E}\big[(M_k-M_{k-1})^2\mid\mathcal{F}_{k-1}\big],\qquad \langle M\rangle_\infty=\lim_{n\to\infty}\langle M\rangle_n.$$

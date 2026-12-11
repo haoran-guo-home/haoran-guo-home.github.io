@@ -18,7 +18,7 @@ $$\mathrm{dist}\big(y,\{y':\ Ay'\le b\}\big)\le c_A\,\big|(Ay-b)^+\big|.$$
 
 ## 延伸
 
-**定理 B13.4（Freidlin–Wentzell 理论）** 设 $dX^\epsilon=F(X^\epsilon)\,dt+\sqrt{\epsilon}\,dB$，$X^\epsilon(0)=x$，$F$ 是 Lipschitz 的，$B$ 为标准布朗运动。则当 $\epsilon\to 0$ 时，$X^\epsilon$ 在 $C[0,T]$ 中以 $\epsilon$ 为尺度满足大偏差原理，速率函数为
+**定理 B13.4（Freidlin–Wentzell 理论）** 设 $$dX^\epsilon=F(X^\epsilon)\,dt+\sqrt{\epsilon}\,dB$$，$X^\epsilon(0)=x$，$F$ 是 Lipschitz 的，$B$ 为标准布朗运动。则当 $\epsilon\to 0$ 时，$X^\epsilon$ 在 $C[0,T]$ 中以 $\epsilon$ 为尺度满足大偏差原理，速率函数为
 $$I(\phi)=\frac12\int_0^T\big|\dot\phi(t)-F(\phi(t))\big|^2\,dt$$
 （$\phi$ 绝对连续且 $\phi(0)=x$，否则 $I(\phi)=\infty$）。
 

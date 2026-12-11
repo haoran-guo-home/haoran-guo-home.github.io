@@ -11,7 +11,7 @@ date: 2026-11-30
 **Definition B8.1 (Constrained MDPs and occupation measures).** Let a finite MDP be unichain, with reward $r(x,a)$, transition probabilities $P(y\mid x,a)$, cost vector $d(x,a)\in\mathbb{R}^m$, and bound $D\in\mathbb{R}^m$. The constrained MDP maximizes the average reward over policies whose average cost does not exceed $D$. Let $\langle r,\nu\rangle=\sum_{x,a}r(x,a)\nu(x,a)$, and let the set of occupation measures be
 $$\mathcal{N}=\Big\{\nu\ge 0:\ \sum_{x,a}\nu(x,a)=1,\ \sum_a\nu(y,a)=\sum_{x,a}\nu(x,a)P(y\mid x,a),\ \forall y\Big\}.$$
 
-**Theorem B8.2 (Optimality of stationary randomized policies; Altman).** If the constrained MDP is feasible and $\nu^*$ is an optimal solution of the linear program $\max\{\langle r,\nu\rangle:\ \nu\in\mathcal{N},\ \langle d,\nu\rangle\le D\}$, then the stationary randomized policy $\pi^*(a\mid x)=\nu^*(x,a)/\sum_{a'}\nu^*(x,a')$ is optimal.
+**Theorem B8.2 (Optimality of stationary randomized policies; Altman).** If the constrained MDP is feasible and $\nu^*$ is an optimal solution of the linear program $$\max\{\langle r,\nu\rangle:\ \nu\in\mathcal{N},\ \langle d,\nu\rangle\le D\}$$, then the stationary randomized policy $\pi^*(a\mid x)=\nu^*(x,a)/\sum_{a'}\nu^*(x,a')$ is optimal.
 
 **Theorem B8.3 (Bound on the number of randomized states).** If the constrained MDP is feasible, then there is an optimal stationary policy that randomizes in at most $m$ states.
 

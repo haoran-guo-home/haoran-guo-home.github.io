@@ -10,7 +10,7 @@ date: 2026-11-30
 
 **Theorem B6.1 (Banach fixed-point theorem and the discounted optimality equation).** Let the state set $\mathcal{X}$ and the action sets $\mathcal{A}(x)$ be finite, with stationary reward $r(x,a)$, transition probabilities $P(y\mid x,a)$, and discount factor $\beta\in(0,1)$.
 - (i) Banach fixed-point theorem: a contraction with modulus $\beta<1$ on a complete metric space has a unique fixed point, and iterates from any starting point converge to it at rate $\beta^n$.
-- (ii) The operator $(\mathcal{T}V)(x)=\max_{a}\big\{r(x,a)+\beta\sum_yP(y\mid x,a)V(y)\big\}$ is a contraction with modulus $\beta$ in the sup norm; its fixed point $V_\beta$ is the optimal discounted value function, and the stationary deterministic policy that chooses maximizing actions is optimal.
+- (ii) The operator $$(\mathcal{T}V)(x)=\max_{a}\big\{r(x,a)+\beta\sum_yP(y\mid x,a)V(y)\big\}$$ is a contraction with modulus $\beta$ in the sup norm; its fixed point $V_\beta$ is the optimal discounted value function, and the stationary deterministic policy that chooses maximizing actions is optimal.
 
 **Theorem B6.2 (Vanishing discount approach).** For the finite MDP of Theorem B6.1, let the optimal average reward be
 $$g^*(x)=\sup_\pi\liminf_{n\to\infty}\frac1n\mathbb{E}^\pi_x\sum_{t=0}^{n-1}r(X_t,A_t).$$
@@ -24,12 +24,12 @@ then $g^*(x)=g$ for every $x$, and the stationary deterministic policy that choo
 
 **Theorem B6.5 (Convergence of policy iteration and relative value iteration).** Let the finite MDP be unichain.
 - (i) Policy iteration, which alternates between solving for $(g,h)$ of the current policy and updating the policy by $\max_a\{r(x,a)+\sum_yP(y\mid x,a)h(y)\}$, terminates in finitely many steps at an average-reward optimal policy.
-- (ii) Relative value iteration: fix a state $z$, let $(\mathcal{T}h)(x)=\max_a\{r(x,a)+\sum_yP(y\mid x,a)h(y)\}$, and $h_{n+1}=\mathcal{T}h_n-(\mathcal{T}h_n)(z)$. If the Markov chains induced by all stationary deterministic policies are aperiodic, then $h_n$ converges to a solution $h$ of the optimality equation and $(\mathcal{T}h_n)(z)\to g^*$.
+- (ii) Relative value iteration: fix a state $z$, let $$(\mathcal{T}h)(x)=\max_a\{r(x,a)+\sum_yP(y\mid x,a)h(y)\}$$, and $h_{n+1}=\mathcal{T}h_n-(\mathcal{T}h_n)(z)$. If the Markov chains induced by all stationary deterministic policies are aperiodic, then $h_n$ converges to a solution $h$ of the optimality equation and $(\mathcal{T}h_n)(z)\to g^*$.
 
 ## Extensions
 
 **Theorem B6.6 (Blackwell optimality and Laurent expansions).** For the finite MDP of Theorem B6.1, let $V_\beta^\pi$ and $g^\pi$ be the discounted value and the average reward of a stationary policy $\pi$.
-- (i) The limit $h^\pi=\lim_{\beta\uparrow 1}\big(V_\beta^\pi-\frac{g^\pi}{1-\beta}\big)$ exists (it is called the bias of $\pi$).
+- (i) The limit $$h^\pi=\lim_{\beta\uparrow 1}\big(V_\beta^\pi-\frac{g^\pi}{1-\beta}\big)$$ exists (it is called the bias of $\pi$).
 - (ii) There are a stationary deterministic policy $\pi^*$ and $\beta_0<1$ such that $\pi^*$ is discount-optimal for every $\beta\in(\beta_0,1)$.
 
 **Theorem B6.7 (Average-reward optimality inequality; Sennott).** Let the state set be countable and the action sets finite, with $r\le 0$. Suppose there are a state $z$, a constant $N\ge 0$, and a function $M\ge 0$ such that for every $\beta\in(0,1)$ and $x$, $V_\beta(x)>-\infty$,

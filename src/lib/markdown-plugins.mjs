@@ -1,6 +1,6 @@
 /**
  * Notes 用的两个小插件：
- * 1. remarkDisplayDollar：单独成段、写在一行里的 $$...$$ 按行间公式显示（Typora 等编辑器的习惯）。
+ * 1. remarkDisplayDollar：用 $$...$$ 写的公式一律按行间公式显示；与文字写在同一段时，拆成「文字 / 公式 / 文字」。
  * 2. rehypeMathNoBreak：公式后紧跟的标点不单独换到下一行。
  */
 
@@ -9,27 +9,78 @@ function walk(node, fn) {
   if (node.children) node.children.forEach((child) => walk(child, fn));
 }
 
+const LEAD_PUNCT = /^\s*([.,;:!?，。；：、！？])/;
+
+const displayMath = (value, position) => ({
+  type: "math",
+  value,
+  position,
+  data: {
+    hName: "pre",
+    hProperties: { className: ["math", "math-display"] },
+    hChildren: [{ type: "element", tagName: "code", properties: { className: ["language-math", "math-display"] }, children: [{ type: "text", value }] }],
+  },
+});
+
+/** 去掉段落片段首尾的换行和空白；只剩空白时返回空数组 */
+const trimInline = (nodes) => {
+  const list = nodes.filter((n) => n.type !== "break");
+  if (list[0]?.type === "text") list[0] = { ...list[0], value: list[0].value.replace(/^\s+/, "") };
+  const last = list.length - 1;
+  if (list[last]?.type === "text") list[last] = { ...list[last], value: list[last].value.replace(/\s+$/, "") };
+  const kept = list.filter((n) => !(n.type === "text" && n.value === ""));
+  return kept.length ? kept : [];
+};
+
 export function remarkDisplayDollar() {
   return (tree, file) => {
     const source = String(file.value ?? "");
+    const isDouble = (n) =>
+      n.type === "inlineMath" &&
+      n.position &&
+      source.slice(n.position.start.offset, n.position.start.offset + 2) === "$$";
+
     walk(tree, (node) => {
       if (!node.children) return;
-      node.children = node.children.map((child) => {
-        if (child.type !== "paragraph" || child.children?.length !== 1) return child;
-        const math = child.children[0];
-        if (math.type !== "inlineMath" || !math.position) return child;
-        if (source.slice(math.position.start.offset, math.position.start.offset + 2) !== "$$") return child;
-        return {
-          type: "math",
-          value: math.value,
-          position: child.position,
-          data: {
-            hName: "pre",
-            hProperties: { className: ["math", "math-display"] },
-            hChildren: [{ type: "element", tagName: "code", properties: { className: ["language-math", "math-display"] }, children: [{ type: "text", value: math.value }] }],
-          },
+      const out = [];
+      for (const child of node.children) {
+        if (child.type !== "paragraph" || !child.children?.some(isDouble)) {
+          out.push(child);
+          continue;
+        }
+        // 段落里每个 $$...$$ 都拆成独立的行间公式，前后文字各自成段
+        let buffer = [];
+        let afterMath = false;
+        const flush = () => {
+          const kids = trimInline(buffer);
+          if (kids.length) {
+            // 公式后面接着写的文字：标记出来，排版时贴近公式
+            const data = afterMath ? { hProperties: { className: ["math-cont"] } } : undefined;
+            out.push({ type: "paragraph", children: kids, ...(data ? { data } : {}) });
+          }
+          buffer = [];
         };
-      });
+        child.children.forEach((n, k) => {
+          if (!isDouble(n)) {
+            buffer.push(n);
+            return;
+          }
+          flush();
+          let value = n.value;
+          const next = child.children[k + 1];
+          if (next?.type === "text") {
+            const m = next.value.match(LEAD_PUNCT);
+            if (m) {
+              value += /[\u3000-\uffff]/.test(m[1]) ? `\\text{${m[1]}}` : m[1];
+              next.value = next.value.slice(m[0].length);
+            }
+          }
+          out.push(displayMath(value, n.position));
+          afterMath = true;
+        });
+        flush();
+      }
+      node.children = out;
     });
   };
 }

@@ -32,7 +32,7 @@ where $\mathcal{N}$ is the set of single-arm occupation measures (as in Definiti
 
 **Theorem B10.9 (Information relaxation duality; Brown–Smith–Sun).** Consider a finite-horizon problem driven by independent exogenous noise $\xi_1,\dots,\xi_T$, with optimal value $V_0(x)$. If a penalty $z_t$ depends on $(X_t,A_t,X_{t+1})$ and satisfies $\mathbb{E}[z_t\mid X_t,A_t]=0$, then
 $$V_0(x)\le \mathbb{E}_x\Big[\max_{a_0,\dots,a_{T-1}}\sum_{t=0}^{T-1}\big(r_t(X_t,a_t)-z_t\big)+r_T(X_T)\Big],$$
-where the inner maximization is carried out with $\xi_1,\dots,\xi_T$ known. Equality holds for $z_t=V_{t+1}(X_{t+1})-\mathbb{E}[V_{t+1}(X_{t+1})\mid X_t,A_t]$.
+where the inner maximization is carried out with $\xi_1,\dots,\xi_T$ known. Equality holds for $$z_t=V_{t+1}(X_{t+1})-\mathbb{E}[V_{t+1}(X_{t+1})\mid X_t,A_t]$$.
 
 **Theorem B10.10 (Deterministic LP upper bound and bid prices in network revenue management; Gallego–van Ryzin; Talluri–van Ryzin).** Let the resource capacity vector be $D$, and let product $j$ have fare $r_j$, resource consumption vector $d_j$, and total demand $\Lambda_j$. Then the optimal expected revenue is at most
 $$\max_y\Big\{\sum_jr_jy_j:\ \sum_jd_jy_j\le D,\ 0\le y_j\le\mathbb{E}\Lambda_j\Big\}.$$

@@ -20,13 +20,13 @@ date: 2026-11-30
 
 ## 延伸
 
-**定理 B12.6（渐近伪轨道；Benaïm–Hirsch）** 设 $\Phi_s$ 为 $\dot x=F(x)$ 的流。称连续函数 $z$ 为渐近伪轨道，若对任意 $T>0$，$\lim_{t\to\infty}\sup_{0\le s\le T}|z(t+s)-\Phi_s(z(t))|=0$。若 $z$ 是有界的渐近伪轨道，且 $\dot x=F(x)$ 有全局渐近稳定的平衡点 $x^*$，则 $z(t)\to x^*$。
+**定理 B12.6（渐近伪轨道；Benaïm–Hirsch）** 设 $\Phi_s$ 为 $\dot x=F(x)$ 的流。称连续函数 $z$ 为渐近伪轨道，若对任意 $T>0$，$$\lim_{t\to\infty}\sup_{0\le s\le T}|z(t+s)-\Phi_s(z(t))|=0$$。若 $z$ 是有界的渐近伪轨道，且 $\dot x=F(x)$ 有全局渐近稳定的平衡点 $x^*$，则 $z(t)\to x^*$。
 
 **定理 B12.7（LP 优先级策略的渐近最优性；Verloop）** 在定理 B12.5 的设定下（不要求可索引），记 $g^N$ 为 LP 优先级策略下每臂的长期平均报酬。若该策略下的流体 ODE 有全局渐近稳定的平衡点，则 $g^N\to g^{\mathrm{LP}}$。
 
 **定理 B12.8（去掉全局吸引子假设；Hong–Xie–Chen–Wang）** 在定理 B12.7 的设定下，若流体 LP 最优策略下的单臂马氏链是非周期的单链，则存在策略使 $g^{\mathrm{LP}}-g^N=O(1/\sqrt{N})$。
 
-**定理 B12.9（随机逼近的 ODE 方法；Kushner–Yin；Borkar）** 设 $\theta_{n+1}=\theta_n+\eta_n\big(F(\theta_n)+\varepsilon_{n+1}\big)$，$F$ 是 Lipschitz 的，$\sum_n\eta_n=\infty$，$\sum_n\eta_n^2<\infty$，$(\varepsilon_n)$ 为条件二阶矩有界的鞅差序列，且 $\sup_n|\theta_n|<\infty$ 几乎必然。若 $\dot\theta=F(\theta)$ 有全局渐近稳定的平衡点 $\theta^*$，则 $\theta_n\to\theta^*$ 几乎必然。
+**定理 B12.9（随机逼近的 ODE 方法；Kushner–Yin；Borkar）** 设 $$\theta_{n+1}=\theta_n+\eta_n\big(F(\theta_n)+\varepsilon_{n+1}\big)$$，$F$ 是 Lipschitz 的，$\sum_n\eta_n=\infty$，$\sum_n\eta_n^2<\infty$，$(\varepsilon_n)$ 为条件二阶矩有界的鞅差序列，且 $\sup_n|\theta_n|<\infty$ 几乎必然。若 $\dot\theta=F(\theta)$ 有全局渐近稳定的平衡点 $\theta^*$，则 $\theta_n\to\theta^*$ 几乎必然。
 
 **定理 B12.10（平均报酬 TD 学习的收敛；Tsitsiklis–Van Roy）** 设有限马氏链不可约、非周期，转移矩阵为 $P$，平稳分布为 $\pi$，单步报酬为 $f$；特征矩阵 $\Phi$ 的列线性无关，且列空间不含常数向量。则步长满足 $\sum_n\eta_n=\infty$、$\sum_n\eta_n^2<\infty$ 的线性平均报酬 TD(0) 的参数几乎必然收敛到方程
 $$\Phi\theta=\mathrm{Proj}_\pi\big(f-\pi(f)\mathbf{1}+P\Phi\theta\big)$$

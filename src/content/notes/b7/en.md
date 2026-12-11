@@ -10,7 +10,7 @@ date: 2026-11-30
 
 **Theorem B7.1 (Characterization of occupation measures).** Let the finite MDP be unichain. Let $\mathcal{N}$ be the set of $\nu\ge 0$ satisfying
 $$\sum_{x,a}\nu(x,a)=1,\qquad \sum_a\nu(y,a)=\sum_{x,a}\nu(x,a)P(y\mid x,a),\quad y\in\mathcal{X}.$$
-- (i) For every stationary randomized policy $\pi$, its long-run state–action frequency $\nu_\pi(x,a)=\lim_n\frac1n\sum_{t=0}^{n-1}\mathbb{P}^\pi(X_t=x,A_t=a)$ belongs to $\mathcal{N}$, and the average reward of $\pi$ equals $\sum_{x,a}r(x,a)\nu_\pi(x,a)$.
+- (i) For every stationary randomized policy $\pi$, its long-run state–action frequency $$\nu_\pi(x,a)=\lim_n\frac1n\sum_{t=0}^{n-1}\mathbb{P}^\pi(X_t=x,A_t=a)$$ belongs to $\mathcal{N}$, and the average reward of $\pi$ equals $\sum_{x,a}r(x,a)\nu_\pi(x,a)$.
 - (ii) Conversely, for every $\nu\in\mathcal{N}$, let $\pi(a\mid x)=\nu(x,a)/\sum_{a'}\nu(x,a')$ (arbitrary when the denominator is zero); then $\nu_\pi=\nu$.
 
 **Theorem B7.2 (Sufficiency of stationary policies; Derman).** In a finite MDP there is a stationary deterministic policy that is average-reward optimal among all (history-dependent, randomized) policies.

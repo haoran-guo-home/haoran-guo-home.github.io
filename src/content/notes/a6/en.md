@@ -30,7 +30,7 @@ $$\lim_{K\to\infty}\ \sup_n\ \mathbb{E}\big[|X_n|\,\mathbb{1}\{|X_n|>K\}\big]=0.
 **Theorem 6.6 (Doob's optional sampling theorem).** Let $(X_n)$ be a martingale and $\tau_1\le\tau_2$ bounded stopping times. Then
 $$\mathbb{E}[X_{\tau_2}\mid\mathcal{F}_{\tau_1}]=X_{\tau_1}.$$
 
-**Theorem 6.7 (Wald's fundamental identity).** Let $X_1,X_2,\dots$, $S_n$, and $\mathcal{F}_n$ be as in Theorem 6.5, and $\psi(\lambda)=\log\mathbb{E}e^{\lambda X_1}<\infty$. If the stopping time $\tau$ is almost surely finite and $\big(e^{\lambda S_{n\wedge\tau}-(n\wedge\tau)\psi(\lambda)}\big)_{n\ge 0}$ is uniformly integrable, then
+**Theorem 6.7 (Wald's fundamental identity).** Let $X_1,X_2,\dots$, $S_n$, and $\mathcal{F}_n$ be as in Theorem 6.5, and $\psi(\lambda)=\log\mathbb{E}e^{\lambda X_1}<\infty$. If the stopping time $\tau$ is almost surely finite and $$\big(e^{\lambda S_{n\wedge\tau}-(n\wedge\tau)\psi(\lambda)}\big)_{n\ge 0}$$ is uniformly integrable, then
 $$\mathbb{E}\,e^{\lambda S_\tau-\tau\psi(\lambda)}=1.$$
 
 **Theorem 6.8 (de la Vallée-Poussin criterion).** A sequence of random variables $(X_n)$ is uniformly integrable if and only if there is a nondecreasing function $g:[0,\infty)\to[0,\infty)$ such that $\lim_{x\to\infty}g(x)/x=\infty$ and $\sup_n\mathbb{E}\,g(|X_n|)<\infty$.
