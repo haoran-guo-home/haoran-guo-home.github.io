@@ -21,6 +21,8 @@ $$\mathbb{P}(S_n\ge nt)\le e^{-n\psi_{X_1}^*(t)}.$$
 
 ![Markov、Chebyshev、Chernoff 上界与示性函数](/notes/a1/bounds.svg)
 
+*定理 1.1–1.3：Markov、Chebyshev 与 Chernoff 上界*
+
 **命题 1.4（对数矩母函数与 Cramér 变换）** 设 $\psi_X,\psi_X^*$ 如定理 1.3。
 - (i) $\{\lambda:\psi_X(\lambda)<\infty\}$ 是包含 $0$ 的区间，$\psi_X$ 在其上是凸函数，在其内部无穷可微。若 $0$ 在其内部，则 $\psi_X'(0)=\mathbb{E}X$，$\psi_X''(0)=\mathrm{Var}(X)$。
 - (ii) 若 $\mathbb{E}|X|<\infty$，则 $\psi_X^*$ 凸、非负、非减。当 $t\le\mathbb{E}X$ 时 $\psi_X^*(t)=0$；当 $t\ge\mathbb{E}X$ 时，
@@ -39,6 +41,14 @@ $$
 $$
 且右端可化为半定规划。
 
+![定理 1.6：最优多项式上界与最坏分布](/notes/a1/moment-bound.svg)
+
+*定理 1.6：最优多项式上界与最坏分布*
+
 **定理 1.7（Scarf 界）** 设 $q\in\mathbb{R}$。在均值为 $\mu$、方差为 $\sigma^2$ 的全体实值随机变量 $X$ 中，
 $$\sup\ \mathbb{E}(X-q)^+=\frac{\sqrt{\sigma^2+(q-\mu)^2}-(q-\mu)}{2},$$
 上确界由两点分布达到。
+
+![定理 1.7：二次上界与两点最坏分布](/notes/a1/scarf.svg)
+
+*定理 1.7：二次上界与两点最坏分布*
