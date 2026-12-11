@@ -19,6 +19,8 @@ $$\mathbb{P}(X\ge t)\le e^{-\psi_X^*(t)}.$$
 If $X_1,\dots,X_n$ are i.i.d. and $S_n=\sum_{i=1}^n X_i$, then
 $$\mathbb{P}(S_n\ge nt)\le e^{-n\psi_{X_1}^*(t)}.$$
 
+![Markov, Chebyshev and Chernoff upper bounds on the indicator](/notes/a1/bounds.svg)
+
 **Proposition 1.4 (Log-moment generating function and Cramér transform).** Let $\psi_X,\psi_X^*$ be as in Theorem 1.3.
 - (i) $\{\lambda:\psi_X(\lambda)<\infty\}$ is an interval containing $0$; $\psi_X$ is convex on it and infinitely differentiable in its interior. If $0$ lies in its interior, then $\psi_X'(0)=\mathbb{E}X$ and $\psi_X''(0)=\mathrm{Var}(X)$.
 - (ii) If $\mathbb{E}|X|<\infty$, then $\psi_X^*$ is convex, nonnegative, and nondecreasing. For $t\le\mathbb{E}X$, $\psi_X^*(t)=0$; for $t\ge\mathbb{E}X$,

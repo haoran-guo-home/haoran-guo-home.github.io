@@ -939,8 +939,12 @@ html[data-note-lang="zh"] [data-lang="en"] {
 
 /* 图片：白底细边框；图注居中、小字、灰色 */
 .note-body p.note-figure {
-  margin: 1.5rem 0 0.25rem;
+  margin: 1.25rem 0;
   text-align: center;
+}
+
+.note-body p.note-figure:has(+ p.note-caption) {
+  margin-bottom: 0.25rem;
 }
 
 .note-body p.note-figure img {

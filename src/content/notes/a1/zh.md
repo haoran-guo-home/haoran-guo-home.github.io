@@ -19,6 +19,8 @@ $$\mathbb{P}(X\ge t)\le e^{-\psi_X^*(t)}.$$
 若 $X_1,\dots,X_n$ 独立同分布，$S_n=\sum_{i=1}^n X_i$，则
 $$\mathbb{P}(S_n\ge nt)\le e^{-n\psi_{X_1}^*(t)}.$$
 
+![Markov、Chebyshev、Chernoff 上界与示性函数](/notes/a1/bounds.svg)
+
 **命题 1.4（对数矩母函数与 Cramér 变换）** 设 $\psi_X,\psi_X^*$ 如定理 1.3。
 - (i) $\{\lambda:\psi_X(\lambda)<\infty\}$ 是包含 $0$ 的区间，$\psi_X$ 在其上是凸函数，在其内部无穷可微。若 $0$ 在其内部，则 $\psi_X'(0)=\mathbb{E}X$，$\psi_X''(0)=\mathrm{Var}(X)$。
 - (ii) 若 $\mathbb{E}|X|<\infty$，则 $\psi_X^*$ 凸、非负、非减。当 $t\le\mathbb{E}X$ 时 $\psi_X^*(t)=0$；当 $t\ge\mathbb{E}X$ 时，
