@@ -39,11 +39,6 @@ $$
 $$
 and the right-hand side can be reformulated as a semidefinite program.
 
-**Theorem 1.7 (Scarf's distribution-free newsvendor; Gallego–Moon).** Let the demand $X\ge 0$ satisfy $\mathbb{E}X=\mu$ and $\mathrm{Var}(X)=\sigma^2$; let the price be $p$ and the unit cost $c$, with $0<c<p$; the expected cost of order quantity $q$ is
-$$f(q)=\mathbb{E}\big[c(q-X)^++(p-c)(X-q)^+\big].$$
-- (i) For every $q$, over all real-valued distributions with mean $\mu$ and variance $\sigma^2$,
+**Theorem 1.7 (Scarf's bound).** Let $q\in\mathbb{R}$. Over all real-valued random variables $X$ with mean $\mu$ and variance $\sigma^2$,
 $$\sup\ \mathbb{E}(X-q)^+=\frac{\sqrt{\sigma^2+(q-\mu)^2}-(q-\mu)}{2},$$
 and the supremum is attained by a two-point distribution.
-- (ii) If $\frac{p-c}{c}>\frac{\sigma^2}{\mu^2}$, then the optimal solution of $\min_q\sup_X f(q)$ is
-$$q^*=\mu+\frac{\sigma}{2}\left(\sqrt{\frac{p-c}{c}}-\sqrt{\frac{c}{p-c}}\right);$$
-otherwise $q^*=0$.

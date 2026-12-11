@@ -39,11 +39,6 @@ $$
 $$
 且右端可化为半定规划。
 
-**定理 1.7（Scarf 分布无关报童；Gallego–Moon）** 设需求 $X\ge 0$ 满足 $\mathbb{E}X=\mu$，$\mathrm{Var}(X)=\sigma^2$；售价 $p$，单位成本 $c$，$0<c<p$；订货量 $q$ 的期望成本为
-$$f(q)=\mathbb{E}\big[c(q-X)^++(p-c)(X-q)^+\big].$$
-- (i) 对任意 $q$，在均值为 $\mu$、方差为 $\sigma^2$ 的实值分布中，
+**定理 1.7（Scarf 界）** 设 $q\in\mathbb{R}$。在均值为 $\mu$、方差为 $\sigma^2$ 的全体实值随机变量 $X$ 中，
 $$\sup\ \mathbb{E}(X-q)^+=\frac{\sqrt{\sigma^2+(q-\mu)^2}-(q-\mu)}{2},$$
 上确界由两点分布达到。
-- (ii) 若 $\frac{p-c}{c}>\frac{\sigma^2}{\mu^2}$，则 $\min_q\sup_X f(q)$ 的最优解为
-$$q^*=\mu+\frac{\sigma}{2}\left(\sqrt{\frac{p-c}{c}}-\sqrt{\frac{c}{p-c}}\right);$$
-否则 $q^*=0$。
