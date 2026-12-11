@@ -840,20 +840,27 @@ html[data-note-lang="zh"] [data-lang="en"] {
 }
 
 .note-pager {
+  /* 上一篇、下一篇各占一行，标题有整行宽度，尽量不换行 */
   display: flex;
-  justify-content: space-between;
-  gap: 1.5rem;
+  flex-direction: column;
+  gap: 1rem;
   margin-top: 3rem;
   padding-top: 1.5rem;
   border-top: 1px solid var(--border);
 }
 
+.note-pager > span:empty {
+  display: none;
+}
+
 .note-pager-link {
   display: flex;
   flex-direction: column;
+  align-self: flex-start;
   gap: 0.125rem;
-  max-width: 48%;
+  min-width: 0;
   color: #161c22;
+  text-wrap: balance;
   font-weight: 500;
 }
 
@@ -862,8 +869,8 @@ html[data-note-lang="zh"] [data-lang="en"] {
 }
 
 .note-pager-next {
+  align-self: flex-end;
   text-align: right;
-  margin-left: auto;
 }
 
 .note-pager-label {
@@ -878,13 +885,6 @@ html[data-note-lang="zh"] [data-lang="en"] {
     gap: 0.125rem;
   }
 
-  .note-pager {
-    flex-direction: column;
-  }
-
-  .note-pager-link {
-    max-width: none;
-  }
 }
 
 /* ---------- 笔记排版：衬线标题、说明框、图片框（参照知识点主线笔记的阅读样式） ---------- */
