@@ -840,10 +840,11 @@ html[data-note-lang="zh"] [data-lang="en"] {
 }
 
 .note-pager {
-  /* 上一篇、下一篇各占一行，标题有整行宽度，尽量不换行 */
+  /* 放得下就并排；放不下时下一篇换到下一行靠右，标题保持整行不折断 */
   display: flex;
-  flex-direction: column;
-  gap: 1rem;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem 2rem;
   margin-top: 3rem;
   padding-top: 1.5rem;
   border-top: 1px solid var(--border);
@@ -856,8 +857,9 @@ html[data-note-lang="zh"] [data-lang="en"] {
 .note-pager-link {
   display: flex;
   flex-direction: column;
-  align-self: flex-start;
+  flex: 0 1 auto;
   gap: 0.125rem;
+  max-width: 100%;
   min-width: 0;
   color: #161c22;
   text-wrap: balance;
@@ -869,7 +871,7 @@ html[data-note-lang="zh"] [data-lang="en"] {
 }
 
 .note-pager-next {
-  align-self: flex-end;
+  margin-left: auto;
   text-align: right;
 }
 
