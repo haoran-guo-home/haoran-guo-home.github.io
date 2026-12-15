@@ -12,7 +12,7 @@
 
 | 本文档部分 | 对应站点文件 |
 | --- | --- |
-| 站点基础信息、个人简介、外部链接 | `src/data/site.ts` |
+| 站点基础信息、个人简介、外部链接、Talks 列表 | `src/data/site.ts` |
 | Research 列表各条目 | `src/content/publications/*.md` |
 | 首页区块结构与展示顺序规则 | `src/pages/index.astro`、`src/components/PublicationList.astro` |
 | Footer 文案 | `src/layouts/BaseLayout.astro` + `src/data/site.ts` |
@@ -216,6 +216,25 @@ venue: Journal of Marine Science and Engineering, Vol. 11, No. 12, Article 2324,
 abstract: |
   Ship fouling has significant adverse effects on vessel performance and environmental sustainability. Therefore, this research study develops a bi-level programming model to simultaneously optimize cleaning equipment deployment by cleaning service providers in the upper level and cleaning decisions by shipping companies in the lower level. To address the interaction within the bi-level problem, the model is transformed into a single-level formulation using the big-M method. This transformation greatly simplifies the complexity of the computation and reduces computation time. Numerical experiments are conducted using real-world data to evaluate the performance of the proposed models. In addition, sensitivity analyses are performed to investigate the influence of key parameters. The results indicate that cleaning service providers primarily purchase equipment in the first year based on the demand distribution. To maximize profit, they may choose to forgo a portion of the demand. The sensitivity analysis reveals that sacrificing part of the demand can lead to an additional USD 27 million in profits compared with satisfying all demand. Moreover, increasing the cleaning price reduces both demand and equipment purchases but increases total profits. Conversely, increasing purchase costs reduces profits and the total amount of equipment purchased. When service providers can no longer generate profits, they are likely to exit the market. These findings offer valuable insights for service providers and shipping companies in the practical deployment of cleaning equipment and foul cleaning decisions, respectively.
 featured: true
+```
+
+### 6.5 Talks 区块
+
+- 位置：首页 Research 下方，区块标题 `Talks`
+- 源文件：`src/data/site.ts` 中的 `talks` 数组（按时间倒序）
+- `upcoming: true` 的条目显示在 `Upcoming` 小标题下，其余显示在 `Past` 下；会议结束后把对应条目的 `upcoming` 去掉即可
+- 不写对应论文；措辞与 CV 的 Conference Presentations 保持一致
+
+```yaml
+upcoming:
+  - Early-Career Sustainable Operations Workshop, Boston, USA (flash talk) | February 2027
+  - ASCI International Conference, Guangzhou, China | January 2027
+past:
+  - INFORMS Annual Meeting, San Francisco, USA | November 2026
+  - INFORMS Optimization Society Conference, Atlanta, USA | March 2026
+  - POMS-HK International Conference, Shenzhen, China | January 2026
+  - INFORMS Annual Meeting, Atlanta, USA | October 2025
+  - IISE Annual Conference & Expo (online) | May 2024
 ```
 
 ### 7. Publications 页面

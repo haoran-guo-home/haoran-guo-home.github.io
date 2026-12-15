@@ -1030,3 +1030,38 @@ html[data-note-lang="zh"] [data-lang="en"] {
 .notes-fold .notes-item-title {
   font-weight: 400;
 }
+
+/* Talks */
+.talks-section {
+  border-top: 1px solid var(--border);
+  padding-top: 2rem;
+  margin-top: 2.5rem;
+}
+
+.talk-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.55rem;
+}
+
+.talk-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1.5rem;
+}
+
+.talk-date {
+  flex-shrink: 0;
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 720px) {
+  .talk-item {
+    flex-direction: column;
+    gap: 0.1rem;
+  }
+}

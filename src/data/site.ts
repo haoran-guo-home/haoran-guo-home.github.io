@@ -37,3 +37,14 @@ export const socialLinks = [
     href: "https://www.linkedin.com/in/haoran-guo-3a4906275/",
   },
 ];
+
+/** Talks：按时间倒序；upcoming: true 的条目显示在 Upcoming 小标题下 */
+export const talks = [
+  { title: "Early-Career Sustainable Operations Workshop, Boston, USA (flash talk)", date: "February 2027", upcoming: true },
+  { title: "ASCI International Conference, Guangzhou, China", date: "January 2027", upcoming: true },
+  { title: "INFORMS Annual Meeting, San Francisco, USA", date: "November 2026" },
+  { title: "INFORMS Optimization Society Conference, Atlanta, USA", date: "March 2026" },
+  { title: "POMS-HK International Conference, Shenzhen, China", date: "January 2026" },
+  { title: "INFORMS Annual Meeting, Atlanta, USA", date: "October 2025" },
+  { title: "IISE Annual Conference & Expo (online)", date: "May 2024" },
+];
