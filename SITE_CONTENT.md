@@ -49,13 +49,9 @@ avatarUrl: /profile-photo.png
 
 1.
 
-I am a third-year PhD student in Management Science and Engineering at Tsinghua University, where I am fortunate to be advised by [Prof. Wei Qi](https://wei-qi-home.github.io/). Prior to my doctoral studies, I received a B.S. in Industrial Engineering from Tsinghua University in 2024.
+I am a third-year PhD student in Management Science and Engineering at Tsinghua University, where I am fortunate to be advised by [Prof. Wei Qi](https://wei-qi-home.github.io/). Prior to my doctoral studies, I received a B.S. in Industrial Engineering from Tsinghua University in 2024. From September to December 2026, I was a visiting graduate researcher at the Cornell SC Johnson College of Business, hosted by [Prof. Meng Qi](https://alicemengqi.github.io/site/).
 
 2.
-
-I am currently visiting the Cornell SC Johnson College of Business, hosted by [Prof. Meng Qi](https://alicemengqi.github.io/site/).
-
-3.
 
 My research interests include smart-city operations, data-driven optimization, and analytics for social good.
 

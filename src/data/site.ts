@@ -14,8 +14,7 @@ export const siteConfig = {
 
 /** 首段含导师外链时使用 HTML；首页用 set:html 渲染 */
 export const bio = [
-  'I am a third-year PhD student in Management Science and Engineering at Tsinghua University, where I am fortunate to be advised by <a href="https://wei-qi-home.github.io/" target="_blank" rel="noreferrer">Prof. Wei Qi</a>. Prior to my doctoral studies, I received a B.S. in Industrial Engineering from Tsinghua University in 2024.',
-  'I am currently visiting the Cornell SC Johnson College of Business, hosted by <a href="https://alicemengqi.github.io/site/" target="_blank" rel="noreferrer">Prof. Meng Qi</a>.',
+  'I am a third-year PhD student in Management Science and Engineering at Tsinghua University, where I am fortunate to be advised by <a href="https://wei-qi-home.github.io/" target="_blank" rel="noreferrer">Prof. Wei Qi</a>. Prior to my doctoral studies, I received a B.S. in Industrial Engineering from Tsinghua University in 2024. From September to December 2026, I was a visiting graduate researcher at the Cornell SC Johnson College of Business, hosted by <a href="https://alicemengqi.github.io/site/" target="_blank" rel="noreferrer">Prof. Meng Qi</a>.',
   "My research interests include smart-city operations, data-driven optimization, and analytics for social good.",
 ];
 
