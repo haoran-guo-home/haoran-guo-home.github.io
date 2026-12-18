@@ -223,7 +223,7 @@ featured: true
 
 ```yaml
 upcoming:
-  - Early-Career Sustainable Operations Workshop, Boston, USA (flash talk) | February 2027
+  - Early-Career Sustainable Operations Workshop (flash talk), Boston, USA | February 2027
   - ASCI International Conference, Guangzhou, China | January 2027
 past:
   - INFORMS Annual Meeting, San Francisco, USA | November 2026

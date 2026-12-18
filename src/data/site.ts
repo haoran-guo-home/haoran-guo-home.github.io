@@ -39,7 +39,7 @@ export const socialLinks = [
 
 /** Talks：按时间倒序；upcoming: true 的条目显示在 Upcoming 小标题下 */
 export const talks = [
-  { title: "Early-Career Sustainable Operations Workshop, Boston, USA (flash talk)", date: "February 2027", upcoming: true },
+  { title: "Early-Career Sustainable Operations Workshop (flash talk), Boston, USA", date: "February 2027", upcoming: true },
   { title: "ASCI International Conference, Guangzhou, China", date: "January 2027", upcoming: true },
   { title: "INFORMS Annual Meeting, San Francisco, USA", date: "November 2026" },
   { title: "INFORMS Optimization Society Conference, Atlanta, USA", date: "March 2026" },
