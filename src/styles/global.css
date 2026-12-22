@@ -332,7 +332,7 @@ main.container {
   color: var(--text);
   font-size: 1.0625rem;
   line-height: 1.4;
-  font-weight: 500;
+  font-weight: 600;
   letter-spacing: -0.012em;
 }
 
@@ -370,15 +370,16 @@ main.container {
   font-weight: 400;
 }
 
+/* 标题与作者之间略松，作者与状态紧挨，读作一组 */
 .publication-authors-line {
-  margin-top: 0;
+  margin-top: 0.2rem;
 }
 
 .publication-detail-line {
   margin-top: 0;
 }
 
-/* 条目内只有两档间距：组内 0，组间 10px（标题组 / 奖项组 / Abstract） */
+/* 组间间距 10px（标题组 / 奖项组 / Abstract）；全条目只有标题用 600，其余强调用 500 */
 .publication-notes {
   margin: 0.625rem 0 0;
 }
@@ -404,12 +405,12 @@ main.container {
 .publication-award {
   margin-right: 0.2rem;
   color: var(--text);
-  font-weight: 600;
+  font-weight: 500;
 }
 
 .publication-media-label {
   color: var(--text);
-  font-weight: 600;
+  font-weight: 500;
 }
 
 /* 媒体报道：按媒体名称在同一段中展示，窄屏自然换行 */
