@@ -1043,14 +1043,17 @@ html[data-note-lang="zh"] [data-lang="en"] {
   margin: 0;
   padding: 0;
   display: grid;
-  gap: 0.55rem;
+  gap: 0.25rem;
 }
 
+/* 与论文条目的作者行、状态行同一字号和颜色 */
 .talk-item {
   display: flex;
   justify-content: space-between;
   align-items: baseline;
   gap: 1.5rem;
+  color: #3f4852;
+  font-size: 0.9375rem;
 }
 
 .talk-date {
