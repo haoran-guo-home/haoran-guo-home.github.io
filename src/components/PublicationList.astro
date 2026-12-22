@@ -23,9 +23,15 @@ const getLinks = (entry: CollectionEntry<"publications">) =>
       typeof item[1] === "string" && item[1].length > 0,
   );
 
-/** 按钮文字：SSRN 链接显示为 "SSRN"，其余用默认标签 */
-const linkLabel = (key: keyof typeof linkLabels, href: string) =>
-  key === "paper" && href.includes("ssrn.com") ? "SSRN" : linkLabels[key];
+/** 标题直接链接到论文页面（SSRN / DOI / 预印本，按此顺序取第一个）；其余链接（代码、幻灯片等）仍显示为按钮 */
+const titleLinkKeys = ["paper", "doi", "preprint"] as const;
+const getTitleLink = (links: ReturnType<typeof getLinks>) => {
+  for (const key of titleLinkKeys) {
+    const found = links.find(([k]) => k === key);
+    if (found) return found;
+  }
+  return undefined;
+};
 
 /** 作者行：保持完整作者列表，方便学术主页直接展示 */
 const formatAuthorsLine = (authors: string[]) => {
@@ -56,7 +62,9 @@ const detailLine = (entry: CollectionEntry<"publications">) => {
 {entries.length > 0 ? (
   <ul class="publication-list">
     {entries.map((entry) => {
-      const links = getLinks(entry);
+      const allLinks = getLinks(entry);
+      const titleLink = getTitleLink(allLinks);
+      const links = allLinks.filter((item) => item !== titleLink);
       const bullets = entry.data.bullets ?? [];
       const mediaLinks = entry.data.mediaLinks ?? [];
 
@@ -67,12 +75,16 @@ const detailLine = (entry: CollectionEntry<"publications">) => {
 
               <div class="publication-body">
                 <div class="publication-topline">
-                  <h3 class="publication-title">{entry.data.title}</h3>
+                  <h3 class="publication-title">
+                    {titleLink ? (
+                      <a href={titleLink[1]} target="_blank" rel="noreferrer">{entry.data.title}</a>
+                    ) : entry.data.title}
+                  </h3>
                   {links.length > 0 ? (
                     <div class="publication-links">
                       {links.map(([key, href]) => (
                         <a class="publication-link-button" href={href} target="_blank" rel="noreferrer">
-                          {linkLabel(key, href)}
+                          {linkLabels[key]}
                         </a>
                       ))}
                     </div>

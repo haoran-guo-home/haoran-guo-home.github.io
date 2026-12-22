@@ -336,6 +336,18 @@ main.container {
   letter-spacing: -0.012em;
 }
 
+/* 有链接的标题用藏蓝，悬停时加细下划线 */
+.publication-title a {
+  color: var(--accent);
+}
+
+.publication-title a:hover {
+  color: var(--accent-strong);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+
 .publication-links {
   display: flex;
   flex-wrap: wrap;
