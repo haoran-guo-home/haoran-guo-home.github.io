@@ -372,7 +372,6 @@ main.container {
 
 .publication-authors-line {
   margin-top: 0;
-  color: var(--text-muted);
 }
 
 .publication-detail-line {
@@ -468,7 +467,7 @@ main.container {
   padding-left: 1rem;
   padding-right: 0;
   border-left: 2px solid var(--border-soft);
-  color: var(--text);
+  color: var(--text-muted);
   font-size: 0.9375rem;
   line-height: 1.58;
   width: 100%;
