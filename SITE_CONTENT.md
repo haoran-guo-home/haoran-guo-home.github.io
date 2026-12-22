@@ -158,6 +158,8 @@ bullets:
     text: CSAMSE Best Paper Award, 2026
   - highlight: "Finalist,"
     text: INFORMS Public Sector Operations Research (PSOR) Best Paper Award, 2025
+  - highlight: "Third Place,"
+    text: INFORMS OR/MS Tomorrow Mini-Poster Competition (Doctoral Category), 2026
 mediaLinks:
   - label: CU Boulder Today
     href: https://www.colorado.edu/today/2026/03/11/why-walkable-neighborhoods-arent-just-about-distance
