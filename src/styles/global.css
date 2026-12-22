@@ -1,6 +1,6 @@
 :root {
   --bg: #ffffff;
-  --text: #1b1f23;
+  --text: #1d232a;
   --text-muted: #5f6b76;
   --text-soft: #7e8892;
   --border: #d9dee5;
@@ -98,13 +98,13 @@ main.container {
   line-height: 1.05;
   letter-spacing: -0.035em;
   font-weight: 300;
-  color: #0a0a0a;
+  color: var(--text);
 }
 
 .intro-paragraph {
   max-width: 45rem;
   margin-bottom: 0.75rem;
-  color: #262c33;
+  color: var(--text);
   font-size: 1rem;
   line-height: 1.6;
   font-weight: 400;
@@ -171,7 +171,7 @@ main.container {
 .profile-email {
   display: inline-block;
   margin-bottom: 0.6rem;
-  color: #2f3740;
+  color: var(--text);
   font-size: 0.875rem;
   font-weight: 400;
 }
@@ -222,7 +222,7 @@ main.container {
   line-height: 1.12;
   font-weight: 300;
   letter-spacing: -0.03em;
-  color: #0a0a0a;
+  color: var(--text);
 }
 
 .research-group + .research-group {
@@ -329,7 +329,7 @@ main.container {
 
 .publication-title {
   margin: 0;
-  color: #161c22;
+  color: var(--text);
   font-size: 1.0625rem;
   line-height: 1.4;
   font-weight: 500;
@@ -351,7 +351,7 @@ main.container {
   padding: 0.08rem 0.48rem;
   border: 1px solid #9fadbc;
   border-radius: 0.2rem;
-  color: #23374d;
+  color: var(--accent);
   background: #ffffff;
   font-size: 0.7rem;
   font-weight: 500;
@@ -360,12 +360,12 @@ main.container {
 .publication-link-button:hover {
   text-decoration: none;
   border-color: #6e8399;
-  color: #102d50;
+  color: var(--accent-strong);
 }
 
 .publication-authors-line,
 .publication-detail-line {
-  color: #3f4852;
+  color: var(--text);
   font-size: 0.9375rem;
   font-weight: 400;
 }
@@ -386,7 +386,7 @@ main.container {
 
 .publication-note {
   margin: 0;
-  color: #3f4852;
+  color: var(--text);
   /* 与 .publication-authors-line 一致，便于阅读奖项与媒体报道 */
   font-size: 0.9375rem;
   font-style: normal;
@@ -404,19 +404,19 @@ main.container {
 
 .publication-award {
   margin-right: 0.2rem;
-  color: #161c22;
+  color: var(--text);
   font-weight: 600;
 }
 
 .publication-media-label {
-  color: #161c22;
+  color: var(--text);
   font-weight: 600;
 }
 
 /* 媒体报道：按媒体名称在同一段中展示，窄屏自然换行 */
 .publication-media-block {
   margin: 0;
-  color: #3f4852;
+  color: var(--text);
   font-size: 0.9375rem;
   font-style: normal;
   font-weight: 400;
@@ -468,7 +468,7 @@ main.container {
   padding-left: 1rem;
   padding-right: 0;
   border-left: 2px solid var(--border-soft);
-  color: #3f4852;
+  color: var(--text);
   font-size: 0.9375rem;
   line-height: 1.58;
   width: 100%;
@@ -487,7 +487,7 @@ main.container {
 
 .site-footer p {
   margin: 0;
-  color: var(--text-soft);
+  color: var(--text-muted);
   font-size: 0.8rem;
 }
 
@@ -636,7 +636,7 @@ html[data-note-lang="zh"] [data-lang="en"] {
 .notes-index-title,
 .note-title {
   margin: 0;
-  color: #0a0a0a;
+  color: var(--text);
   font-size: 1.75rem;
   font-weight: 400;
   letter-spacing: -0.02em;
@@ -665,7 +665,7 @@ html[data-note-lang="zh"] [data-lang="en"] {
   align-items: baseline;
   justify-content: space-between;
   gap: 1.5rem;
-  color: #161c22;
+  color: var(--text);
 }
 
 .notes-item-link:hover .notes-item-title {
@@ -678,7 +678,7 @@ html[data-note-lang="zh"] [data-lang="en"] {
 
 .notes-item-date {
   flex-shrink: 0;
-  color: var(--text-soft);
+  color: var(--text-muted);
   font-size: 0.875rem;
 }
 
@@ -707,12 +707,12 @@ html[data-note-lang="zh"] [data-lang="en"] {
 
 .note-date {
   margin: 0.5rem 0 0;
-  color: var(--text-soft);
+  color: var(--text-muted);
   font-size: 0.875rem;
 }
 
 .note-body {
-  color: #262c33;
+  color: var(--text);
   font-size: 1rem;
   line-height: 1.75;
 }
@@ -737,7 +737,7 @@ html[data-note-lang="zh"] [data-lang="en"] {
 
 .note-body h2 {
   margin: 2.25rem 0 0.75rem;
-  color: #161c22;
+  color: var(--text);
   font-size: 1.25rem;
   font-weight: 500;
   letter-spacing: -0.01em;
@@ -745,7 +745,7 @@ html[data-note-lang="zh"] [data-lang="en"] {
 
 .note-body h3 {
   margin: 1.75rem 0 0.5rem;
-  color: #161c22;
+  color: var(--text);
   font-size: 1.0625rem;
   font-weight: 600;
 }
@@ -761,7 +761,7 @@ html[data-note-lang="zh"] [data-lang="en"] {
 }
 
 .note-body strong {
-  color: #161c22;
+  color: var(--text);
   font-weight: 600;
 }
 
@@ -785,7 +785,7 @@ html[data-note-lang="zh"] [data-lang="en"] {
   margin: 1.5rem 0;
   padding: 0.25rem 0 0.25rem 1rem;
   border-left: 2px solid var(--accent);
-  color: #262c33;
+  color: var(--text);
 }
 
 .note-body blockquote p:last-child {
@@ -870,7 +870,7 @@ html[data-note-lang="zh"] [data-lang="en"] {
   gap: 0.125rem;
   max-width: 100%;
   min-width: 0;
-  color: #161c22;
+  color: var(--text);
   text-wrap: balance;
   font-weight: 500;
 }
@@ -885,7 +885,7 @@ html[data-note-lang="zh"] [data-lang="en"] {
 }
 
 .note-pager-label {
-  color: var(--text-soft);
+  color: var(--text-muted);
   font-size: 0.8125rem;
   font-weight: 400;
 }
@@ -993,7 +993,7 @@ html[data-note-lang="zh"] [data-lang="en"] {
   align-items: baseline;
   gap: 0.6rem;
   padding: 0.85rem 0;
-  color: #161c22;
+  color: var(--text);
   font-weight: 500;
   cursor: pointer;
   list-style: none;
@@ -1052,7 +1052,7 @@ html[data-note-lang="zh"] [data-lang="en"] {
   justify-content: space-between;
   align-items: baseline;
   gap: 1.5rem;
-  color: #3f4852;
+  color: var(--text);
   font-size: 0.9375rem;
 }
 

@@ -112,7 +112,8 @@ status: Working Paper
 abstract: 论文原版摘要（见源文件）
 featured: true
 sortOrder: 3
-links: 暂无（SSRN 未挂出）
+links:
+  paper: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7790318
 ```
 
 #### 条目 1
